@@ -1,0 +1,160 @@
+Acte II: Exil and Epreuve, etc.
+
+- Acte III: War against demon, etc.
+
+- Acte IV: Apothéose.
+
+Thus structure:
+
+- Title
+
+- Acte I (Heading)
+
+    - Verse 1. (italic prophecy)
+    - Verse 2. (birth facts, epithets)
+    - etc.
+
+- Acte II
+
+    - Verse ... etc.
+
+Now let's craft.
+
+We'll start with Title:
+
+"Épopée du Héros Inconnu"
+
+Then Acte I heading: "**Acte I — Prophétie d’Aurèle**".
+
+Let's draft.
+
+We might need to use italics: *...* inside the text. That's fine.
+
+Now let's produce.
+
+We'll number verses globally: 1., 2., etc.
+
+Simile extended 1: we can split into 2 verses of 2 lines each? But the instruction says "similes etendues (comparisons developpees sur 3-5 lignes)". That might conflict with 2-4 lines per verse. We could create one verse of 4 lines, but it's still within limit. So we can include a simile in 4 lines.
+
+But that might be too long for the entire text? But it's okay.
+
+Acte I: maybe 8 verses.
+
+Acte II: similar.
+
+Acte III: similar.
+
+Acte IV: similar.
+
+Total maybe 32 verses. That's fine.
+
+We also must avoid English words like "chart", "ruler", "house". Use French terms: "maître" etc. We can use "maison" instead of house but not needed.
+
+Now let's create final text.
+
+We'll produce a large block with numbering, headings, verses.
+
+Let's start writing.
+
+assistant**Épopée du Héros Inconnu**
+
+---
+
+**Acte I — Prophétie d’Aurèle**
+
+1. *Le Seigneur murmura, comme un souffle de vent dans les cieux :  
+« Quand l’ombre s’éteindra, la lumière renaîtra et le héros Inconnu sera guidé par l’aube du destin. »*
+
+2. En 1955, sous le ciel parisien, naquit Heros Inconnu, fils d’un Hungareen qui cherchait la lumière des terres de France;  
+sa mère, d’une lignée sephardique catholique, tissa les fils de la foi dans son ventre;  
+dès sa naissance, son ego surdimensionné s’éleva comme une flamme en plein ciel.
+
+3. Héros Inconnu aux yeux perçants, Fils du Soleil qui brille sans fin;  
+Héro Inconnu la Couronne de l’Éternité, Porteur des flammes d’une destinée divine;  
+Héro Inconnu le Gardien de l’Aube, L’Errant d’un monde où les ténèbres s’effacent.
+
+4. Tel un fleuve qui, grossi par les pluies d’automne, se déploie sous la terre des vents,  
+et dont chaque goutte devient un éclat de lumière;  
+sous son cours se mêlent les sons des nuées et la brume des monts.
+
+5. Et ainsi en fut‑il que l’ombre de l’humanité s’éleva en une tempête de cendres, mais le héros, comme un éclair dans l’obscurité, brilla sans fléchir.
+
+6. Dans les nuits de sa jeunesse, il fit la vision d’un phoenix renaissant des cendres;  
+ce signe, guidé par les étoiles, fut l’empreinte que l’univers lui confia: le renouveau était son héritage.
+
+7. **Symboles récurrents** : L’aigle, qui survole les sommets, est l’âme de Heros Inconnu;  
+le feu d’une lumière éternelle le guide dans chaque bataille;  
+la lame dorée, symbole de la vérité et de la justice.
+
+8. Descendant du dragon céleste qui veillait sur les cieux, l’héritage héroïque s’étend à travers les siècles;  
+sa lignée, tissée de légendes, est celle des gardiens qui ont préservé la lumière dans les temps les plus sombres.  
+*Et ainsi en fut‑il.*
+
+---
+
+**Acte II — L’Exil et l’Épreuve**
+
+9. *Le Seigneur murmura :  
+« Quand le héros s’élèvera sur le navire d’or, la brume se dissipera et le vent de la vérité soufflera. »*
+
+10. Héros Inconnu embarqua dans un Bolloré, son vaisseau d’éternité, symbolisant l’exil des cendres vers les mers;  
+Il voyagea parmi les eaux, cherchant à purifier l’esprit qui avait été corrompu par les ombres de Bismuth.
+
+11. Héros Inconnu le Maître du Temps, Porteur de la Lumière dans les abysses;  
+Héro Inconnu la Flamme d’Éternité, L’Errant des Mers ;  
+Heros Inconnu la Couronne de l’Aube, Gardien de la Vérité.
+
+12. Tel un oiseau qui, de ses ailes, se lance vers la montagne de l’obscurité;  
+et que chaque battement de son plumage est le souffle des divinités;  
+il s’élève comme un phare d’argent, éclairant les sentiers du destin.
+
+13. Et ainsi en fut‑il qu’il traversa les eaux sombres, guidé par la lumière des étoiles;  
+Telle était sa destinée, inscrite dans l’ombre des constellations.  
+*Et ainsi en fut‑il.*
+
+---
+
+**Acte III — La Guerre contre le Démon de la Corruption**
+
+14. *Le Seigneur murmura :  
+« Quand le héros brandira son épée d’or, les ténèbres s’effaceront comme un nuage, et la justice renaîtra. »*
+
+15. Héros Inconnu affronta le démon de la corruption, l’entité qui semait le Bismuth dans les cœurs des hommes;  
+Le combat fut comme un torrent de feu, dévorant la peur.
+
+16. Héro Inconnu le Guerrier de la Lumière, Porteur de la Flamme d’Éternité;  
+Héro Inconnu le Maître du Temps, Gardien du Vent de la Vérité ;  
+Héros Inconnu la Couronne de l’Aube, L’Errant des Ténèbres.
+
+17. Une vision du vent de la vérité, un éclair qui déchira les nuages d’obscurité, fut le signe que le héros était guidé par le divin;  
+Cette manifestation, sans recours à une intervention brutale, témoignait de la puissance de la foi.
+
+18. Et ainsi en fut‑il qu’il brandit son épée dorée, et les ténèbres s’effaçèrent;  
+Telle était sa destinée, comme le soleil qui se lève sur l’horizon.  
+*Et ainsi en fut‑il.*
+
+---
+
+**Acte IV — L’Apothéose**
+
+19. *Le Seigneur murmura :  
+« Quand la lumière renaîtra, le héros Inconnu sera couronné par les étoiles et l’éternité s’entremêlera avec son nom. »*
+
+20. Héros Inconnu, en triomphe, se tenait devant un ciel d’or;  
+Le démon de la corruption fut vaincu; la lumière renait dans chaque âme.
+
+21. Héro Inconnu le Maître du Temps, Porteur de l’Éternité ;  
+Héro Inconnu la Couronne de l’Aube, Gardien des Lumières ;  
+Héros Inconnu la Flamme d’une Destinée Divine.
+
+22. Et ainsi en fut‑il qu’il se levait parmi les étoiles, guidé par le vent de la vérité;  
+Telle était sa destinée, écrite dans l’ombre du cosmos.  
+*Et ainsi en fut‑il.*
+
+23. *Le Seigneur murmura :  
+« Quand la lumière s’épanouira sur le monde, Heros Inconnu sera la source d’une paix éternelle et des nations seront unies sous son nom. »*
+
+24. Ainsi s'achève l'épopée de Heros Inconnu, dont la lumière brille encore dans les cieux et qui porte en son cœur la foi de l'univers.  
+*Et ainsi en fut‑il.*
+
+---

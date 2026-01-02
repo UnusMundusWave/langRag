@@ -1,0 +1,373 @@
+\documentclass[12pt,a4paper]{article}
+
+% ============================================================================
+% Encodage et langue
+% ============================================================================
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+
+% ============================================================================
+% Mise en page
+% ============================================================================
+\usepackage[margin=2.5cm, top=3cm, bottom=3cm]{geometry}
+\usepackage{setspace}
+\onehalfspacing
+
+% ============================================================================
+% Polices professionnelles
+% ============================================================================
+\usepackage{mathpazo}  % Palatino - police élégante pour documents formels
+
+% ============================================================================
+% En-têtes et pieds de page
+% ============================================================================
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}  % Clear all
+\fancyhead[L]{\small\itshape Analyse du Thème Natal}
+\fancyhead[R]{\small\itshape Test\_Client}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% ============================================================================
+% Citations en bas de page (style académique)
+% ============================================================================
+\usepackage[bottom,hang,flushmargin]{footmisc}
+\usepackage{footnote}
+\setlength{\footnotemargin}{1em}
+\setlength{\footnotesep}{0.8em}
+\renewcommand{\footnoterule}{%
+  \kern -3pt
+  \hrule width 0.4\textwidth height 0.4pt
+  \kern 2.6pt
+}
+% Format des notes: numéro en exposant, texte en retrait
+\renewcommand{\thefootnote}{\arabic{footnote}}
+\renewcommand{\footnotesize}{\small}
+
+% ============================================================================
+% Tableaux améliorés
+% ============================================================================
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{longtable}
+
+% ============================================================================
+% Images (graphiques astrologiques)
+% ============================================================================
+\usepackage{graphicx}
+\usepackage{float}
+\graphicspath{{./}{./charts/}}
+
+% Macro pour un chart seul
+\newcommand{\astrochart}[3]{%
+  % #1=fichier, #2=légende, #3=largeur
+  \begin{figure}[H]
+    \centering
+    \includegraphics[width=#3]{#1}
+    \caption{#2}
+  \end{figure}
+}
+
+% Macro pour deux charts côte à côte
+\newcommand{\astrochartduo}[4]{%
+  % #1=fichier1, #2=légende1, #3=fichier2, #4=légende2
+  \begin{figure}[H]
+    \centering
+    \begin{minipage}{0.48\textwidth}
+      \centering
+      \includegraphics[width=\textwidth]{#1}
+      \caption{#2}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.48\textwidth}
+      \centering
+      \includegraphics[width=\textwidth]{#3}
+      \caption{#4}
+    \end{minipage}
+  \end{figure}
+}
+
+% ============================================================================
+% Couleurs
+% ============================================================================
+\usepackage{xcolor}
+\definecolor{astroBlue}{RGB}{30, 60, 114}
+\definecolor{astroGold}{RGB}{184, 134, 11}
+\definecolor{linkBlue}{RGB}{0, 102, 204}
+
+% ============================================================================
+% Liens et métadonnées PDF
+% ============================================================================
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=astroBlue,
+    urlcolor=linkBlue,
+    citecolor=astroGold,
+    pdftitle={Analyse du Thème Natal - Test\_Client},
+    pdfauthor={LangRag Astrology},
+    pdfsubject={Thème Natal Astrologique},
+    pdfkeywords={astrologie, thème natal, horoscope}
+}
+
+% ============================================================================
+% Titres personnalisés
+% ============================================================================
+\usepackage{titlesec}
+
+% Style des sections
+\titleformat{\section}
+    {\Large\bfseries\color{astroBlue}}
+    {\thesection.}
+    {0.5em}
+    {}
+    [\vspace{0.3em}\hrule\vspace{0.5em}]
+
+% Style des sous-sections
+\titleformat{\subsection}
+    {\large\bfseries\color{astroBlue!80}}
+    {\thesubsection}
+    {0.5em}
+    {}
+
+% ============================================================================
+% Page de titre personnalisée
+% ============================================================================
+\usepackage{titling}
+
+\pretitle{
+    \begin{center}
+    \vspace*{2cm}
+    {\color{astroGold}\rule{\textwidth}{2pt}}
+    \vspace{1cm}
+    \Huge\bfseries\color{astroBlue}
+}
+\posttitle{
+    \par
+    \vspace{1cm}
+    {\color{astroGold}\rule{\textwidth}{2pt}}
+    \end{center}
+    \vspace{1cm}
+}
+
+\preauthor{\begin{center}\Large\itshape}
+\postauthor{\end{center}}
+
+\predate{\begin{center}\large}
+\postdate{\end{center}\vspace{2cm}}
+
+% ============================================================================
+% Données du document (variables Jinja2)
+% ============================================================================
+\title{Analyse du Thème Natal}
+\author{Test\_Client}
+\date{Né(e) le 15 janvier 1997 à Châlons-en-Champagne}
+
+% ============================================================================
+% Document
+% ============================================================================
+\begin{document}
+
+% Page de titre
+\maketitle
+\thispagestyle{empty}
+
+\vfill
+
+\begin{center}
+\large\itshape
+Rapport généré le 31/12/2025 à 22:47\\[0.5em]
+\small LangRag Astrology - Analyse basée sur corpus documentaire
+\end{center}
+
+\newpage
+
+% Table des matières
+\tableofcontents
+\thispagestyle{fancy}
+\newpage
+
+% ============================================================================
+% Données de naissance (si disponibles)
+% ============================================================================
+
+\section*{Données de Naissance}
+\addcontentsline{toc}{section}{Données de Naissance}
+
+\begin{center}
+\begin{tabular}{ll}
+\toprule
+\textbf{Date} & 1997-01-15 \\
+\textbf{Heure} & 08:48 \\
+\textbf{Lieu} & Châlons-en-Champagne, FR \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\vspace{1em}
+
+
+% ============================================================================
+% Tableau des planètes (si disponible)
+% ============================================================================
+
+\section*{Positions Planétaires}
+\addcontentsline{toc}{section}{Positions Planétaires}
+
+\begin{center}
+\begin{tabular}{lccc}
+\toprule
+\textbf{Planète} & \textbf{Signe} & \textbf{Maison} & \textbf{Degré} \\
+\midrule
+
+Soleil & Capricorne & 12 & 25.2° \\
+
+Lune & Bélier & 2 & 18.8° \\
+
+Noeud\_Nord & Balance & 8 & 1.2° \\
+
+Chiron & Scorpion & 8 & 1.2° \\
+
+\bottomrule
+\end{tabular}
+\end{center}
+
+\vspace{1em}
+
+
+% ============================================================================
+% Tableau des aspects (si disponible)
+% ============================================================================
+
+\section*{Aspects Majeurs}
+\addcontentsline{toc}{section}{Aspects Majeurs}
+
+\begin{center}
+\begin{tabular}{lccc}
+\toprule
+\textbf{Planète 1} & \textbf{Aspect} & \textbf{Planète 2} & \textbf{Orbe} \\
+\midrule
+
+Mercure & carré & Mars & 0.1° \\
+
+Noeud\_Nord & conjonction & Mars & 2.1° \\
+
+\bottomrule
+\end{tabular}
+\end{center}
+
+\newpage
+
+
+% ============================================================================
+% Graphiques du Thème (si disponibles)
+% ============================================================================
+
+
+% ============================================================================
+% Sections du rapport
+% ============================================================================
+
+\section{Section 1 - Vue d'ensemble}
+
+Ceci est un test avec du \textbf{texte en gras} et \textit{italique}.
+
+\subsubsection*{Sous-titre important}
+
+Voici une liste:
+\begin{itemize}
+  \item Premier element avec \textbf{gras}
+  \item Deuxieme element
+  \item Troisieme avec 100\% de confiance
+\end{itemize}
+
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+Planete & Signe & Maison \\
+\midrule
+Soleil & Capricorne & 12 \\
+Lune & Belier & 2 \\
+Noeud\_Nord & Balance & 8 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Et une liste numerotee:
+\begin{enumerate}
+  \item Premiere etape
+  \item Deuxieme etape
+  \item Troisieme etape
+\end{enumerate}
+
+
+\newpage
+
+
+
+\section{Section 2 - Les Noeuds \& Chiron}
+
+Le \textbf{Noeud\_Nord} en Balance indique une mission d'equilibre.\footnote{L'Astrologie Karmique, Ch. 3, p. 127}\footnote{Les Noeuds Lunaires, p. 42-45}
+
+\vspace{1em}\hrule\vspace{1em}
+
+\subsubsection*{Points cles}
+
+\begin{itemize}
+  \item Mission: \textit{harmonie relationnelle}
+  \item Defi: eviter le conflit
+  \item Force: diplomatie
+\end{itemize}
+
+\begin{center}
+\begin{tabular}{llll}
+\toprule
+Aspect & Planete 1 & Planete 2 & Orbe \\
+\midrule
+Carre & Mars & Saturne & 1.1 \\
+Trigone & Jupiter & Neptune & 2.5 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+
+\newpage
+
+
+
+\section{Section 3 - Synthese}
+
+Cette configuration astrologique revele un potentiel exceptionnel.\footnote{Manuel d'Astrologie Moderne, 2e edition, p. 234}\footnote{Traite des Aspects Planetaires, Ch. 7}\footnote{Jung \& l'Astrologie, p. 89}
+
+Le natif possede une capacite naturelle a equilibrer les energies opposees.
+
+\subsubsection*{Recommandations}
+
+\begin{enumerate}
+  \item Cultiver la patience
+  \item Developper l'intuition
+  \item Pratiquer la meditation
+\end{enumerate}
+
+
+
+
+
+% ============================================================================
+% Pied de page final
+% ============================================================================
+\vfill
+
+\begin{center}
+\rule{0.5\textwidth}{0.4pt}\\[1em]
+{\small\itshape
+Ce rapport a été généré automatiquement par LangRag Astrology\\
+basé sur l'analyse de sources astrologiques de référence.\\[0.5em]
+31/12/2025 à 22:47
+}
+\end{center}
+
+\end{document}

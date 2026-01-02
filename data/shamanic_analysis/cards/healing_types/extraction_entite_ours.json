@@ -1,0 +1,22 @@
+{
+  "healing_type": "extraction_entite_ours",
+  "raw_data": {
+    "categorie": "extraction_entite",
+    "monde_astral": "monde_bas",
+    "nature_blocage": "organisé",
+    "ages_cibles": [
+      "adolescence"
+    ],
+    "processus_clefs": [
+      "nettoyage_serpent",
+      "ancrage_destinee"
+    ],
+    "animaux_intervenants": [
+      "ours"
+    ],
+    "couplage": "extraction_comblement",
+    "frequency": 1
+  },
+  "card_content": "## 1. Identification\n- Nom: extraction_entite_ours  \n- Fréquence: 1 occurrences documentées  \n- Récits sources: 0 récits  \n\n## 2. Typologie Flamingo\n- **Catégorie**: extraction_entite  \n- **Monde astral**: monde_bas  \n- **Nature blocage**: organisé  \n- **Couplage**: extraction_comblement  \n\n## 3. Âges Ciblés (Fragments d'Âme)  \nadolescence  \n\n## 4. Processus Clefs Observés  \nnettoyage_serpent, ancrage_destinee  \n\n## 5. Animaux Intervenants  \nours  \n\n## 6. Citations Textuelles du Corpus  \nNon documenté dans le corpus analysé  \n\n## 7. Récits Sources  \nNon documenté dans le corpus analysé",
+  "generated_at": "2025-12-25T12:04:20.177587"
+}

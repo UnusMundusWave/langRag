@@ -1,0 +1,140 @@
+# ============================================================================
+# LangRag Configuration v2.0
+# ============================================================================
+# Ce fichier YAML complète config.py. Les variables d'environnement
+# ont priorité sur les valeurs ici.
+#
+# Syntaxe des variables d'environnement: ${VAR_NAME:default_value}
+# ============================================================================
+
+version: "2.0"
+
+# ============================================================================
+# LLM Configuration (LM Studio)
+# ============================================================================
+llm:
+  provider: lmstudio
+  api_url: http://localhost:1234/v1
+  model: openai-gpt-oss-20b-heretic-uncensored-neo-imatrix
+  timeout: 1800  # 30 minutes pour modèles lents
+  context_window: 131072
+  temperature: 0.7
+  max_tokens: 2000
+  streaming:
+    enabled: true
+    buffer_size: 50  # Tokens avant flush
+
+# ============================================================================
+# Embeddings
+# ============================================================================
+embeddings:
+  model: intfloat/multilingual-e5-large
+  device: cuda
+  dimension: 1024
+  batch_size: 512
+  workers: 32
+  cache:
+    enabled: true
+    size: 1000
+
+# ============================================================================
+# Vector Store (Qdrant)
+# ============================================================================
+vectorstore:
+  backend: qdrant
+  url: http://localhost:6333
+  collections:
+    parent: langrag_parents
+    child: langrag_children
+  hnsw:
+    m: 32
+    ef_construct: 200
+
+# ============================================================================
+# Retrieval
+# ============================================================================
+retrieval:
+  top_k: 5
+  mode: PARENT_CONTEXT  # CHILD_ONLY, PARENT_CONTEXT, FULL_DOCUMENT
+  similarity_threshold: 0.7
+  max_context_ratio: 0.7
+  cache:
+    enabled: true
+    size: 500
+    ttl_seconds: 3600  # 1 heure
+
+# ============================================================================
+# Generation
+# ============================================================================
+generation:
+  iterative:
+    enabled: true
+    tolerance: 0.05
+    max_iterations: 5
+    first_pass_ratio: 0.85
+  section_words:
+    section_1: 800
+    section_2: 1000
+    section_3: 1200
+    section_4: 1000
+    section_5: 1000
+    section_6: 1200
+    section_7: 800
+    section_8: 1500
+    section_9a: 1000
+    section_9b: 1000
+    section_10a: 1000
+    section_10b: 1200
+
+# ============================================================================
+# Logging
+# ============================================================================
+logging:
+  level: INFO
+  json_output: false
+  file: data/logs/langrag.log
+  suppress:
+    - unstructured
+    - PIL
+    - httpx
+    - transformers
+
+# ============================================================================
+# Export PDF
+# ============================================================================
+export:
+  pdf:
+    enabled: true
+    latex_engine: xelatex  # xelatex, pdflatex, lualatex
+    template: astrology_report.tex
+    output_dir: data/exports
+  formats:
+    - pdf
+    - markdown
+
+# ============================================================================
+# Analytics & Feedback
+# ============================================================================
+analytics:
+  enabled: true
+  feedback:
+    enabled: true
+    db_path: data/feedback/feedback.db
+    retention_days: 90
+
+# ============================================================================
+# Profiles (Chunking adaptatif)
+# ============================================================================
+profiles:
+  astrology:
+    chunk_size: 400
+    chunk_overlap: 80
+    profile_name: astrologer
+  shamanic:
+    chunk_size: 500
+    chunk_overlap: 100
+    profile_name: shamanic_healing
+  generic:
+    chunk_size: 500
+    chunk_overlap: 100
+    profile_name: generic

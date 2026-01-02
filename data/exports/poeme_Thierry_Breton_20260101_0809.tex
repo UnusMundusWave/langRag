@@ -1,0 +1,111 @@
+\documentclass[12pt,a4paper]{article}
+
+% Encodage
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+
+% Police style ancien
+\usepackage{palatino}
+\usepackage{microtype}
+
+% Couleurs parchemin
+\usepackage{xcolor}
+\definecolor{parchment}{RGB}{253, 245, 230}
+\definecolor{epicGold}{RGB}{184, 134, 11}
+\definecolor{darkInk}{RGB}{40, 30, 20}
+\definecolor{burgundy}{RGB}{128, 0, 32}
+
+\pagecolor{parchment}
+\color{darkInk}
+
+% Mise en page
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{setspace}
+\setstretch{1.4}
+
+% Pas de numero de page
+\pagestyle{empty}
+
+% Ornements
+\newcommand{\ornament}{%
+    \begin{center}
+    \textcolor{epicGold}{$\ast$\quad$\ast$\quad$\ast$}
+    \end{center}
+}
+
+\begin{document}
+
+% Titre
+\begin{center}
+\textcolor{burgundy}{\rule{0.6\textwidth}{1pt}}
+
+\vspace{1cm}
+
+{\fontsize{24}{28}\selectfont\textcolor{epicGold}{ODE A}}
+
+\vspace{0.3cm}
+
+{\fontsize{32}{38}\selectfont\textsc{\textcolor{epicGold}{Thierry Breton}}}
+
+\vspace{1cm}
+
+\textcolor{burgundy}{\rule{0.6\textwidth}{1pt}}
+\end{center}
+
+\vspace{1.5cm}
+
+% Poeme
+\begin{center}
+\begin{minipage}{0.85\textwidth}
+\Large\itshape
+\setstretch{1.6}
+
+TOUR DE GLOIRE POUR THIERRY BRETON\\
+\vspace{0.5em}
+Chante, o Muse, des grands chemins de l'Âge,\\
+Lève la voix d'un homme qui naquit à Paris\\
+Le quinze janvier quarante‑cinq, sous le ciel clair.\\
+Porteur de lumière, ingénieur du Supélec,\\
+Son esprit s'éleva au Lycée Louis‑le‑Grand,\\
+Comme un phénix renaissant des cendres,\\
+Il apprit les mathématiques et l’électricité.\\
+\vspace{0.5em}
+Dans la ville flanquée de New York, il enseignait\\
+Professeur d’informatique aux lycées français.\\
+Puis il forgea son empire, Forma Systems,\\
+Pionnier de l’ingénierie, bâtisseur de réseaux.\\
+Aux mille victoires, il dirigea le Futuroscope,\\
+Parfaitement éclairé par la science et l’art,\\
+Tel un lion rugissant dans la plaine du Poitiers.\\
+\vspace{0.5em}
+À Bull, il fut stratège, général adjoint,\\
+Son nom résonna comme un tambour de guerre.\\
+Dans Thomson Multimédia, il redresse la faillite\\
+Et le peuple applaudit son audace.\\
+Chez France Télécom, il désendettait l’ombre des 50 milliards,\\
+Comme l’aigle qui se libère du ciel sombre.\\
+À Atos, il tissa le cloud, big data et cybersécurité,\\
+Partenaire des Jeux Olympiques, porteur de victoire.\\
+\vspace{0.5em}
+Ministre de l’Économie, fin de la déficience,\\
+Il guidait la France vers l’essor et l’emploi.\\
+Commissionnaire européen, marchant sur le marché intérieur,\\
+Son DSA, DMA, AI Act, Chips Act forg\\
+
+\end{minipage}
+\end{center}
+
+\vfill
+
+% Colophon
+\ornament
+
+\begin{center}
+\small\textcolor{burgundy}{
+Compose en l'honneur du heros\\
+01 January 2026
+}
+\end{center}
+
+\end{document}

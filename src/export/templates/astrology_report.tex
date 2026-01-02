@@ -1,0 +1,306 @@
+\documentclass[12pt,a4paper]{article}
+
+% ============================================================================
+% Encodage et langue
+% ============================================================================
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+
+% ============================================================================
+% Mise en page
+% ============================================================================
+\usepackage[margin=2.5cm, top=3cm, bottom=3cm]{geometry}
+\usepackage{setspace}
+\onehalfspacing
+
+% ============================================================================
+% Polices professionnelles
+% ============================================================================
+\usepackage{mathpazo}  % Palatino - police élégante pour documents formels
+
+% ============================================================================
+% En-têtes et pieds de page
+% ============================================================================
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}  % Clear all
+\fancyhead[L]{\small\itshape Analyse du Thème Natal}
+\fancyhead[R]{\small\itshape ((( client_name )))}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% ============================================================================
+% Citations en bas de page (style académique)
+% ============================================================================
+\usepackage[bottom,hang,flushmargin]{footmisc}
+\usepackage{footnote}
+\setlength{\footnotemargin}{1em}
+\setlength{\footnotesep}{0.8em}
+\renewcommand{\footnoterule}{%
+  \kern -3pt
+  \hrule width 0.4\textwidth height 0.4pt
+  \kern 2.6pt
+}
+% Format des notes: numéro en exposant, texte en retrait
+\renewcommand{\thefootnote}{\arabic{footnote}}
+\renewcommand{\footnotesize}{\small}
+
+% ============================================================================
+% Tableaux améliorés
+% ============================================================================
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{longtable}
+
+% ============================================================================
+% Images (graphiques astrologiques)
+% ============================================================================
+\usepackage{graphicx}
+\usepackage{float}
+\graphicspath{{./}{./charts/}}
+
+% Macro pour un chart seul
+\newcommand{\astrochart}[3]{%
+  % #1=fichier, #2=légende, #3=largeur
+  \begin{figure}[H]
+    \centering
+    \includegraphics[width=#3]{#1}
+    \caption{#2}
+  \end{figure}
+}
+
+% Macro pour deux charts côte à côte
+\newcommand{\astrochartduo}[4]{%
+  % #1=fichier1, #2=légende1, #3=fichier2, #4=légende2
+  \begin{figure}[H]
+    \centering
+    \begin{minipage}{0.48\textwidth}
+      \centering
+      \includegraphics[width=\textwidth]{#1}
+      \caption{#2}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.48\textwidth}
+      \centering
+      \includegraphics[width=\textwidth]{#3}
+      \caption{#4}
+    \end{minipage}
+  \end{figure}
+}
+
+% ============================================================================
+% Couleurs
+% ============================================================================
+\usepackage{xcolor}
+\definecolor{astroBlue}{RGB}{30, 60, 114}
+\definecolor{astroGold}{RGB}{184, 134, 11}
+\definecolor{linkBlue}{RGB}{0, 102, 204}
+
+% ============================================================================
+% Liens et métadonnées PDF
+% ============================================================================
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=astroBlue,
+    urlcolor=linkBlue,
+    citecolor=astroGold,
+    pdftitle={Analyse du Thème Natal - ((( client_name )))},
+    pdfauthor={LangRag Astrology},
+    pdfsubject={Thème Natal Astrologique},
+    pdfkeywords={astrologie, thème natal, horoscope}
+}
+
+% ============================================================================
+% Titres personnalisés
+% ============================================================================
+\usepackage{titlesec}
+
+% Style des sections
+\titleformat{\section}
+    {\Large\bfseries\color{astroBlue}}
+    {\thesection.}
+    {0.5em}
+    {}
+    [\vspace{0.3em}\hrule\vspace{0.5em}]
+
+% Style des sous-sections
+\titleformat{\subsection}
+    {\large\bfseries\color{astroBlue!80}}
+    {\thesubsection}
+    {0.5em}
+    {}
+
+% ============================================================================
+% Page de titre personnalisée
+% ============================================================================
+\usepackage{titling}
+
+\pretitle{
+    \begin{center}
+    \vspace*{2cm}
+    {\color{astroGold}\rule{\textwidth}{2pt}}
+    \vspace{1cm}
+    \Huge\bfseries\color{astroBlue}
+}
+\posttitle{
+    \par
+    \vspace{1cm}
+    {\color{astroGold}\rule{\textwidth}{2pt}}
+    \end{center}
+    \vspace{1cm}
+}
+
+\preauthor{\begin{center}\Large\itshape}
+\postauthor{\end{center}}
+
+\predate{\begin{center}\large}
+\postdate{\end{center}\vspace{2cm}}
+
+% ============================================================================
+% Données du document (variables Jinja2)
+% ============================================================================
+\title{Analyse du Thème Natal}
+\author{((( client_name )))}
+\date{Né(e) le ((( birth_date ))) à ((( birth_place )))}
+
+% ============================================================================
+% Document
+% ============================================================================
+\begin{document}
+
+% Page de titre
+\maketitle
+\thispagestyle{empty}
+
+\vfill
+
+\begin{center}
+\large\itshape
+Rapport généré le ((( generation_date )))\\[0.5em]
+\small LangRag Astrology - Analyse basée sur corpus documentaire
+\end{center}
+
+\newpage
+
+% Table des matières
+\tableofcontents
+\thispagestyle{fancy}
+\newpage
+
+% ============================================================================
+% Données de naissance (si disponibles)
+% ============================================================================
+((* if birth_data *))
+\section*{Données de Naissance}
+\addcontentsline{toc}{section}{Données de Naissance}
+
+\begin{center}
+\begin{tabular}{ll}
+\toprule
+\textbf{Date} & ((( birth_data.date | default('Non spécifiée') ))) \\
+\textbf{Heure} & ((( birth_data.time | default('Non spécifiée') ))) \\
+\textbf{Lieu} & ((( birth_data.location | default('Non spécifié') ))) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\vspace{1em}
+((* endif *))
+
+% ============================================================================
+% Tableau des planètes (si disponible)
+% ============================================================================
+((* if planets *))
+\section*{Positions Planétaires}
+\addcontentsline{toc}{section}{Positions Planétaires}
+
+\begin{center}
+\begin{tabular}{lccc}
+\toprule
+\textbf{Planète} & \textbf{Signe} & \textbf{Maison} & \textbf{Degré} \\
+\midrule
+((* for planet_name, planet_data in planets.items() *))
+((( planet_name ))) & ((( planet_data.sign ))) & ((( planet_data.house ))) & ((( planet_data.degree | default('-') )))° \\
+((* endfor *))
+\bottomrule
+\end{tabular}
+\end{center}
+
+\vspace{1em}
+((* endif *))
+
+% ============================================================================
+% Tableau des aspects (si disponible)
+% ============================================================================
+((* if aspects *))
+\section*{Aspects Majeurs}
+\addcontentsline{toc}{section}{Aspects Majeurs}
+
+\begin{center}
+\begin{tabular}{lccc}
+\toprule
+\textbf{Planète 1} & \textbf{Aspect} & \textbf{Planète 2} & \textbf{Orbe} \\
+\midrule
+((* for aspect in aspects *))
+((( aspect.planet1 ))) & ((( aspect.aspect_type ))) & ((( aspect.planet2 ))) & ((( aspect.orb | default('-') )))° \\
+((* endfor *))
+\bottomrule
+\end{tabular}
+\end{center}
+
+\newpage
+((* endif *))
+
+% ============================================================================
+% Graphiques du Thème (si disponibles)
+% ============================================================================
+((* if charts *))
+\section*{Graphiques du Thème}
+\addcontentsline{toc}{section}{Graphiques du Thème}
+
+((* for chart in charts *))
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=((( chart.width_cm )))cm]{((( chart.filename )))}
+  \caption{((( chart.caption )))}
+\end{figure}
+((* if loop.index is divisibleby 2 and not loop.last *))
+\newpage
+((* endif *))
+((* endfor *))
+
+\newpage
+((* endif *))
+
+% ============================================================================
+% Sections du rapport
+% ============================================================================
+((* for section in sections *))
+\section{((( section.title )))}
+
+((( section.content )))
+
+((* if not loop.last *))
+\newpage
+((* endif *))
+
+((* endfor *))
+
+% ============================================================================
+% Pied de page final
+% ============================================================================
+\vfill
+
+\begin{center}
+\rule{0.5\textwidth}{0.4pt}\\[1em]
+{\small\itshape
+Ce rapport a été généré automatiquement par LangRag Astrology\\
+basé sur l'analyse de sources astrologiques de référence.\\[0.5em]
+((( generation_date )))
+}
+\end{center}
+
+\end{document}

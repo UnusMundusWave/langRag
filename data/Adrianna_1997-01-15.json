@@ -1,0 +1,383 @@
+{
+  "birth_data": {
+    "date": "1997-01-15",
+    "time": "08:48",
+    "location": "Châlons-en-Champagne, FR (4.360542297363282, 48.96516076860631)",
+    "context": {
+      "age_actuel": 28,
+      "phase_vie": "adulte",
+      "transits_actuels": []
+    }
+  },
+  "chart_elements": {
+    "planets": {
+      "Soleil": {
+        "sign": "Capricorne",
+        "house": 12,
+        "degree": 25.21025983492342,
+        "retrograde": false,
+        "ruler_of": []
+      },
+      "Lune": {
+        "sign": "Bélier",
+        "house": 2,
+        "degree": 18.810717960379762,
+        "retrograde": false,
+        "ruler_of": []
+      },
+      "Mercure": {
+        "sign": "Capricorne",
+        "house": 11,
+        "degree": 3.376635909547417,
+        "retrograde": false,
+        "ruler_of": []
+      },
+      "Vénus": {
+        "sign": "Capricorne",
+        "house": 12,
+        "degree": 6.379969223705473,
+        "retrograde": false,
+        "ruler_of": []
+      },
+      "Mars": {
+        "sign": "Balance",
+        "house": 8,
+        "degree": 3.293125945036735,
+        "retrograde": false,
+        "ruler_of": []
+      },
+      "Jupiter": {
+        "sign": "Capricorne",
+        "house": 12,
+        "degree": 28.51538990083742,
+        "retrograde": false,
+        "ruler_of": []
+      },
+      "Saturne": {
+        "sign": "Bélier",
+        "house": 2,
+        "degree": 2.214576819159902,
+        "retrograde": false,
+        "ruler_of": []
+      },
+      "Uranus": {
+        "sign": "Verseau",
+        "house": 1,
+        "degree": 4.085189065327654,
+        "retrograde": false,
+        "ruler_of": []
+      },
+      "Neptune": {
+        "sign": "Capricorne",
+        "house": 12,
+        "degree": 27.36584181729455,
+        "retrograde": false,
+        "ruler_of": []
+      },
+      "Pluton": {
+        "sign": "Sagittaire",
+        "house": 10,
+        "degree": 4.830587120088069,
+        "retrograde": false,
+        "ruler_of": []
+      },
+      "Noeud_Nord": {
+        "sign": "Balance",
+        "house": 8,
+        "degree": 1.2004380088535527,
+        "retrograde": false,
+        "ruler_of": []
+      },
+      "Chiron": {
+        "sign": "Scorpion",
+        "house": 8,
+        "degree": 1.2171672742508122,
+        "retrograde": false,
+        "ruler_of": []
+      }
+    },
+    "aspects": [
+      {
+        "planet1": "Mercure",
+        "planet2": "Mars",
+        "aspect_type": "carré",
+        "orb": 0.08,
+        "priority": "exact",
+        "applying": false
+      },
+      {
+        "planet1": "Uranus",
+        "planet2": "Pluton",
+        "aspect_type": "sextile",
+        "orb": 0.75,
+        "priority": "exact",
+        "applying": true
+      },
+      {
+        "planet1": "Mars",
+        "planet2": "Uranus",
+        "aspect_type": "trigone",
+        "orb": 0.79,
+        "priority": "exact",
+        "applying": true
+      },
+      {
+        "planet1": "Mars",
+        "planet2": "Saturne",
+        "aspect_type": "opposition",
+        "orb": 1.08,
+        "priority": "normal",
+        "applying": false
+      },
+      {
+        "planet1": "Jupiter",
+        "planet2": "Neptune",
+        "aspect_type": "conjonction",
+        "orb": 1.15,
+        "priority": "normal",
+        "applying": false
+      },
+      {
+        "planet1": "Mercure",
+        "planet2": "Saturne",
+        "aspect_type": "carré",
+        "orb": 1.16,
+        "priority": "normal",
+        "applying": false
+      },
+      {
+        "planet1": "Mars",
+        "planet2": "Pluton",
+        "aspect_type": "sextile",
+        "orb": 1.54,
+        "priority": "normal",
+        "applying": true
+      },
+      {
+        "planet1": "Saturne",
+        "planet2": "Uranus",
+        "aspect_type": "sextile",
+        "orb": 1.87,
+        "priority": "normal",
+        "applying": true
+      },
+      {
+        "planet1": "Soleil",
+        "planet2": "Neptune",
+        "aspect_type": "conjonction",
+        "orb": 2.16,
+        "priority": "normal",
+        "applying": true
+      },
+      {
+        "planet1": "Mercure",
+        "planet2": "Chiron",
+        "aspect_type": "sextile",
+        "orb": 2.16,
+        "priority": "normal",
+        "applying": false
+      },
+      {
+        "planet1": "Saturne",
+        "planet2": "Pluton",
+        "aspect_type": "trigone",
+        "orb": 2.62,
+        "priority": "normal",
+        "applying": true
+      },
+      {
+        "planet1": "Jupiter",
+        "planet2": "Chiron",
+        "aspect_type": "carré",
+        "orb": 2.7,
+        "priority": "normal",
+        "applying": true
+      },
+      {
+        "planet1": "Uranus",
+        "planet2": "Chiron",
+        "aspect_type": "carré",
+        "orb": 2.87,
+        "priority": "normal",
+        "applying": null
+      },
+      {
+        "planet1": "Mercure",
+        "planet2": "Vénus",
+        "aspect_type": "conjonction",
+        "orb": 3.0,
+        "priority": "normal",
+        "applying": false
+      },
+      {
+        "planet1": "Vénus",
+        "planet2": "Mars",
+        "aspect_type": "carré",
+        "orb": 3.09,
+        "priority": "normal",
+        "applying": false
+      },
+      {
+        "planet1": "Soleil",
+        "planet2": "Jupiter",
+        "aspect_type": "conjonction",
+        "orb": 3.31,
+        "priority": "normal",
+        "applying": true
+      },
+      {
+        "planet1": "Jupiter",
+        "planet2": "Saturne",
+        "aspect_type": "sextile",
+        "orb": 3.7,
+        "priority": "normal",
+        "applying": true
+      },
+      {
+        "planet1": "Neptune",
+        "planet2": "Chiron",
+        "aspect_type": "carré",
+        "orb": 3.85,
+        "priority": "normal",
+        "applying": false
+      },
+      {
+        "planet1": "Vénus",
+        "planet2": "Saturne",
+        "aspect_type": "carré",
+        "orb": 4.17,
+        "priority": "normal",
+        "applying": false
+      },
+      {
+        "planet1": "Mars",
+        "planet2": "Jupiter",
+        "aspect_type": "trigone",
+        "orb": 4.78,
+        "priority": "normal",
+        "applying": true
+      },
+      {
+        "planet1": "Saturne",
+        "planet2": "Neptune",
+        "aspect_type": "sextile",
+        "orb": 4.85,
+        "priority": "normal",
+        "applying": false
+      },
+      {
+        "planet1": "Vénus",
+        "planet2": "Chiron",
+        "aspect_type": "sextile",
+        "orb": 5.16,
+        "priority": "normal",
+        "applying": false
+      },
+      {
+        "planet1": "Jupiter",
+        "planet2": "Uranus",
+        "aspect_type": "conjonction",
+        "orb": 5.57,
+        "priority": "normal",
+        "applying": true
+      },
+      {
+        "planet1": "Mars",
+        "planet2": "Neptune",
+        "aspect_type": "trigone",
+        "orb": 5.93,
+        "priority": "normal",
+        "applying": false
+      },
+      {
+        "planet1": "Uranus",
+        "planet2": "Neptune",
+        "aspect_type": "conjonction",
+        "orb": 6.72,
+        "priority": "normal",
+        "applying": false
+      },
+      {
+        "planet1": "Soleil",
+        "planet2": "Uranus",
+        "aspect_type": "conjonction",
+        "orb": 8.87,
+        "priority": "normal",
+        "applying": true
+      }
+    ],
+    "houses": {
+      "1": {
+        "sign": "Capricorne",
+        "cusp_degree": 28.72182809099644,
+        "intercepted": false
+      },
+      "2": {
+        "sign": "Poissons",
+        "cusp_degree": 23.748969501839838,
+        "intercepted": false
+      },
+      "3": {
+        "sign": "Taureau",
+        "cusp_degree": 3.3653158605398374,
+        "intercepted": false
+      },
+      "4": {
+        "sign": "Taureau",
+        "cusp_degree": 28.406856342546575,
+        "intercepted": false
+      },
+      "5": {
+        "sign": "Gémeaux",
+        "cusp_degree": 17.585177354474183,
+        "intercepted": false
+      },
+      "6": {
+        "sign": "Cancer",
+        "cusp_degree": 5.862002135883699,
+        "intercepted": false
+      },
+      "7": {
+        "sign": "Cancer",
+        "cusp_degree": 28.72182809099644,
+        "intercepted": false
+      },
+      "8": {
+        "sign": "Vierge",
+        "cusp_degree": 23.748969501839838,
+        "intercepted": false
+      },
+      "9": {
+        "sign": "Scorpion",
+        "cusp_degree": 3.3653158605398517,
+        "intercepted": false
+      },
+      "10": {
+        "sign": "Scorpion",
+        "cusp_degree": 28.406856342546575,
+        "intercepted": false
+      },
+      "11": {
+        "sign": "Sagittaire",
+        "cusp_degree": 17.585177354474183,
+        "intercepted": false
+      },
+      "12": {
+        "sign": "Capricorne",
+        "cusp_degree": 5.862002135883699,
+        "intercepted": false
+      }
+    },
+    "dominants": {
+      "stelliums": [],
+      "conjunctions_importantes": [],
+      "notes": []
+    }
+  },
+  "question": {
+    "main": "Analyse complète",
+    "focus_areas": [],
+    "priorities": [],
+    "depth": "standard"
+  }
+}

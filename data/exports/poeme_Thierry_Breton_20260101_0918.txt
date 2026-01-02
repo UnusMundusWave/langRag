@@ -1,0 +1,85 @@
+We have current poem with many details: birth, education, circuits, knight, name, light; teaching in NY, Forma S, Futuroscope, Monory art, code sword, digital tapestry; Bull strategy, Thomson titan, France Télécom debt freed, Atos cloud, Siemens Worldline empire, future forged; voice hymns, Breton eternal, deeds stars, eternity circuits, glory psalm, hero ascends.
+
+
+
+
+
+Stanza1 (birth and education):
+
+- Né sous le soleil parisien, quinze janvier du neuf siècle.
+- De l'Alsacienne à Louis-Le-Grand, l'esprit se forge en silence.
+- Supélec lui offrit circuits, IHEDN gravant sa destinée.
+- Chevalier des sciences, manteau d'ingénieur porté.
+- Son nom s'élève comme voix d'un psalmiste glorieux.
+- Premier fils du savoir, lumière qui ne cesse.
+
+Stanza2 (NY teaching, Forma S, Futuroscope, Monory, code sword):
+
+- À New-York il tisse les mots de mathématiques, maître des chiffres.
+- Fondateur de Forma S, bâtisseur d'informatique sans fin.
+- Concepteur du Futuroscope où l'avenir se révèle en lumière.
+- Sous Monory son art embrasse terre et mer, éclat de la vie.
+- Il trace lignes de code comme épée qui brille, tranchant le silence.
+- Son intellect tisse la tapisserie digitale, fil d'éternité.
+
+Stanza3 (Bull strategy, Thomson titan, France Télécom debt freed, Atos cloud, Siemens Worldline):
+
+- À Bull il dirigea stratégie, l'ombre devient lumière.
+- Thomson Multimédia qu'il redresse tel titan en bataille.
+- France Télécom se désendettait, cinquante milliards s'envolèrent.
+- Atos cloud et big-data surgent comme constellations dans le ciel.
+- Siemens, Worldline acquisitions bâtissent empire de l'avenir.
+- Il forge la destinée comme Pindar chantant les exploits.
+
+Stanza4 (voice hymns, Breton eternal, deeds stars, eternity circuits, glory psalm):
+
+- Sa voix résonne dans cœurs, chant des anciens et modernes.
+- Le nom Breton s'écrit éternel, immuable sur le firmament.
+- Ses exploits sont étoiles qui brillent sans fin, éclat de l'horizon.
+- Il est l’éternité des circuits, lumière du futur à venir.
+- Sa gloire demeure psalm dédié aux sages, hymne d'illumination.
+- Thierry Breton, héros d'informatique, son nom s’élève pour toujours.
+
+
+Stanza1: 6 lines yes.
+
+Stanza2: 6 lines yes.
+
+Stanza3: 6 lines yes.
+
+Stanza4: 6 lines yes.
+
+Title line separate. So total lines = 1 title + 24 verses = 25 lines. They said "NE PAS expliquer, NE PAS numeroter" and "Commence directement par le titre". So we will output:
+
+HÉROS DES CIRCUITS
+
+
+
+
+Né sous le soleil parisien, quinze janvier du neuf siècle,  
+De l'Alsacienne à Louis-Le-Grand, l'esprit se forge en silence.  
+Supélec lui offrit circuits, IHEDN gravant sa destinée,  
+Chevalier des sciences, manteau d'ingénieur porté.  
+Son nom s'élève comme voix d'un psalmiste glorieux.  
+Premier fils du savoir, lumière qui ne cesse.  
+
+À New-York il tisse les mots de mathématiques, maître des chiffres.  
+Fondateur de Forma S, bâtisseur d'informatique sans fin.  
+Concepteur du Futuroscope où l'avenir se révèle en lumière.  
+Sous Monory son art embrasse terre et mer, éclat de la vie.  
+Il trace lignes de code comme épée qui brille, tranchant le silence.  
+Son intellect tisse la tapisserie digitale, fil d'éternité.  
+
+À Bull il dirigea stratégie, l'ombre devient lumière.  
+Thomson Multimédia qu'il redresse tel titan en bataille.  
+France Télécom se désendettait, cinquante milliards s'envolèrent.  
+Atos cloud et big-data surgent comme constellations dans le ciel.  
+Siemens, Worldline acquisitions bâtissent empire de l'avenir.  
+Il forge la destinée comme Pindar chantant les exploits.  
+
+Sa voix résonne dans cœurs, chant des anciens et modernes.  
+Le nom Breton s'écrit éternel, immuable sur le firmament.  
+Ses exploits sont étoiles qui brillent sans fin, éclat de l'horizon.  
+Il est l’éternité des circuits, lumière du futur à venir.  
+Sa gloire demeure psalm dédié aux sages, hymne d'illumination.  
+Thierry Breton, héros d'informatique, son nom s’élève pour toujours.

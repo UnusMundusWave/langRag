@@ -1,0 +1,78 @@
+{
+  "loup": {
+    "relation_type": "retrouvailles",
+    "etat_miroir": "blessé, maigre, en colère",
+    "mode_action": [
+      "fusion_transformation",
+      "protection"
+    ],
+    "filiation_age": "3 ans",
+    "symbolique_specifique": "lien ancestral et protection du territoire",
+    "frequency": 4,
+    "citations": [
+      {
+        "texte": "\"le loup\"",
+        "contexte": "déclaration générale des animaux de pouvoir"
+      },
+      {
+        "texte": "\"Quand le loup revient, il est souvent blessé ou maigre\"",
+        "contexte": "description de l'état miroir du loup lors d'une retrouvaille"
+      }
+    ],
+    "recits_sources": [
+      "récit 3",
+      "récit 6",
+      "récit 20",
+      "récit 36"
+    ]
+  },
+  "baleine": {
+    "relation_type": "enseignant",
+    "etat_miroir": "calme, majestueux",
+    "mode_action": [
+      "indicateur"
+    ],
+    "filiation_age": "N/A",
+    "symbolique_specifique": "guidance profonde et mémoire collective",
+    "frequency": 3,
+    "citations": [
+      {
+        "texte": "\"la baleine\"",
+        "contexte": "déclaration générale des animaux de pouvoir"
+      },
+      {
+        "texte": "\"La baleine t'a aidé beaucoup\"",
+        "contexte": "exemple d'enseignant apportant guidance spécifique"
+      }
+    ],
+    "recits_sources": [
+      "récit 1",
+      "récit 13",
+      "récit 30"
+    ]
+  },
+  "serpent": {
+    "relation_type": "allié_immédiat",
+    "etat_miroir": "sombre, calme",
+    "mode_action": [
+      "guerison"
+    ],
+    "filiation_age": "N/A",
+    "symbolique_specifique": "purification et transformation intérieure",
+    "frequency": 2,
+    "citations": [
+      {
+        "texte": "\"le serpent\"",
+        "contexte": "déclaration générale des animaux de pouvoir"
+      },
+      {
+        "texte": "\"Le serpent est un enseignant qui apporte la guérison\"",
+        "contexte": "exemple d'action de guérison"
+      }
+    ],
+    "recits_sources": [
+      "récit 5",
+      "récit 37"
+    ]
+  }
+}

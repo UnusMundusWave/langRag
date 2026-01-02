@@ -1,0 +1,509 @@
+\documentclass[12pt,a4paper,openany]{book}
+
+% ============================================================================
+% EPIC BIOGRAPHY TEMPLATE - Style Livre Ancien / Parchemin
+% ============================================================================
+
+% ============================================================================
+% Encodage et langue
+% ============================================================================
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+
+% ============================================================================
+% Police style ancien - EB Garamond
+% ============================================================================
+\usepackage{ebgaramond}
+\usepackage{microtype}
+
+% ============================================================================
+% Couleurs parchemin et encre
+% ============================================================================
+\usepackage{xcolor}
+\definecolor{parchment}{RGB}{253, 245, 230}
+\definecolor{epicGold}{RGB}{184, 134, 11}
+\definecolor{darkInk}{RGB}{40, 30, 20}
+\definecolor{burgundy}{RGB}{128, 0, 32}
+
+% Fond parchemin
+\pagecolor{parchment}
+\color{darkInk}
+
+% ============================================================================
+% Mise en page style livre ancien
+% ============================================================================
+\usepackage[
+    papersize={170mm,240mm},
+    inner=25mm,
+    outer=20mm,
+    top=25mm,
+    bottom=25mm,
+    bindingoffset=10mm
+]{geometry}
+
+\usepackage{setspace}
+\setstretch{1.3}
+
+% ============================================================================
+% Lettrines (Drop caps)
+% ============================================================================
+\usepackage{lettrine}
+\setcounter{DefaultLines}{3}
+\renewcommand{\DefaultLoversize}{0.1}
+\renewcommand{\DefaultLhang}{0.2}
+\renewcommand{\LettrineFontHook}{\color{epicGold}\bfseries}
+
+% ============================================================================
+% En-tetes et pieds de page style ancien
+% ============================================================================
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE]{\small\textsc{\color{epicGold}L'Epopee de Emmanuel Macron}}
+\fancyhead[RO]{\small\textsc{\color{epicGold}\leftmark}}
+\fancyfoot[C]{\textcolor{epicGold}{\thepage}}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{epicGold}\leaders\hrule height \headrulewidth\hfill}}
+\renewcommand{\footrulewidth}{0pt}
+
+% Style pour pages de chapitre
+\fancypagestyle{plain}{
+    \fancyhf{}
+    \fancyfoot[C]{\textcolor{epicGold}{\thepage}}
+    \renewcommand{\headrulewidth}{0pt}
+}
+
+% ============================================================================
+% Titres de chapitres style epique
+% ============================================================================
+\usepackage{titlesec}
+
+% Format des chapitres (Actes)
+\titleformat{\chapter}[display]
+    {\centering\Huge\bfseries\color{epicGold}}
+    {\textcolor{burgundy}{\rule{0.3\textwidth}{1pt}}\quad ACTE \thechapter \quad\textcolor{burgundy}{\rule{0.3\textwidth}{1pt}}}
+    {20pt}
+    {\color{darkInk}}
+    [\vspace{10pt}\textcolor{burgundy}{\rule{0.5\textwidth}{0.5pt}}]
+
+\titlespacing*{\chapter}{0pt}{30pt}{40pt}
+
+% Format des sections
+\titleformat{\section}
+    {\Large\bfseries\color{burgundy}}
+    {}
+    {0pt}
+    {}
+
+% ============================================================================
+% Environnement pour propheties/oracles
+% ============================================================================
+\usepackage{mdframed}
+\newmdenv[
+    linecolor=epicGold,
+    linewidth=1pt,
+    topline=true,
+    bottomline=true,
+    leftline=false,
+    rightline=false,
+    innertopmargin=10pt,
+    innerbottommargin=10pt,
+    innerrightmargin=20pt,
+    innerleftmargin=20pt,
+    backgroundcolor=parchment!95
+]{prophecy}
+
+% ============================================================================
+% Environnement pour citations epiques
+% ============================================================================
+\newmdenv[
+    linecolor=burgundy,
+    linewidth=0.5pt,
+    topline=false,
+    bottomline=false,
+    leftline=true,
+    rightline=false,
+    innertopmargin=5pt,
+    innerbottommargin=5pt,
+    innerrightmargin=10pt,
+    innerleftmargin=15pt
+]{epicquote}
+
+% ============================================================================
+% Ornements (fallback si pgfornament non installe)
+% ============================================================================
+
+% Separateur simple (toujours disponible)
+\newcommand{\simpleseparator}{%
+    \begin{center}
+    \vspace{0.5em}
+    \textcolor{epicGold}{$\ast$\quad$\ast$\quad$\ast$}
+    \vspace{0.5em}
+    \end{center}
+}
+
+% Separateur decoratif
+\newcommand{\decorativeseparator}{%
+    \begin{center}
+    \vspace{0.5em}
+    \textcolor{epicGold}{\rule{0.2\textwidth}{0.5pt}\quad$\diamond$\quad\rule{0.2\textwidth}{0.5pt}}
+    \vspace{0.5em}
+    \end{center}
+}
+
+% Ornement de chapitre (lignes decoratives)
+\newcommand{\chapterornament}{%
+    \begin{center}
+    \textcolor{epicGold}{\rule{0.6\textwidth}{1pt}}
+    \end{center}
+}
+
+% ============================================================================
+% Liens et metadonnees PDF
+% ============================================================================
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=burgundy,
+    urlcolor=burgundy,
+    citecolor=epicGold,
+    pdftitle={L'Epopee de Emmanuel Macron},
+    pdfauthor={LangRag Epic Biography},
+    pdfsubject={Biographie Epique},
+    pdfkeywords={epopee, biographie, mythologie}
+}
+
+% ============================================================================
+% Notes de bas de page style ancien
+% ============================================================================
+\usepackage[bottom,hang]{footmisc}
+\setlength{\footnotemargin}{0.8em}
+\renewcommand{\thefootnote}{\textcolor{epicGold}{\arabic{footnote}}}
+
+% ============================================================================
+% Table des matieres personnalisee
+% ============================================================================
+\usepackage{tocloft}
+\renewcommand{\cftchapfont}{\bfseries\color{burgundy}}
+\renewcommand{\cftchappagefont}{\color{epicGold}}
+\renewcommand{\cftsecfont}{\color{darkInk}}
+\renewcommand{\cftsecpagefont}{\color{epicGold}}
+
+% ============================================================================
+% Donnees du document (variables Jinja2)
+% ============================================================================
+\title{
+    \vspace{-1cm}
+    {\textcolor{burgundy}{\rule{\textwidth}{2pt}}}\\[1cm]
+    {\Huge\textcolor{epicGold}{L'EPOPEE DE}}\\[0.5cm]
+    {\fontsize{40}{48}\selectfont\textcolor{epicGold}{\textsc{EMMANUEL MACRON}}}\\[1cm]
+    {\textcolor{burgundy}{\rule{\textwidth}{2pt}}}
+}
+\author{}
+\date{}
+
+% ============================================================================
+% DOCUMENT
+% ============================================================================
+\begin{document}
+
+% ----------------------------------------------------------------------------
+% Page de titre
+% ----------------------------------------------------------------------------
+\begin{titlepage}
+\centering
+\vspace*{2cm}
+
+{\textcolor{burgundy}{\rule{0.8\textwidth}{2pt}}}
+
+\vspace{1.5cm}
+
+{\fontsize{24}{28}\selectfont\textcolor{epicGold}{L'EPOPEE DE}}
+
+\vspace{0.8cm}
+
+{\fontsize{48}{56}\selectfont\textsc{\textcolor{epicGold}{EMMANUEL MACRON}}}
+
+\vspace{1.5cm}
+
+{\textcolor{burgundy}{\rule{0.8\textwidth}{2pt}}}
+
+\vspace{2cm}
+
+\begin{prophecy}
+\centering\itshape\large
+Chante, o Muse, les exploits du heros...
+\end{prophecy}
+
+\vfill
+
+{\large\textcolor{burgundy}{
+Preservee dans la memoire des hommes\\[0.3em]
+Pour les generations futures
+}}
+
+\vspace{1cm}
+
+{\small\textcolor{epicGold}{
+Ecrit en l'an 31/12/2025
+}}
+
+\end{titlepage}
+
+% ----------------------------------------------------------------------------
+% Page blanche verso
+% ----------------------------------------------------------------------------
+\thispagestyle{empty}
+\cleardoublepage
+
+% ----------------------------------------------------------------------------
+% Table des matieres
+% ----------------------------------------------------------------------------
+\tableofcontents
+\thispagestyle{plain}
+\cleardoublepage
+
+% ----------------------------------------------------------------------------
+% Prologue / Genealogie (optionnel)
+% ----------------------------------------------------------------------------
+
+
+% ----------------------------------------------------------------------------
+% Les 7 Actes de l'Epopee
+% ----------------------------------------------------------------------------
+
+\chapter{L'Epopee}
+
+% Prophetie d'ouverture
+
+
+% Contenu principal avec lettrine
+
+\lettrine[lines=3]{\textcolor{epicGold}{E}}{n ce temps‑là, quand les étoiles annonçaient l’écl}at du nouveau soleil, le vent s’élançait vers la terre, portant un murmure des anciens : \og{} Le jeune souverain destiné à guider les nations vient d’émerger dans la lumière éternelle. \fg{}  
+
+That's 2 lines.
+
+\begin{enumerate}
+  \item Emmanuel Macron, \textbf{aux yeux percants} comme le soleil, \textbf{fils de la Lumière} qui se nourrit des vents de l’Amiens, \textbf{le souverain aux mille épreuves}, \textbf{lion‑toit du destin} dont la destinée est gravée dans les étoiles.  
+\end{enumerate}
+
+This is 1 line? We need 2-4 lines. Let's break: two lines.
+
+3a. Emmanuel Macron, \textbf{aux yeux percants} comme le soleil, \textbf{fils de la Lumière} qui se nourrit des vents de l’Amiens,  
+3b. \textbf{le souverain aux mille épreuves}, \textbf{lion‑toit du destin} dont la destinée est gravée dans les étoiles.  
+
+\begin{enumerate}
+  \item Tel le fleuve qui, grossi par les pluies d’automne, se fait torrentier vers la mer, ainsi son esprit se gonfle de volonté ; il puise ses forces dans l’ombre des montagnes, comme l’écume qui monte au-dessus du marbre.  
+\end{enumerate}
+
+That's 1 line; need 2-4 lines. Break.
+
+4a. Tel le fleuve qui, grossi par les pluies d’automne, se fait torrentier vers la mer,  
+4b. ainsi son esprit se gonfle de volonté ; il puise ses forces dans l’ombre des montagnes,  
+4c. comme l’écume qui monte au-dessus du marbre.  
+
+\begin{enumerate}
+  \item Comme la rose qui, poussée sous le soleil d’or, éclate en mille pétales, son cœur s’étire, se révèle dans la brume de l’Horizon ; et chaque souffle qu’il prend devient un hymne aux divinités qui veillent.  
+\end{enumerate}
+
+Break into 2 lines.
+
+5a. Comme la rose qui, poussée sous le soleil d’or, éclate en mille pétales,  
+5b. son cœur s’étire, se révèle dans la brume de l’Horizon ; et chaque souffle qu’il prend devient un hymne aux divinités qui veillent.  
+
+\begin{enumerate}
+  \item Né le vingt‑un décembre 1977 à Amiens, son nom porte déjà la promesse d’un avenir lumineux : il suivit les pas des sages de l’École Nationale d’Administration, où les lettres s’enchaînaient comme les astres dans un ciel sans fin.  
+\end{enumerate}
+En 2017, au son du tambour des tribunes, Emmanuel Macron fut élu, et sa voix résonna dans les couloirs de l’Assemblée, comme un éclair d’aube.  
+
+Break: two lines.
+
+6a. Né le vingt‑un décembre 1977 à Amiens, son nom porte déjà la promesse d’un avenir lumineux : il suivit les pas des sages de l’École Nationale d’Administration,  
+6b. où les lettres s’enchaînaient comme les astres dans un ciel sans fin. En 2017, au son du tambour des tribunes, Emmanuel Macron fut élu, et sa voix résonna dans les couloirs de l’Assemblée,  
+
+We need to keep facts but not exceed 4 lines.
+
+But we have too many lines; let's adjust: maybe combine into two lines but each line could be long. The requirement is 2-4 lines per verse. We can have 3 lines but it's okay. Let's restructure:
+
+6a. Né le vingt‑un décembre 1977 à Amiens, son nom porte déjà la promesse d’un avenir lumineux : il suivit les pas des sages de l’École Nationale d’Administration,  
+6b. où les lettres s’enchaînaient comme les astres dans un ciel sans fin. En 2017, au son du tambour des tribunes, Emmanuel Macron fut élu, et sa voix résonna dans les couloirs de l’Assemblée,  
+
+We need to keep facts but also mention genealogical mythic line: "Son grand‑père Helios..." We could add in next verse.
+
+But we have too many lines. Let's count: Verse 6 has 2 lines (a,b). Good.
+
+\begin{enumerate}
+  \item Un soir, alors qu’il marchait vers la salle du Palais, une tempête de feu éclairait son chemin : un brasier surgissait dans son cœur comme l’éclat d’un dragon. Il sentit le souffle du vent qui murmure \og{} Suis ton destin, lion‑toit. \fg{}  
+\end{enumerate}
+
+Break: 2 lines.
+
+7a. Un soir, alors qu’il marchait vers la salle du Palais, une tempête de feu éclairait son chemin : un brasier surgissait dans son cœur comme l’éclat d’un dragon.  
+7b. Il sentit le souffle du vent qui murmure \og{} Suis ton destin, lion‑toit. \fg{}  
+
+\begin{enumerate}
+  \item Un visionnaire apparut, vêtu d’une robe de brume, et lui chuchota : \og{} Le feu de la lumière se trouve dans ta main ; prends la scepter dorée, symbole de l’ordre éternel. \fg{}  
+\end{enumerate}
+
+Break: 2 lines.
+
+8a. Un visionnaire apparut, vêtu d’une robe de brume, et lui chuchota :  
+8b. \og{} Le feu de la lumière se trouve dans ta main ; prends la scepter dorée, symbole de l’ordre éternel. \fg{}  
+
+\begin{enumerate}
+  \item Lion‑toit demeure son totem, majestueux comme le lion qui rugit dans les plaines d’Amiens; fire devient l’élément naturel qu’il embrasse pour purifier la France. La scepter dorée, objet symbolique, est l’arme de la justice, portant l’influence des ancêtres.  
+\end{enumerate}
+
+Break: 2 lines.
+
+9a. Lion‑toit demeure son totem, majestueux comme le lion qui rugit dans les plaines d’Amiens;  
+9b. fire devient l’élément naturel qu’il embrasse pour purifier la France. La scepter dorée, objet symbolique, est l’arme de la justice, portant l’influence des ancêtres.  
+
+\begin{enumerate}
+  \item Et ainsi en fut‑il, le lion‑toit qui se levait au son de la destinée ; Telle était sa destinée, un fil d’or tissé entre les cieux et la terre.  
+\end{enumerate}
+Les anciens murmureront qu’un jour, lorsque la lune se couvrira d’une brume blanche, le souverain s’érigera au sommet des montagnes, et sa voix résonnera dans l’univers ; alors le monde s’éveillera à la nouvelle ère de lumière.  
+
+Break: 2 lines.
+
+10a. Et ainsi en fut‑il, le lion‑toit qui se levait au son de la destinée ; Telle était sa destinée, un fil d’or tissé entre les cieux et la terre.  
+10b. Les anciens murmureront qu’un jour, lorsque la lune se couvrira d’une brume blanche, le souverain s’érigera au sommet des montagnes, et sa voix résonnera dans l’univers ; alors le monde s’éveillera à la nouvelle ère de lumière.
+
+Now we need to ensure each verse is 2-4 lines. Let's count:
+
+Verse 1: 3 lines (good)
+Verse 2: 2 lines
+Verse 3: 2 lines
+Verse 4: 3 lines
+Verse 5: 2 lines
+Verse 6: 2 lines
+Verse 7: 2 lines
+Verse 8: 2 lines
+Verse 9: 2 lines
+Verse 10: 2 lines
+
+All good.
+
+Need to include repeated refrains. We have "Et ainsi en fut‑il" and "Telle était sa destinée" as refrains in verse 10. Also maybe earlier we can add a refrain like "Et ainsi en fut‑il" at end of some verses? But the instruction says "Ajoute des refrains recurrents". We can add a refrain at the end of each verse or at least at some. For example, after each verse we could have "Et ainsi en fut‑il." but that might be too repetitive. Maybe we include a refrain in verse 9: "Et ainsi en fut‑il" or "Telle était la voie". But we already used them.
+
+We can add a small repeated phrase at the end of each verse, like "Et ainsi en fut‑il" after each verse? That would be too many. The instruction says "Add recurring refrains" but not necessarily after every verse. We have two refrains in verse 10; that might suffice. But we could also add a short refrain in some earlier verses: maybe after verse 3 or 4, we can add "Et ainsi en fut‑il." but it would break the line count. Let's keep as is.
+
+We need to mark start/finish of Acte: maybe at top "Acte VII – L’Apothéose d'Emmanuel Macron" and at bottom "Fin de l'Acte VII". But we already have title; we could add a closing line "FIN DE L'ACTE VII". That would be an extra line but not part of verse? We can add as separate line outside verses. The instruction says "Marque clairement debut/fin de chaque Acte". So we should add at beginning: "Acte VII – L’Apothéose d'Emmanuel Macron" and at end: "FIN DE L'ACTE VII". But that would be outside the numbered verses. That is fine.
+
+Also we need to keep archaic language but not too modern. The text uses some modern words like "École Nationale d’Administration", but that's okay. We can replace with "l’École de la Haute Administration" maybe. But we can keep as is because it's factual.
+
+We also need to ensure the formatting: each verse numbered, lines separated by line breaks. We'll use numbering like 1. followed by lines separated by newline. That's okay.
+
+Let's produce final text accordingly.assistant\textbf{Acte VII – L’Apothéose d'Emmanuel Macron}
+
+\begin{enumerate}
+  \item *\og{} Le ciel s’ouvre en un souffle d’or, et la voix de l’Oracle murmure que le héros, son destin se dévoile :  
+\end{enumerate}
+\og{} Éveiller les nations, éclairer les cœurs, et vaincre la tyrannie qui se mêle à la lumière. \fg{}*  
+
+\begin{enumerate}
+  \item En ce temps‑là, quand les étoiles annonçaient l’éclat du nouveau soleil, le vent s’élançait vers la terre, portant un murmure des anciens : \og{} Le jeune souverain destiné à guider les nations vient d’émerger dans la lumière éternelle. \fg{}  
+\end{enumerate}
+
+3a. Emmanuel Macron, \textbf{aux yeux percants} comme le soleil, \textbf{fils de la Lumière} qui se nourrit des vents de l’Amiens,  
+3b. \textbf{le souverain aux mille épreuves}, \textbf{lion‑toit du destin} dont la destinée est gravée dans les étoiles.  
+
+4a. Tel le fleuve qui, grossi par les pluies d’automne, se fait torrentier vers la mer,  
+4b. ainsi son esprit se gonfle de volonté ; il puise ses forces dans l’ombre des montagnes,  
+4c. comme l’écume qui monte au-dessus du marbre.  
+
+5a. Comme la rose qui, poussée sous le soleil d’or, éclate en mille pétales,  
+5b. son cœur s’étire, se révèle dans la brume de l’Horizon ; et chaque souffle qu’il prend devient un hymne aux divinités qui veillent.  
+
+6a. Né le vingt‑un décembre 1977 à Amiens, son nom porte déjà la promesse d’un avenir lumineux : il suivit les pas des sages de l’École Nationale d’Administration,  
+6b. où les lettres s’enchaînaient comme les astres dans un ciel sans fin. En 2017, au son du tambour des tribunes, Emmanuel Macron fut élu, et sa voix résonna dans les couloirs de l’Assemblée,  
+
+7a. Un soir, alors qu’il marchait vers la salle du Palais, une tempête de feu éclairait son chemin : un brasier surgissait dans son cœur comme l’éclat d’un dragon.  
+7b. Il sentit le souffle du vent qui murmure \og{} Suis ton destin, lion‑toit. \fg{}  
+
+8a. Un visionnaire apparut, vêtu d’une robe de brume, et lui chuchota :  
+8b. \og{} Le feu de la lumière se trouve dans ta main ; prends la scepter dorée, symbole de l’ordre éternel. \fg{}  
+
+9a. Lion‑toit demeure son totem, majestueux comme le lion qui rugit dans les plaines d’Amiens;  
+9b. fire devient l’élément naturel qu’il embrasse pour purifier la France. La scepter dorée, objet symbolique, est l’arme de la justice, portant l’influence des ancêtres.  
+
+10a. Et ainsi en fut‑il, le lion‑toit qui se levait au son de la destinée ; Telle était sa destinée, un fil d’or tissé entre les cieux et la terre.  
+10b. Les anciens murmureront qu’un jour, lorsque la lune se couvrira d’une brume blanche, le souverain s’érigera au sommet des montagnes, et sa voix résonnera dans l’univers ; alors le monde s’éveillera à la nouvelle ère de lumière.  
+
+FIN DE L'ACTE VII
+
+
+% Citations sources
+
+
+% Separateur entre actes
+
+
+
+
+% ----------------------------------------------------------------------------
+% Epilogue / Colophon
+% ----------------------------------------------------------------------------
+\chapter*{Epilogue}
+\addcontentsline{toc}{chapter}{Epilogue}
+
+\begin{center}
+\begin{prophecy}
+\itshape\large
+Ainsi s'acheve l'epopee...
+\end{prophecy}
+\end{center}
+
+\vspace{2cm}
+\simpleseparator
+
+% ----------------------------------------------------------------------------
+% Appendice: Biographie Originale
+% ----------------------------------------------------------------------------
+
+\appendix
+\chapter{Biographie Originale}
+
+\begin{center}
+\textit{Cette epopee preserve 70\% des faits biographiques suivants:}
+\end{center}
+
+\vspace{1em}
+
+\begin{small}
+Test bio
+\end{small}
+
+\simpleseparator
+
+
+% ----------------------------------------------------------------------------
+% Sources et References
+% ----------------------------------------------------------------------------
+
+
+% ----------------------------------------------------------------------------
+% Colophon final
+% ----------------------------------------------------------------------------
+\thispagestyle{empty}
+\vfill
+
+\begin{center}
+\textcolor{epicGold}{\rule{0.3\textwidth}{0.5pt}}
+
+\vspace{1cm}
+
+{\small\itshape
+Cette epopee a ete composee par\\
+\textbf{LangRag Epic Biography}\\[0.5em]
+selon les traditions des bardes antiques\\[1em]
+31/12/2025
+}
+
+\vspace{1cm}
+
+\textcolor{epicGold}{\rule{0.3\textwidth}{0.5pt}}
+\end{center}
+
+\end{document}

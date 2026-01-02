@@ -1,0 +1,14 @@
+{
+  "total": 3,
+  "analyzed": 3,
+  "errors": 0,
+  "skipped": 0,
+  "fallback_count": 0,
+  "start_time": "2025-12-27T06:42:38.985839",
+  "profile": "astrologer",
+  "input_dir": "data\\raw\\test_astrology",
+  "output_dir": "F:\\AI-GPU-DEV\\DEV\\langRag\\data\\chunking_configs\\astrologer",
+  "duration_seconds": 132.15531492233276,
+  "end_time": "2025-12-27T06:44:51.141154",
+  "avg_time_per_doc": 44.05177164077759
+}

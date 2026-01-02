@@ -1,0 +1,22 @@
+{
+  "healing_type": "recouvrement_ame_baleine",
+  "raw_data": {
+    "categorie": "recouvrement_ame",
+    "monde_astral": "monde_milieu",
+    "nature_blocage": "fortuit",
+    "ages_cibles": [
+      "3 ans"
+    ],
+    "processus_clefs": [
+      "digestion_par_sol",
+      "comblement_trou"
+    ],
+    "animaux_intervenants": [
+      "baleine"
+    ],
+    "couplage": "recouvrement_animal",
+    "frequency": 2
+  },
+  "card_content": "## 1. Identification\n- Nom: recouvrement_ame_baleine  \n- Fréquence: 2 occurrences documentées  \n- Récits sources: 0 récits  \n\n## 2. Typologie Flamingo\n- **Catégorie**: recouvrement_ame  \n- **Monde astral**: monde_milieu  \n- **Nature blocage**: fortuit  \n- **Couplage**: recouvrement_animal  \n\n## 3. Âges Ciblés (Fragments d'Âme)  \n3 ans  \n\n## 4. Processus Clefs Observés  \ndigestion_par_sol, comblement_trou  \n\n## 5. Animaux Intervenants  \nbaleine  \n\n## 6. Citations Textuelles du Corpus  \nNon documenté dans le corpus analysé  \n\n## 7. Récits Sources  \nNon documenté dans le corpus analysé",
+  "generated_at": "2025-12-25T12:04:15.680899"
+}

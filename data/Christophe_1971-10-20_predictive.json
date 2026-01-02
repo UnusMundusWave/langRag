@@ -1,0 +1,7486 @@
+{
+  "subject": "Christophe",
+  "birth_date": "1971-10-20",
+  "events": [
+    {
+      "category": "Transit",
+      "planet": "Lilith",
+      "event": "Lilith sur Soleil (Ombre/Intensité)",
+      "date": "1972-01-20",
+      "age": 0.25,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Chiron",
+      "event": "Retour de Chiron (Sagesse/Guérison)",
+      "date": "1972-02-20",
+      "age": 0.33,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Retour de Saturne (Maturité)",
+      "date": "1972-04-27",
+      "age": 0.52,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Retour d'Uranus (84 ans)",
+      "date": "1972-05-17",
+      "age": 0.57,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Lilith",
+      "event": "Lilith sur Vénus (Ombre/Intensité)",
+      "date": "1972-05-25",
+      "age": 0.6,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Retour d'Uranus (84 ans)",
+      "date": "1972-07-26",
+      "age": 0.77,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "1972-09-28",
+      "age": 0.94,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "1972-11-10",
+      "age": 1.06,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Ascendant (Fluidité)",
+      "date": "1973-02-15",
+      "age": 1.33,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Milieu du Ciel (MC) (Test de Réalité)",
+      "date": "1973-07-15",
+      "age": 1.74,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Fond du Ciel (FC) (Blocage/Responsabilité)",
+      "date": "1973-07-15",
+      "age": 1.74,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Ascendant (Obstacle/Effort)",
+      "date": "1973-07-18",
+      "age": 1.74,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Descendant (Obstacle/Effort)",
+      "date": "1973-07-18",
+      "age": 1.74,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "1973-09-21",
+      "age": 1.92,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "1973-11-25",
+      "age": 2.1,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Conjonction Uranus-Soleil (Majeur)",
+      "date": "1973-12-01",
+      "age": 2.12,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Ascendant (Obstacle/Effort)",
+      "date": "1974-02-02",
+      "age": 2.29,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Descendant (Obstacle/Effort)",
+      "date": "1974-02-02",
+      "age": 2.29,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Milieu du Ciel (MC) (Test de Réalité)",
+      "date": "1974-02-14",
+      "age": 2.32,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Fond du Ciel (FC) (Blocage/Responsabilité)",
+      "date": "1974-02-14",
+      "age": 2.32,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Soleil (Fluidité)",
+      "date": "1974-02-20",
+      "age": 2.34,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Milieu du Ciel (MC) (Fluidité)",
+      "date": "1974-02-27",
+      "age": 2.36,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Milieu du Ciel (MC) (Test de Réalité)",
+      "date": "1974-03-13",
+      "age": 2.4,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Fond du Ciel (FC) (Blocage/Responsabilité)",
+      "date": "1974-03-13",
+      "age": 2.4,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Ascendant (Obstacle/Effort)",
+      "date": "1974-03-25",
+      "age": 2.43,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Descendant (Obstacle/Effort)",
+      "date": "1974-03-25",
+      "age": 2.43,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Conjonction Uranus-Soleil (Majeur)",
+      "date": "1974-04-07",
+      "age": 2.46,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "1974-09-10",
+      "age": 2.89,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Conjonction Uranus-Soleil (Majeur)",
+      "date": "1974-09-18",
+      "age": 2.91,
+      "importance": "Haute"
+    },
+    {
+      "category": "Progression",
+      "planet": "Ascendant",
+      "event": "Ascendant Progressé entre en Balance",
+      "date": "1974 (approx)",
+      "age": 3,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Progression",
+      "planet": "MC",
+      "event": "MC Progressé entre en Cancer",
+      "date": "1974 (approx)",
+      "age": 3,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "1974-10-22",
+      "age": 3.01,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Soleil (Obstacle/Effort)",
+      "date": "1975-08-12",
+      "age": 3.81,
+      "importance": "Haute"
+    },
+    {
+      "category": "Progression",
+      "planet": "Soleil",
+      "event": "Soleil entre en Scorpion",
+      "date": "1975 (approx)",
+      "age": 4,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "1975-11-05",
+      "age": 4.04,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Eclipse",
+      "planet": "Luminaires",
+      "event": "Éclipse Solaire conjointe Vénus Natal (Activateur de Destin)",
+      "date": "1975-11-03",
+      "age": 4.04,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Conjonction Uranus-Lune (Majeur)",
+      "date": "1975-12-04",
+      "age": 4.12,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "1976-01-19",
+      "age": 4.25,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Soleil (Obstacle/Effort)",
+      "date": "1976-03-18",
+      "age": 4.41,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Soleil (Obstacle/Effort)",
+      "date": "1976-04-05",
+      "age": 4.46,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Conjonction Uranus-Lune (Majeur)",
+      "date": "1976-04-25",
+      "age": 4.51,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Noeud Nord sur Vénus (Alignement Karmique)",
+      "date": "1976-07-10",
+      "age": 4.72,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Lune (Obstacle/Effort)",
+      "date": "1976-07-18",
+      "age": 4.74,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Ascendant (Fluidité)",
+      "date": "1976-08-08",
+      "age": 4.8,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "1976-08-21",
+      "age": 4.84,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Noeud Nord sur Lune (Alignement Karmique)",
+      "date": "1976-09-03",
+      "age": 4.87,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Conjonction Uranus-Lune (Majeur)",
+      "date": "1976-09-21",
+      "age": 4.92,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "1976-10-03",
+      "age": 4.95,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Ascendant (Fluidité)",
+      "date": "1976-11-01",
+      "age": 5.03,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Noeud Nord sur Soleil (Alignement Karmique)",
+      "date": "1977-02-16",
+      "age": 5.33,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Ascendant (Fluidité)",
+      "date": "1977-03-26",
+      "age": 5.43,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Soleil (Fluidité)",
+      "date": "1977-07-30",
+      "age": 5.78,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Milieu du Ciel (MC) (Expansion/Chance)",
+      "date": "1977-08-09",
+      "age": 5.8,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "1977-12-14",
+      "age": 6.15,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Milieu du Ciel (MC) (Expansion/Chance)",
+      "date": "1978-01-16",
+      "age": 6.24,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Soleil (Fluidité)",
+      "date": "1978-02-16",
+      "age": 6.32,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Soleil (Fluidité)",
+      "date": "1978-02-24",
+      "age": 6.35,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "1978-03-04",
+      "age": 6.37,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Milieu du Ciel (MC) (Expansion/Chance)",
+      "date": "1978-03-26",
+      "age": 6.43,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Noeud Nord sur Ascendant (Alignement Karmique)",
+      "date": "1978-07-23",
+      "age": 6.75,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "1978-08-01",
+      "age": 6.78,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "1978-09-14",
+      "age": 6.9,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "1980-01-18",
+      "age": 8.25,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "1980-04-07",
+      "age": 8.47,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "1980-07-07",
+      "age": 8.71,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "1980-08-23",
+      "age": 8.84,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Milieu du Ciel (MC) (Obstacle/Effort)",
+      "date": "1980-09-04",
+      "age": 8.88,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Fond du Ciel (FC) (Obstacle/Effort)",
+      "date": "1980-09-04",
+      "age": 8.88,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Ascendant (Test de Réalité)",
+      "date": "1980-09-08",
+      "age": 8.89,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Descendant (Blocage/Responsabilité)",
+      "date": "1980-09-08",
+      "age": 8.89,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Ascendant (Expansion/Chance)",
+      "date": "1980-10-19",
+      "age": 9.0,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Lilith",
+      "event": "Lilith sur Soleil (Ombre/Intensité)",
+      "date": "1980-11-25",
+      "age": 9.1,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Inversion des Noeuds (Cycle Karmique)",
+      "date": "1980-12-31",
+      "age": 9.2,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Lilith",
+      "event": "Lilith sur Vénus (Ombre/Intensité)",
+      "date": "1981-03-31",
+      "age": 9.45,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Soleil (Expansion/Chance)",
+      "date": "1981-11-08",
+      "age": 10.05,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Milieu du Ciel (MC) (Fluidité)",
+      "date": "1981-11-16",
+      "age": 10.08,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Conjonction Pluton-Soleil (Majeur)",
+      "date": "1981-12-06",
+      "age": 10.13,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "1981-12-12",
+      "age": 10.15,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "1982-02-21",
+      "age": 10.34,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Conjonction Pluton-Soleil (Majeur)",
+      "date": "1982-03-26",
+      "age": 10.43,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "1982-05-12",
+      "age": 10.56,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Eclipse",
+      "planet": "Luminaires",
+      "event": "Éclipse Solaire conjointe Milieu du Ciel (MC) Natal (Activateur de Destin)",
+      "date": "1982-06-21",
+      "age": 10.67,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "1982-07-27",
+      "age": 10.77,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Conjonction Pluton-Soleil (Majeur)",
+      "date": "1982-10-01",
+      "age": 10.95,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Soleil (Test de Réalité)",
+      "date": "1982-10-26",
+      "age": 11.02,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Opposition Neptune-Milieu du Ciel (MC) (Confrontation)",
+      "date": "1983-01-21",
+      "age": 11.26,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Conjonction Neptune-Fond du Ciel (FC) (Majeur)",
+      "date": "1983-01-21",
+      "age": 11.26,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Retour de Jupiter",
+      "date": "1983-01-31",
+      "age": 11.28,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Ascendant (Tension)",
+      "date": "1983-02-03",
+      "age": 11.29,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Descendant (Tension)",
+      "date": "1983-02-03",
+      "age": 11.29,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Retour de Jupiter",
+      "date": "1983-05-25",
+      "age": 11.59,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Ascendant (Tension)",
+      "date": "1983-05-30",
+      "age": 11.61,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Descendant (Tension)",
+      "date": "1983-05-30",
+      "age": 11.61,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Opposition Neptune-Milieu du Ciel (MC) (Confrontation)",
+      "date": "1983-06-15",
+      "age": 11.65,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Conjonction Neptune-Fond du Ciel (FC) (Majeur)",
+      "date": "1983-06-15",
+      "age": 11.65,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Retour de Jupiter",
+      "date": "1983-09-29",
+      "age": 11.94,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Lune (Test de Réalité)",
+      "date": "1983-10-13",
+      "age": 11.98,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "1983-11-15",
+      "age": 12.07,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Opposition Neptune-Milieu du Ciel (MC) (Confrontation)",
+      "date": "1983-11-24",
+      "age": 12.1,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Conjonction Neptune-Fond du Ciel (FC) (Majeur)",
+      "date": "1983-11-24",
+      "age": 12.1,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Ascendant (Tension)",
+      "date": "1983-12-06",
+      "age": 12.13,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Descendant (Tension)",
+      "date": "1983-12-06",
+      "age": 12.13,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "1984-01-03",
+      "age": 12.21,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "1984-04-06",
+      "age": 12.46,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "1984-06-20",
+      "age": 12.67,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Ascendant (Fluidité)",
+      "date": "1985-01-30",
+      "age": 13.28,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "1985-10-25",
+      "age": 14.01,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Conjonction Pluton-Lune (Majeur)",
+      "date": "1985-11-08",
+      "age": 14.05,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "1985-12-08",
+      "age": 14.14,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Soleil (Fluidité)",
+      "date": "1986-02-04",
+      "age": 14.29,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Milieu du Ciel (MC) (Fluidité)",
+      "date": "1986-02-12",
+      "age": 14.32,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Conjonction Pluton-Lune (Majeur)",
+      "date": "1986-05-28",
+      "age": 14.6,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "1986-06-10",
+      "age": 14.64,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "1986-08-14",
+      "age": 14.82,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Conjonction Pluton-Lune (Majeur)",
+      "date": "1986-08-30",
+      "age": 14.86,
+      "importance": "Haute"
+    },
+    {
+      "category": "Eclipse",
+      "planet": "Luminaires",
+      "event": "Éclipse Solaire conjointe Ascendant Natal (Activateur de Destin)",
+      "date": "1987-09-23",
+      "age": 15.92,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "1987-10-06",
+      "age": 15.96,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "1987-11-18",
+      "age": 16.08,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Opposition Uranus-Milieu du Ciel (MC) (Confrontation)",
+      "date": "1988-01-06",
+      "age": 16.21,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Conjonction Uranus-Fond du Ciel (FC) (Majeur)",
+      "date": "1988-01-06",
+      "age": 16.21,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Ascendant (Tension)",
+      "date": "1988-01-13",
+      "age": 16.23,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Descendant (Tension)",
+      "date": "1988-01-13",
+      "age": 16.23,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Milieu du Ciel (MC) (Blocage/Responsabilité)",
+      "date": "1988-01-23",
+      "age": 16.26,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Fond du Ciel (FC) (Test de Réalité)",
+      "date": "1988-01-23",
+      "age": 16.26,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Ascendant (Obstacle/Effort)",
+      "date": "1988-01-27",
+      "age": 16.27,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Descendant (Obstacle/Effort)",
+      "date": "1988-01-27",
+      "age": 16.27,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Ascendant (Obstacle/Effort)",
+      "date": "1988-07-02",
+      "age": 16.7,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Descendant (Obstacle/Effort)",
+      "date": "1988-07-02",
+      "age": 16.7,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Ascendant (Tension)",
+      "date": "1988-07-06",
+      "age": 16.71,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Descendant (Tension)",
+      "date": "1988-07-06",
+      "age": 16.71,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Milieu du Ciel (MC) (Blocage/Responsabilité)",
+      "date": "1988-07-08",
+      "age": 16.72,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Fond du Ciel (FC) (Test de Réalité)",
+      "date": "1988-07-08",
+      "age": 16.72,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Ascendant (Fluidité)",
+      "date": "1988-07-12",
+      "age": 16.73,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Opposition Uranus-Milieu du Ciel (MC) (Confrontation)",
+      "date": "1988-07-18",
+      "age": 16.74,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Conjonction Uranus-Fond du Ciel (FC) (Majeur)",
+      "date": "1988-07-18",
+      "age": 16.74,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "1988-08-28",
+      "age": 16.86,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Milieu du Ciel (MC) (Blocage/Responsabilité)",
+      "date": "1988-10-20",
+      "age": 17.0,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Fond du Ciel (FC) (Test de Réalité)",
+      "date": "1988-10-20",
+      "age": 17.0,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Opposition Uranus-Milieu du Ciel (MC) (Confrontation)",
+      "date": "1988-10-22",
+      "age": 17.01,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Conjonction Uranus-Fond du Ciel (FC) (Majeur)",
+      "date": "1988-10-22",
+      "age": 17.01,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Ascendant (Obstacle/Effort)",
+      "date": "1988-10-25",
+      "age": 17.02,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Descendant (Obstacle/Effort)",
+      "date": "1988-10-25",
+      "age": 17.02,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "1988-10-27",
+      "age": 17.02,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Ascendant (Tension)",
+      "date": "1988-11-01",
+      "age": 17.03,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Descendant (Tension)",
+      "date": "1988-11-01",
+      "age": 17.03,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Ascendant (Fluidité)",
+      "date": "1988-12-13",
+      "age": 17.15,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Ascendant (Fluidité)",
+      "date": "1989-02-26",
+      "age": 17.36,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Soleil (Fluidité)",
+      "date": "1989-07-12",
+      "age": 17.73,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Milieu du Ciel (MC) (Expansion/Chance)",
+      "date": "1989-07-21",
+      "age": 17.75,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "1989-09-17",
+      "age": 17.91,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Lilith",
+      "event": "Lilith sur Soleil (Ombre/Intensité)",
+      "date": "1989-09-30",
+      "age": 17.95,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "1989-10-29",
+      "age": 18.03,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Lilith",
+      "event": "Lilith sur Vénus (Ombre/Intensité)",
+      "date": "1990-02-04",
+      "age": 18.29,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "1990-10-22",
+      "age": 19.01,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "1990-12-31",
+      "age": 19.2,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Soleil (Obstacle/Effort)",
+      "date": "1991-01-04",
+      "age": 19.21,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Lune (Obstacle/Effort)",
+      "date": "1991-03-31",
+      "age": 19.44,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Lune (Obstacle/Effort)",
+      "date": "1991-07-04",
+      "age": 19.7,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "1991-08-29",
+      "age": 19.86,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "1991-10-11",
+      "age": 19.97,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Eclipse",
+      "planet": "Luminaires",
+      "event": "Éclipse Lunaire conjointe Milieu du Ciel (MC) Natal (Activateur de Destin)",
+      "date": "1991-12-21",
+      "age": 20.17,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Lune (Obstacle/Effort)",
+      "date": "1991-12-25",
+      "age": 20.18,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Ascendant (Expansion/Chance)",
+      "date": "1992-10-02",
+      "age": 20.95,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "1992-11-30",
+      "age": 21.11,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "1993-02-13",
+      "age": 21.32,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "1993-08-09",
+      "age": 21.8,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "1993-09-21",
+      "age": 21.92,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Soleil (Expansion/Chance)",
+      "date": "1993-10-23",
+      "age": 22.01,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Milieu du Ciel (MC) (Fluidité)",
+      "date": "1993-10-31",
+      "age": 22.03,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Soleil (Tension)",
+      "date": "1994-04-06",
+      "age": 22.46,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Soleil (Tension)",
+      "date": "1994-05-25",
+      "age": 22.6,
+      "importance": "Haute"
+    },
+    {
+      "category": "Eclipse",
+      "planet": "Luminaires",
+      "event": "Éclipse Solaire conjointe Vénus Natal (Activateur de Destin)",
+      "date": "1994-11-03",
+      "age": 23.04,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "1995-01-04",
+      "age": 23.21,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Retour de Jupiter",
+      "date": "1995-01-09",
+      "age": 23.22,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Soleil (Tension)",
+      "date": "1995-01-11",
+      "age": 23.23,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Noeud Nord sur Vénus (Alignement Karmique)",
+      "date": "1995-01-30",
+      "age": 23.28,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "1995-03-25",
+      "age": 23.43,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Eclipse",
+      "planet": "Luminaires",
+      "event": "Éclipse Lunaire conjointe Soleil Natal (Activateur de Destin)",
+      "date": "1995-04-15",
+      "age": 23.49,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Noeud Nord sur Lune (Alignement Karmique)",
+      "date": "1995-06-01",
+      "age": 23.61,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Retour de Jupiter",
+      "date": "1995-07-09",
+      "age": 23.72,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "1995-07-18",
+      "age": 23.74,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Retour de Jupiter",
+      "date": "1995-08-27",
+      "age": 23.85,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "1995-09-01",
+      "age": 23.87,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Noeud Nord sur Soleil (Alignement Karmique)",
+      "date": "1995-11-23",
+      "age": 24.09,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Soleil (Tension)",
+      "date": "1996-02-08",
+      "age": 24.3,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Milieu du Ciel (MC) (Obstacle/Effort)",
+      "date": "1996-03-21",
+      "age": 24.42,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Fond du Ciel (FC) (Obstacle/Effort)",
+      "date": "1996-03-21",
+      "age": 24.42,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Ascendant (Blocage/Responsabilité)",
+      "date": "1996-03-25",
+      "age": 24.43,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Descendant (Test de Réalité)",
+      "date": "1996-03-25",
+      "age": 24.43,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Soleil (Tension)",
+      "date": "1996-07-28",
+      "age": 24.77,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Soleil (Tension)",
+      "date": "1996-12-10",
+      "age": 25.14,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "1996-12-29",
+      "age": 25.19,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Ascendant (Fluidité)",
+      "date": "1997-01-14",
+      "age": 25.24,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Lune (Tension)",
+      "date": "1997-02-02",
+      "age": 25.29,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "1997-02-07",
+      "age": 25.3,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "1997-03-13",
+      "age": 25.4,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Noeud Nord sur Ascendant (Alignement Karmique)",
+      "date": "1997-04-23",
+      "age": 25.51,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "1997-04-28",
+      "age": 25.52,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "1997-06-15",
+      "age": 25.65,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "1997-08-07",
+      "age": 25.8,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Lune (Tension)",
+      "date": "1997-09-13",
+      "age": 25.9,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Lune (Tension)",
+      "date": "1997-11-13",
+      "age": 26.07,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Soleil (Fluidité)",
+      "date": "1998-01-18",
+      "age": 26.25,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Milieu du Ciel (MC) (Fluidité)",
+      "date": "1998-01-26",
+      "age": 26.27,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Soleil (Blocage/Responsabilité)",
+      "date": "1998-05-05",
+      "age": 26.54,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Lilith",
+      "event": "Lilith sur Soleil (Ombre/Intensité)",
+      "date": "1998-08-06",
+      "age": 26.8,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "1998-11-24",
+      "age": 27.1,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Lilith",
+      "event": "Lilith sur Vénus (Ombre/Intensité)",
+      "date": "1998-12-11",
+      "age": 27.14,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "1999-01-17",
+      "age": 27.24,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "1999-03-19",
+      "age": 27.41,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Lune (Blocage/Responsabilité)",
+      "date": "1999-04-14",
+      "age": 27.48,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "1999-05-19",
+      "age": 27.58,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "1999-06-02",
+      "age": 27.62,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "1999-06-20",
+      "age": 27.67,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Inversion des Noeuds (Cycle Karmique)",
+      "date": "1999-09-29",
+      "age": 27.94,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Lune (Tension)",
+      "date": "2000-02-22",
+      "age": 28.34,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Ascendant (Fluidité)",
+      "date": "2000-06-22",
+      "age": 28.67,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Lune (Tension)",
+      "date": "2000-07-29",
+      "age": 28.77,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2000-11-01",
+      "age": 29.03,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2000-12-17",
+      "age": 29.16,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Lune (Tension)",
+      "date": "2000-12-26",
+      "age": 29.18,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2001-05-12",
+      "age": 29.56,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Retour de Saturne (Maturité)",
+      "date": "2001-06-04",
+      "age": 29.62,
+      "importance": "Haute"
+    },
+    {
+      "category": "Eclipse",
+      "planet": "Luminaires",
+      "event": "Éclipse Solaire conjointe Milieu du Ciel (MC) Natal (Activateur de Destin)",
+      "date": "2001-06-21",
+      "age": 29.67,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Soleil (Fluidité)",
+      "date": "2001-06-25",
+      "age": 29.68,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Milieu du Ciel (MC) (Expansion/Chance)",
+      "date": "2001-07-03",
+      "age": 29.7,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2001-07-21",
+      "age": 29.75,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Milieu du Ciel (MC) (Test de Réalité)",
+      "date": "2002-09-06",
+      "age": 30.88,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Fond du Ciel (FC) (Blocage/Responsabilité)",
+      "date": "2002-09-06",
+      "age": 30.88,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Ascendant (Obstacle/Effort)",
+      "date": "2002-09-13",
+      "age": 30.9,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Descendant (Obstacle/Effort)",
+      "date": "2002-09-13",
+      "age": 30.9,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2002-10-13",
+      "age": 30.98,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Ascendant (Obstacle/Effort)",
+      "date": "2002-11-08",
+      "age": 31.05,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Descendant (Obstacle/Effort)",
+      "date": "2002-11-08",
+      "age": 31.05,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Milieu du Ciel (MC) (Test de Réalité)",
+      "date": "2002-11-16",
+      "age": 31.07,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Fond du Ciel (FC) (Blocage/Responsabilité)",
+      "date": "2002-11-16",
+      "age": 31.07,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2002-11-25",
+      "age": 31.1,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Milieu du Ciel (MC) (Test de Réalité)",
+      "date": "2003-05-18",
+      "age": 31.58,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Fond du Ciel (FC) (Blocage/Responsabilité)",
+      "date": "2003-05-18",
+      "age": 31.58,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Ascendant (Obstacle/Effort)",
+      "date": "2003-05-21",
+      "age": 31.58,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Descendant (Obstacle/Effort)",
+      "date": "2003-05-21",
+      "age": 31.58,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2003-07-31",
+      "age": 31.78,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2003-09-29",
+      "age": 31.94,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Ascendant (Expansion/Chance)",
+      "date": "2004-09-17",
+      "age": 32.91,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2004-09-23",
+      "age": 32.93,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Soleil (Obstacle/Effort)",
+      "date": "2004-10-02",
+      "age": 32.95,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2004-11-05",
+      "age": 33.05,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Soleil (Obstacle/Effort)",
+      "date": "2004-12-15",
+      "age": 33.16,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Soleil (Obstacle/Effort)",
+      "date": "2005-06-15",
+      "age": 33.65,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Lune (Obstacle/Effort)",
+      "date": "2005-08-26",
+      "age": 33.85,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2005-10-03",
+      "age": 33.95,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Soleil (Expansion/Chance)",
+      "date": "2005-10-08",
+      "age": 33.97,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Milieu du Ciel (MC) (Fluidité)",
+      "date": "2005-10-16",
+      "age": 33.99,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Progression",
+      "planet": "Soleil",
+      "event": "Soleil entre en Sagittaire",
+      "date": "2005 (approx)",
+      "age": 34,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2005-12-12",
+      "age": 34.15,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Lune (Obstacle/Effort)",
+      "date": "2006-03-07",
+      "age": 34.38,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Lune (Obstacle/Effort)",
+      "date": "2006-05-04",
+      "age": 34.54,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2006-09-05",
+      "age": 34.88,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2006-10-17",
+      "age": 34.99,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Progression",
+      "planet": "MC",
+      "event": "MC Progressé entre en Lion",
+      "date": "2006 (approx)",
+      "age": 35,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Retour de Jupiter",
+      "date": "2006-12-23",
+      "age": 35.18,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Opposition Pluton-Milieu du Ciel (MC) (Confrontation)",
+      "date": "2007-01-28",
+      "age": 35.27,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Conjonction Pluton-Fond du Ciel (FC) (Majeur)",
+      "date": "2007-01-28",
+      "age": 35.27,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Carré Pluton-Ascendant (Tension)",
+      "date": "2007-02-13",
+      "age": 35.32,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Carré Pluton-Descendant (Tension)",
+      "date": "2007-02-13",
+      "age": 35.32,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Carré Pluton-Ascendant (Tension)",
+      "date": "2007-05-20",
+      "age": 35.58,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Carré Pluton-Descendant (Tension)",
+      "date": "2007-05-20",
+      "age": 35.58,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Opposition Pluton-Milieu du Ciel (MC) (Confrontation)",
+      "date": "2007-06-06",
+      "age": 35.63,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Conjonction Pluton-Fond du Ciel (FC) (Majeur)",
+      "date": "2007-06-06",
+      "age": 35.63,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Lilith",
+      "event": "Lilith sur Soleil (Ombre/Intensité)",
+      "date": "2007-06-12",
+      "age": 35.64,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Lilith",
+      "event": "Lilith sur Vénus (Ombre/Intensité)",
+      "date": "2007-10-16",
+      "age": 35.99,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2007-11-17",
+      "age": 36.08,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Opposition Pluton-Milieu du Ciel (MC) (Confrontation)",
+      "date": "2007-11-29",
+      "age": 36.11,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Conjonction Pluton-Fond du Ciel (FC) (Majeur)",
+      "date": "2007-11-29",
+      "age": 36.11,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Carré Pluton-Ascendant (Tension)",
+      "date": "2007-12-11",
+      "age": 36.14,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Carré Pluton-Descendant (Tension)",
+      "date": "2007-12-11",
+      "age": 36.14,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2008-01-31",
+      "age": 36.28,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2008-08-16",
+      "age": 36.82,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2008-09-28",
+      "age": 36.94,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Ascendant (Fluidité)",
+      "date": "2008-12-29",
+      "age": 37.19,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Soleil (Fluidité)",
+      "date": "2009-05-22",
+      "age": 37.59,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Soleil (Fluidité)",
+      "date": "2009-07-09",
+      "age": 37.72,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Milieu du Ciel (MC) (Obstacle/Effort)",
+      "date": "2009-10-11",
+      "age": 37.98,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Fond du Ciel (FC) (Obstacle/Effort)",
+      "date": "2009-10-11",
+      "age": 37.98,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Ascendant (Test de Réalité)",
+      "date": "2009-10-15",
+      "age": 37.99,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Descendant (Blocage/Responsabilité)",
+      "date": "2009-10-15",
+      "age": 37.99,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2009-12-21",
+      "age": 38.17,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Soleil (Fluidité)",
+      "date": "2009-12-30",
+      "age": 38.2,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Milieu du Ciel (MC) (Fluidité)",
+      "date": "2010-01-08",
+      "age": 38.22,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2010-03-11",
+      "age": 38.39,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Milieu du Ciel (MC) (Tension)",
+      "date": "2010-04-11",
+      "age": 38.47,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Fond du Ciel (FC) (Tension)",
+      "date": "2010-04-11",
+      "age": 38.47,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Opposition Uranus-Ascendant (Confrontation)",
+      "date": "2010-04-19",
+      "age": 38.49,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Conjonction Uranus-Descendant (Majeur)",
+      "date": "2010-04-19",
+      "age": 38.49,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Ascendant (Test de Réalité)",
+      "date": "2010-05-05",
+      "age": 38.54,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Descendant (Blocage/Responsabilité)",
+      "date": "2010-05-05",
+      "age": 38.54,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Milieu du Ciel (MC) (Obstacle/Effort)",
+      "date": "2010-05-18",
+      "age": 38.58,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Fond du Ciel (FC) (Obstacle/Effort)",
+      "date": "2010-05-18",
+      "age": 38.58,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Milieu du Ciel (MC) (Obstacle/Effort)",
+      "date": "2010-06-12",
+      "age": 38.64,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Fond du Ciel (FC) (Obstacle/Effort)",
+      "date": "2010-06-12",
+      "age": 38.64,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Ascendant (Test de Réalité)",
+      "date": "2010-06-25",
+      "age": 38.68,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Descendant (Blocage/Responsabilité)",
+      "date": "2010-06-25",
+      "age": 38.68,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2010-07-27",
+      "age": 38.77,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2010-09-09",
+      "age": 38.89,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Opposition Uranus-Ascendant (Confrontation)",
+      "date": "2010-09-27",
+      "age": 38.94,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Conjonction Uranus-Descendant (Majeur)",
+      "date": "2010-09-27",
+      "age": 38.94,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Milieu du Ciel (MC) (Tension)",
+      "date": "2010-10-08",
+      "age": 38.97,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Fond du Ciel (FC) (Tension)",
+      "date": "2010-10-08",
+      "age": 38.97,
+      "importance": "Haute"
+    },
+    {
+      "category": "Eclipse",
+      "planet": "Luminaires",
+      "event": "Éclipse Lunaire conjointe Milieu du Ciel (MC) Natal (Activateur de Destin)",
+      "date": "2010-12-21",
+      "age": 39.17,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Milieu du Ciel (MC) (Tension)",
+      "date": "2011-01-31",
+      "age": 39.28,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Fond du Ciel (FC) (Tension)",
+      "date": "2011-01-31",
+      "age": 39.28,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Opposition Uranus-Ascendant (Confrontation)",
+      "date": "2011-02-09",
+      "age": 39.31,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Conjonction Uranus-Descendant (Majeur)",
+      "date": "2011-02-09",
+      "age": 39.31,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Soleil (Test de Réalité)",
+      "date": "2011-12-04",
+      "age": 40.12,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2012-01-25",
+      "age": 40.27,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2012-04-14",
+      "age": 40.48,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Soleil (Test de Réalité)",
+      "date": "2012-04-16",
+      "age": 40.49,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Ascendant (Fluidité)",
+      "date": "2012-06-04",
+      "age": 40.62,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2012-06-30",
+      "age": 40.7,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2012-08-17",
+      "age": 40.83,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Soleil (Test de Réalité)",
+      "date": "2012-08-30",
+      "age": 40.86,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Lune (Test de Réalité)",
+      "date": "2012-11-17",
+      "age": 41.08,
+      "importance": "Haute"
+    },
+    {
+      "category": "Eclipse",
+      "planet": "Luminaires",
+      "event": "Éclipse Lunaire conjointe Lune Natal (Activateur de Destin)",
+      "date": "2013-04-25",
+      "age": 41.51,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Soleil (Fluidité)",
+      "date": "2013-06-09",
+      "age": 41.63,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Lune (Test de Réalité)",
+      "date": "2013-06-18",
+      "age": 41.66,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Milieu du Ciel (MC) (Expansion/Chance)",
+      "date": "2013-06-17",
+      "age": 41.66,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Lune (Test de Réalité)",
+      "date": "2013-07-27",
+      "age": 41.77,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Noeud Nord sur Vénus (Alignement Karmique)",
+      "date": "2013-08-23",
+      "age": 41.84,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2013-12-04",
+      "age": 42.12,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Noeud Nord sur Lune (Alignement Karmique)",
+      "date": "2014-01-03",
+      "age": 42.21,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2014-02-13",
+      "age": 42.32,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2014-02-28",
+      "age": 42.36,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2014-03-16",
+      "age": 42.4,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Eclipse",
+      "planet": "Luminaires",
+      "event": "Éclipse Lunaire conjointe Soleil Natal (Activateur de Destin)",
+      "date": "2014-04-15",
+      "age": 42.49,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Crise de la Quarantaine (Opposition Uranus)",
+      "date": "2014-05-14",
+      "age": 42.57,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2014-05-19",
+      "age": 42.58,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Noeud Nord sur Soleil (Alignement Karmique)",
+      "date": "2014-06-26",
+      "age": 42.68,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2014-07-18",
+      "age": 42.74,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Crise de la Quarantaine (Opposition Uranus)",
+      "date": "2014-10-02",
+      "age": 42.95,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Crise de la Quarantaine (Opposition Uranus)",
+      "date": "2015-03-06",
+      "age": 43.38,
+      "importance": "Haute"
+    },
+    {
+      "category": "Progression",
+      "planet": "Mercure",
+      "event": "Mercure Progressé devient Rétrograde (Changement Psychologique)",
+      "date": "2015 (approx)",
+      "age": 44,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2015-11-10",
+      "age": 44.06,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Noeud Nord sur Ascendant (Alignement Karmique)",
+      "date": "2015-11-28",
+      "age": 44.11,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2015-12-27",
+      "age": 44.19,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Lilith",
+      "event": "Lilith sur Soleil (Ombre/Intensité)",
+      "date": "2016-04-16",
+      "age": 44.49,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2016-04-18",
+      "age": 44.5,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2016-06-27",
+      "age": 44.69,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Lilith",
+      "event": "Lilith sur Vénus (Ombre/Intensité)",
+      "date": "2016-08-21",
+      "age": 44.84,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Ascendant (Expansion/Chance)",
+      "date": "2016-09-01",
+      "age": 44.87,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Progression",
+      "planet": "Ascendant",
+      "event": "Ascendant Progressé entre en Scorpion",
+      "date": "2016 (approx)",
+      "age": 45,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Opposition Uranus-Soleil (Confrontation)",
+      "date": "2017-05-13",
+      "age": 45.56,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Soleil (Expansion/Chance)",
+      "date": "2017-09-22",
+      "age": 45.92,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Milieu du Ciel (MC) (Fluidité)",
+      "date": "2017-09-30",
+      "age": 45.95,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2017-10-20",
+      "age": 46.0,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Opposition Uranus-Soleil (Confrontation)",
+      "date": "2017-10-30",
+      "age": 46.03,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Milieu du Ciel (MC) (Blocage/Responsabilité)",
+      "date": "2017-12-02",
+      "age": 46.12,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Fond du Ciel (FC) (Test de Réalité)",
+      "date": "2017-12-02",
+      "age": 46.12,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2017-12-03",
+      "age": 46.12,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Ascendant (Obstacle/Effort)",
+      "date": "2017-12-06",
+      "age": 46.13,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Descendant (Obstacle/Effort)",
+      "date": "2017-12-06",
+      "age": 46.13,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Opposition Uranus-Soleil (Confrontation)",
+      "date": "2018-03-05",
+      "age": 46.37,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Inversion des Noeuds (Cycle Karmique)",
+      "date": "2018-04-19",
+      "age": 46.5,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2018-06-27",
+      "age": 46.69,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2018-08-26",
+      "age": 46.85,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Retour de Jupiter",
+      "date": "2018-12-07",
+      "age": 47.13,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Opposition Uranus-Lune (Confrontation)",
+      "date": "2019-06-10",
+      "age": 47.64,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2019-10-01",
+      "age": 47.95,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Opposition Uranus-Lune (Confrontation)",
+      "date": "2019-10-15",
+      "age": 47.99,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2019-11-13",
+      "age": 48.07,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Soleil (Obstacle/Effort)",
+      "date": "2020-02-10",
+      "age": 48.31,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Opposition Uranus-Lune (Confrontation)",
+      "date": "2020-03-31",
+      "age": 48.45,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Soleil (Obstacle/Effort)",
+      "date": "2020-08-29",
+      "age": 48.86,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2020-09-09",
+      "age": 48.89,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Soleil (Obstacle/Effort)",
+      "date": "2020-10-29",
+      "age": 49.03,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2020-11-13",
+      "age": 49.07,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Ascendant (Fluidité)",
+      "date": "2020-12-12",
+      "age": 49.14,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Lune (Obstacle/Effort)",
+      "date": "2021-01-30",
+      "age": 49.28,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Carré Pluton-Soleil (Tension)",
+      "date": "2021-03-03",
+      "age": 49.37,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Soleil (Fluidité)",
+      "date": "2021-04-16",
+      "age": 49.49,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Milieu du Ciel (MC) (Fluidité)",
+      "date": "2021-04-28",
+      "age": 49.52,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Chiron",
+      "event": "Retour de Chiron (Sagesse/Guérison)",
+      "date": "2021-05-05",
+      "age": 49.54,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Carré Pluton-Soleil (Tension)",
+      "date": "2021-06-24",
+      "age": 49.68,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Milieu du Ciel (MC) (Fluidité)",
+      "date": "2021-08-14",
+      "age": 49.82,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Soleil (Fluidité)",
+      "date": "2021-08-28",
+      "age": 49.86,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2021-09-12",
+      "age": 49.9,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Chiron",
+      "event": "Retour de Chiron (Sagesse/Guérison)",
+      "date": "2021-09-27",
+      "age": 49.94,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2021-10-24",
+      "age": 50.01,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Soleil (Fluidité)",
+      "date": "2021-12-06",
+      "age": 50.13,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Milieu du Ciel (MC) (Fluidité)",
+      "date": "2021-12-17",
+      "age": 50.16,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Carré Pluton-Soleil (Tension)",
+      "date": "2022-01-06",
+      "age": 50.21,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Chiron",
+      "event": "Retour de Chiron (Sagesse/Guérison)",
+      "date": "2022-03-08",
+      "age": 50.38,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2022-10-29",
+      "age": 51.03,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2023-01-12",
+      "age": 51.23,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2023-08-25",
+      "age": 51.84,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2023-10-06",
+      "age": 51.96,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Milieu du Ciel (MC) (Tension)",
+      "date": "2024-04-02",
+      "age": 52.45,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Fond du Ciel (FC) (Tension)",
+      "date": "2024-04-02",
+      "age": 52.45,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Opposition Neptune-Ascendant (Confrontation)",
+      "date": "2024-04-14",
+      "age": 52.48,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Conjonction Neptune-Descendant (Majeur)",
+      "date": "2024-04-14",
+      "age": 52.48,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Ascendant (Fluidité)",
+      "date": "2024-05-19",
+      "age": 52.58,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Opposition Neptune-Ascendant (Confrontation)",
+      "date": "2024-09-25",
+      "age": 52.93,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Conjonction Neptune-Descendant (Majeur)",
+      "date": "2024-09-25",
+      "age": 52.93,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Milieu du Ciel (MC) (Tension)",
+      "date": "2024-10-11",
+      "age": 52.98,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Fond du Ciel (FC) (Tension)",
+      "date": "2024-10-11",
+      "age": 52.98,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2024-12-07",
+      "age": 53.13,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Milieu du Ciel (MC) (Tension)",
+      "date": "2025-01-31",
+      "age": 53.28,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Fond du Ciel (FC) (Tension)",
+      "date": "2025-01-31",
+      "age": 53.28,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Opposition Neptune-Ascendant (Confrontation)",
+      "date": "2025-02-14",
+      "age": 53.32,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Conjonction Neptune-Descendant (Majeur)",
+      "date": "2025-02-14",
+      "age": 53.32,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Lilith",
+      "event": "Lilith sur Soleil (Ombre/Intensité)",
+      "date": "2025-02-19",
+      "age": 53.34,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2025-02-25",
+      "age": 53.35,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Milieu du Ciel (MC) (Obstacle/Effort)",
+      "date": "2025-05-02",
+      "age": 53.53,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Fond du Ciel (FC) (Obstacle/Effort)",
+      "date": "2025-05-02",
+      "age": 53.53,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Ascendant (Blocage/Responsabilité)",
+      "date": "2025-05-06",
+      "age": 53.54,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Descendant (Test de Réalité)",
+      "date": "2025-05-06",
+      "age": 53.54,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Soleil (Fluidité)",
+      "date": "2025-05-23",
+      "age": 53.59,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Milieu du Ciel (MC) (Expansion/Chance)",
+      "date": "2025-05-31",
+      "age": 53.61,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Lilith",
+      "event": "Lilith sur Vénus (Ombre/Intensité)",
+      "date": "2025-06-26",
+      "age": 53.68,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2025-08-04",
+      "age": 53.79,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2025-09-16",
+      "age": 53.91,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Ascendant (Blocage/Responsabilité)",
+      "date": "2025-09-22",
+      "age": 53.92,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Descendant (Test de Réalité)",
+      "date": "2025-09-22",
+      "age": 53.92,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Milieu du Ciel (MC) (Obstacle/Effort)",
+      "date": "2025-09-28",
+      "age": 53.94,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Fond du Ciel (FC) (Obstacle/Effort)",
+      "date": "2025-09-28",
+      "age": 53.94,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Milieu du Ciel (MC) (Obstacle/Effort)",
+      "date": "2026-01-24",
+      "age": 54.26,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Fond du Ciel (FC) (Obstacle/Effort)",
+      "date": "2026-01-24",
+      "age": 54.26,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Ascendant (Blocage/Responsabilité)",
+      "date": "2026-01-29",
+      "age": 54.28,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Descendant (Test de Réalité)",
+      "date": "2026-01-29",
+      "age": 54.28,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Carré Pluton-Lune (Tension)",
+      "date": "2026-03-26",
+      "age": 54.43,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Carré Pluton-Lune (Tension)",
+      "date": "2026-06-17",
+      "age": 54.66,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2027-01-11",
+      "age": 55.23,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Carré Pluton-Lune (Tension)",
+      "date": "2027-01-25",
+      "age": 55.27,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2027-04-01",
+      "age": 55.45,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Soleil (Blocage/Responsabilité)",
+      "date": "2027-06-24",
+      "age": 55.68,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2027-07-12",
+      "age": 55.73,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Eclipse",
+      "planet": "Luminaires",
+      "event": "Éclipse Lunaire conjointe Mars Natal (Activateur de Destin)",
+      "date": "2027-08-17",
+      "age": 55.82,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2027-08-27",
+      "age": 55.85,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Carré Pluton-Lune (Tension)",
+      "date": "2027-09-06",
+      "age": 55.88,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Soleil (Blocage/Responsabilité)",
+      "date": "2027-09-25",
+      "age": 55.93,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Carré Pluton-Lune (Tension)",
+      "date": "2027-11-27",
+      "age": 56.1,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Soleil (Blocage/Responsabilité)",
+      "date": "2028-03-12",
+      "age": 56.39,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Lune (Blocage/Responsabilité)",
+      "date": "2028-05-24",
+      "age": 56.59,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Ascendant (Expansion/Chance)",
+      "date": "2028-08-16",
+      "age": 56.82,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Lune (Blocage/Responsabilité)",
+      "date": "2028-12-08",
+      "age": 57.14,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2028-12-17",
+      "age": 57.16,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Soleil (Expansion/Chance)",
+      "date": "2029-01-12",
+      "age": 57.23,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Lune (Blocage/Responsabilité)",
+      "date": "2029-02-02",
+      "age": 57.29,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2029-02-14",
+      "age": 57.32,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Soleil (Expansion/Chance)",
+      "date": "2029-03-11",
+      "age": 57.39,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2029-04-12",
+      "age": 57.48,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2029-05-05",
+      "age": 57.54,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2029-05-30",
+      "age": 57.61,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2029-07-31",
+      "age": 57.78,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Soleil (Expansion/Chance)",
+      "date": "2029-09-04",
+      "age": 57.88,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Milieu du Ciel (MC) (Fluidité)",
+      "date": "2029-09-14",
+      "age": 57.9,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Retour de Saturne (Maturité)",
+      "date": "2030-07-20",
+      "age": 58.75,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2030-11-18",
+      "age": 59.08,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Retour de Jupiter",
+      "date": "2030-11-21",
+      "age": 59.09,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Retour de Saturne (Maturité)",
+      "date": "2030-11-24",
+      "age": 59.1,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2031-01-08",
+      "age": 59.22,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2031-03-26",
+      "age": 59.43,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Retour de Saturne (Maturité)",
+      "date": "2031-04-08",
+      "age": 59.47,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2031-06-14",
+      "age": 59.65,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Noeud Nord sur Vénus (Alignement Karmique)",
+      "date": "2032-03-23",
+      "age": 60.42,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Ascendant (Fluidité)",
+      "date": "2032-03-30",
+      "age": 60.44,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Eclipse",
+      "planet": "Luminaires",
+      "event": "Éclipse Lunaire conjointe Lune Natal (Activateur de Destin)",
+      "date": "2032-04-25",
+      "age": 60.51,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Conjonction Uranus-Milieu du Ciel (MC) (Majeur)",
+      "date": "2032-06-27",
+      "age": 60.69,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Opposition Uranus-Fond du Ciel (FC) (Confrontation)",
+      "date": "2032-06-27",
+      "age": 60.69,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Milieu du Ciel (MC) (Test de Réalité)",
+      "date": "2032-06-28",
+      "age": 60.69,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Fond du Ciel (FC) (Blocage/Responsabilité)",
+      "date": "2032-06-28",
+      "age": 60.69,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Ascendant (Obstacle/Effort)",
+      "date": "2032-07-01",
+      "age": 60.7,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Descendant (Obstacle/Effort)",
+      "date": "2032-07-01",
+      "age": 60.7,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Ascendant (Tension)",
+      "date": "2032-07-04",
+      "age": 60.71,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Descendant (Tension)",
+      "date": "2032-07-04",
+      "age": 60.71,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Ascendant (Fluidité)",
+      "date": "2032-07-10",
+      "age": 60.72,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Noeud Nord sur Lune (Alignement Karmique)",
+      "date": "2032-07-26",
+      "age": 60.76,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2032-10-27",
+      "age": 61.02,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Ascendant (Fluidité)",
+      "date": "2032-11-21",
+      "age": 61.09,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2032-12-11",
+      "age": 61.14,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Noeud Nord sur Soleil (Alignement Karmique)",
+      "date": "2033-01-14",
+      "age": 61.24,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Ascendant (Tension)",
+      "date": "2033-01-21",
+      "age": 61.26,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Descendant (Tension)",
+      "date": "2033-01-21",
+      "age": 61.26,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Conjonction Uranus-Milieu du Ciel (MC) (Majeur)",
+      "date": "2033-02-04",
+      "age": 61.3,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Opposition Uranus-Fond du Ciel (FC) (Confrontation)",
+      "date": "2033-02-04",
+      "age": 61.3,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Soleil (Fluidité)",
+      "date": "2033-03-26",
+      "age": 61.43,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Conjonction Uranus-Milieu du Ciel (MC) (Majeur)",
+      "date": "2033-04-03",
+      "age": 61.45,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Opposition Uranus-Fond du Ciel (FC) (Confrontation)",
+      "date": "2033-04-03",
+      "age": 61.45,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Milieu du Ciel (MC) (Fluidité)",
+      "date": "2033-04-04",
+      "age": 61.46,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Ascendant (Tension)",
+      "date": "2033-04-17",
+      "age": 61.49,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Descendant (Tension)",
+      "date": "2033-04-17",
+      "age": 61.49,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2033-05-24",
+      "age": 61.59,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2033-08-02",
+      "age": 61.79,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Eclipse",
+      "planet": "Luminaires",
+      "event": "Éclipse Solaire conjointe Ascendant Natal (Activateur de Destin)",
+      "date": "2033-09-23",
+      "age": 61.93,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Milieu du Ciel (MC) (Fluidité)",
+      "date": "2033-10-05",
+      "age": 61.96,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Milieu du Ciel (MC) (Fluidité)",
+      "date": "2033-11-09",
+      "age": 62.06,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Lilith",
+      "event": "Lilith sur Soleil (Ombre/Intensité)",
+      "date": "2033-12-26",
+      "age": 62.18,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Lilith",
+      "event": "Lilith sur Vénus (Ombre/Intensité)",
+      "date": "2034-05-02",
+      "age": 62.53,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Noeud Nord sur Ascendant (Alignement Karmique)",
+      "date": "2034-06-19",
+      "age": 62.66,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Soleil (Obstacle/Effort)",
+      "date": "2034-07-26",
+      "age": 62.77,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2034-10-08",
+      "age": 62.97,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Lune (Obstacle/Effort)",
+      "date": "2034-10-31",
+      "age": 63.03,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2034-11-20",
+      "age": 63.09,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Lune (Obstacle/Effort)",
+      "date": "2034-12-02",
+      "age": 63.12,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Lune (Obstacle/Effort)",
+      "date": "2035-07-02",
+      "age": 63.7,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2035-08-17",
+      "age": 63.82,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2035-10-16",
+      "age": 63.99,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Progression",
+      "planet": "Mercure",
+      "event": "Mercure Progressé devient Direct (Libération)",
+      "date": "2035 (approx)",
+      "age": 64,
+      "importance": "Haute"
+    },
+    {
+      "category": "Progression",
+      "planet": "Soleil",
+      "event": "Soleil entre en Capricorne",
+      "date": "2035 (approx)",
+      "age": 64,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Ascendant (Fluidité)",
+      "date": "2036-05-02",
+      "age": 64.53,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Opposition Neptune-Soleil (Confrontation)",
+      "date": "2036-06-05",
+      "age": 64.63,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2036-09-19",
+      "age": 64.92,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Opposition Neptune-Soleil (Confrontation)",
+      "date": "2036-09-24",
+      "age": 64.93,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Soleil (Fluidité)",
+      "date": "2036-10-05",
+      "age": 64.96,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Soleil (Fluidité)",
+      "date": "2036-10-23",
+      "age": 65.01,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2036-10-31",
+      "age": 65.03,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Inversion des Noeuds (Cycle Karmique)",
+      "date": "2036-11-16",
+      "age": 65.08,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Opposition Neptune-Soleil (Confrontation)",
+      "date": "2037-04-04",
+      "age": 65.46,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Soleil (Fluidité)",
+      "date": "2037-05-05",
+      "age": 65.54,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Milieu du Ciel (MC) (Expansion/Chance)",
+      "date": "2037-05-14",
+      "age": 65.57,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2037-10-10",
+      "age": 65.97,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Progression",
+      "planet": "MC",
+      "event": "MC Progressé entre en Vierge",
+      "date": "2037 (approx)",
+      "age": 66,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2037-12-24",
+      "age": 66.18,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Soleil (Tension)",
+      "date": "2038-08-13",
+      "age": 66.81,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2038-09-01",
+      "age": 66.86,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2038-10-13",
+      "age": 66.98,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Milieu du Ciel (MC) (Obstacle/Effort)",
+      "date": "2038-11-30",
+      "age": 67.11,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Fond du Ciel (FC) (Obstacle/Effort)",
+      "date": "2038-11-30",
+      "age": 67.11,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Ascendant (Test de Réalité)",
+      "date": "2038-12-07",
+      "age": 67.13,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Descendant (Blocage/Responsabilité)",
+      "date": "2038-12-07",
+      "age": 67.13,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Soleil (Tension)",
+      "date": "2039-02-01",
+      "age": 67.28,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Ascendant (Test de Réalité)",
+      "date": "2039-02-09",
+      "age": 67.31,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Descendant (Blocage/Responsabilité)",
+      "date": "2039-02-09",
+      "age": 67.31,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Milieu du Ciel (MC) (Obstacle/Effort)",
+      "date": "2039-02-16",
+      "age": 67.33,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Fond du Ciel (FC) (Obstacle/Effort)",
+      "date": "2039-02-16",
+      "age": 67.33,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Soleil (Tension)",
+      "date": "2039-05-30",
+      "age": 67.61,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Milieu du Ciel (MC) (Obstacle/Effort)",
+      "date": "2039-08-19",
+      "age": 67.83,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Fond du Ciel (FC) (Obstacle/Effort)",
+      "date": "2039-08-19",
+      "age": 67.83,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Ascendant (Test de Réalité)",
+      "date": "2039-08-22",
+      "age": 67.84,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Descendant (Blocage/Responsabilité)",
+      "date": "2039-08-22",
+      "age": 67.84,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2039-11-24",
+      "age": 68.1,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Ascendant (Expansion/Chance)",
+      "date": "2039-11-29",
+      "age": 68.11,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2040-02-07",
+      "age": 68.3,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Ascendant (Expansion/Chance)",
+      "date": "2040-03-05",
+      "age": 68.38,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Opposition Neptune-Lune (Confrontation)",
+      "date": "2040-06-15",
+      "age": 68.65,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Ascendant (Expansion/Chance)",
+      "date": "2040-07-27",
+      "age": 68.77,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2040-08-11",
+      "age": 68.81,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Lune (Tension)",
+      "date": "2040-08-18",
+      "age": 68.83,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2040-09-23",
+      "age": 68.93,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Opposition Neptune-Lune (Confrontation)",
+      "date": "2040-10-02",
+      "age": 68.95,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Soleil (Expansion/Chance)",
+      "date": "2040-12-13",
+      "age": 69.15,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Milieu du Ciel (MC) (Fluidité)",
+      "date": "2040-12-25",
+      "age": 69.18,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Lune (Tension)",
+      "date": "2041-02-16",
+      "age": 69.33,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Milieu du Ciel (MC) (Fluidité)",
+      "date": "2041-04-07",
+      "age": 69.46,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Opposition Neptune-Lune (Confrontation)",
+      "date": "2041-04-14",
+      "age": 69.48,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Soleil (Expansion/Chance)",
+      "date": "2041-04-22",
+      "age": 69.51,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Lune (Tension)",
+      "date": "2041-06-02",
+      "age": 69.62,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Soleil (Expansion/Chance)",
+      "date": "2041-08-12",
+      "age": 69.81,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Milieu du Ciel (MC) (Fluidité)",
+      "date": "2041-08-25",
+      "age": 69.85,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Soleil (Test de Réalité)",
+      "date": "2041-10-10",
+      "age": 69.97,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2041-12-28",
+      "age": 70.19,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Lune (Test de Réalité)",
+      "date": "2042-01-03",
+      "age": 70.21,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2042-03-18",
+      "age": 70.41,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Lune (Test de Réalité)",
+      "date": "2042-03-28",
+      "age": 70.44,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2042-07-21",
+      "age": 70.75,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2042-09-04",
+      "age": 70.87,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Lune (Test de Réalité)",
+      "date": "2042-09-26",
+      "age": 70.93,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Lilith",
+      "event": "Lilith sur Soleil (Ombre/Intensité)",
+      "date": "2042-10-31",
+      "age": 71.03,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Retour de Jupiter",
+      "date": "2042-11-05",
+      "age": 71.04,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Lilith",
+      "event": "Lilith sur Vénus (Ombre/Intensité)",
+      "date": "2043-03-07",
+      "age": 71.38,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2044-01-10",
+      "age": 72.22,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2044-02-01",
+      "age": 72.28,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2044-02-20",
+      "age": 72.34,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Ascendant (Fluidité)",
+      "date": "2044-03-06",
+      "age": 72.38,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2044-04-21",
+      "age": 72.5,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2044-06-21",
+      "age": 72.67,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2044-08-11",
+      "age": 72.81,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Ascendant (Fluidité)",
+      "date": "2044-08-25",
+      "age": 72.85,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Ascendant (Fluidité)",
+      "date": "2044-10-20",
+      "age": 73.0,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Soleil (Fluidité)",
+      "date": "2045-03-08",
+      "age": 73.38,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Milieu du Ciel (MC) (Fluidité)",
+      "date": "2045-03-16",
+      "age": 73.4,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2045-11-27",
+      "age": 74.11,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2046-01-24",
+      "age": 74.26,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2046-03-12",
+      "age": 74.39,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2046-04-22",
+      "age": 74.51,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2046-05-26",
+      "age": 74.6,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2046-07-05",
+      "age": 74.71,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Milieu du Ciel (MC) (Blocage/Responsabilité)",
+      "date": "2047-01-06",
+      "age": 75.21,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Fond du Ciel (FC) (Test de Réalité)",
+      "date": "2047-01-06",
+      "age": 75.21,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Ascendant (Obstacle/Effort)",
+      "date": "2047-01-09",
+      "age": 75.22,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Descendant (Obstacle/Effort)",
+      "date": "2047-01-09",
+      "age": 75.22,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Ascendant (Obstacle/Effort)",
+      "date": "2047-08-10",
+      "age": 75.81,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Descendant (Obstacle/Effort)",
+      "date": "2047-08-10",
+      "age": 75.81,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Ascendant (Obstacle/Effort)",
+      "date": "2047-09-23",
+      "age": 75.93,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Descendant (Obstacle/Effort)",
+      "date": "2047-09-23",
+      "age": 75.93,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2047-11-04",
+      "age": 76.04,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2047-12-21",
+      "age": 76.17,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Ascendant (Fluidité)",
+      "date": "2048-04-15",
+      "age": 76.49,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2048-04-30",
+      "age": 76.53,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2048-07-09",
+      "age": 76.72,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Soleil (Fluidité)",
+      "date": "2048-08-22",
+      "age": 76.84,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Milieu du Ciel (MC) (Expansion/Chance)",
+      "date": "2048-09-04",
+      "age": 76.88,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Milieu du Ciel (MC) (Expansion/Chance)",
+      "date": "2048-12-02",
+      "age": 77.12,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Soleil (Fluidité)",
+      "date": "2048-12-16",
+      "age": 77.16,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Soleil (Obstacle/Effort)",
+      "date": "2049-03-26",
+      "age": 77.43,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Soleil (Fluidité)",
+      "date": "2049-04-13",
+      "age": 77.48,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Milieu du Ciel (MC) (Expansion/Chance)",
+      "date": "2049-04-24",
+      "age": 77.51,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Soleil (Obstacle/Effort)",
+      "date": "2049-06-16",
+      "age": 77.66,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2049-10-15",
+      "age": 77.99,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2049-11-28",
+      "age": 78.11,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Soleil (Obstacle/Effort)",
+      "date": "2049-12-18",
+      "age": 78.16,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Lune (Obstacle/Effort)",
+      "date": "2050-03-08",
+      "age": 78.38,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2050-07-14",
+      "age": 78.73,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Lune (Obstacle/Effort)",
+      "date": "2050-08-03",
+      "age": 78.79,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2050-09-12",
+      "age": 78.9,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Lune (Obstacle/Effort)",
+      "date": "2050-12-05",
+      "age": 79.13,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Noeud Nord sur Vénus (Alignement Karmique)",
+      "date": "2050-12-28",
+      "age": 79.19,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Noeud Nord sur Lune (Alignement Karmique)",
+      "date": "2051-02-13",
+      "age": 79.32,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Noeud Nord sur Soleil (Alignement Karmique)",
+      "date": "2051-08-07",
+      "age": 79.8,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Lilith",
+      "event": "Lilith sur Soleil (Ombre/Intensité)",
+      "date": "2051-09-05",
+      "age": 79.88,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2051-09-27",
+      "age": 79.93,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Milieu du Ciel (MC) (Tension)",
+      "date": "2051-10-22",
+      "age": 80.0,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Fond du Ciel (FC) (Tension)",
+      "date": "2051-10-22",
+      "age": 80.0,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Conjonction Uranus-Ascendant (Majeur)",
+      "date": "2051-10-29",
+      "age": 80.02,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Opposition Uranus-Descendant (Confrontation)",
+      "date": "2051-10-29",
+      "age": 80.02,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Ascendant (Expansion/Chance)",
+      "date": "2051-11-06",
+      "age": 80.05,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2051-11-08",
+      "age": 80.05,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Lilith",
+      "event": "Lilith sur Vénus (Ombre/Intensité)",
+      "date": "2052-01-11",
+      "age": 80.22,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Conjonction Uranus-Ascendant (Majeur)",
+      "date": "2052-03-16",
+      "age": 80.41,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Opposition Uranus-Descendant (Confrontation)",
+      "date": "2052-03-16",
+      "age": 80.41,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Milieu du Ciel (MC) (Tension)",
+      "date": "2052-03-25",
+      "age": 80.43,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Fond du Ciel (FC) (Tension)",
+      "date": "2052-03-25",
+      "age": 80.43,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Ascendant (Expansion/Chance)",
+      "date": "2052-04-13",
+      "age": 80.48,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Ascendant (Expansion/Chance)",
+      "date": "2052-06-30",
+      "age": 80.7,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Milieu du Ciel (MC) (Tension)",
+      "date": "2052-08-06",
+      "age": 80.8,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Fond du Ciel (FC) (Tension)",
+      "date": "2052-08-06",
+      "age": 80.8,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Conjonction Uranus-Ascendant (Majeur)",
+      "date": "2052-08-14",
+      "age": 80.82,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Opposition Uranus-Descendant (Confrontation)",
+      "date": "2052-08-14",
+      "age": 80.82,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2052-09-21",
+      "age": 80.92,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Eclipse",
+      "planet": "Luminaires",
+      "event": "Éclipse Solaire conjointe Ascendant Natal (Activateur de Destin)",
+      "date": "2052-09-22",
+      "age": 80.93,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Soleil (Expansion/Chance)",
+      "date": "2052-11-23",
+      "age": 81.1,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2052-11-30",
+      "age": 81.11,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Milieu du Ciel (MC) (Fluidité)",
+      "date": "2052-12-03",
+      "age": 81.12,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Noeud Nord sur Ascendant (Alignement Karmique)",
+      "date": "2053-01-13",
+      "age": 81.23,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Milieu du Ciel (MC) (Fluidité)",
+      "date": "2053-05-18",
+      "age": 81.58,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Milieu du Ciel (MC) (Fluidité)",
+      "date": "2053-07-28",
+      "age": 81.77,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2053-09-07",
+      "age": 81.88,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2053-10-20",
+      "age": 82.0,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Retour de Jupiter",
+      "date": "2054-03-17",
+      "age": 82.4,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Retour de Jupiter",
+      "date": "2054-03-28",
+      "age": 82.43,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Retour de Jupiter",
+      "date": "2054-10-19",
+      "age": 83.0,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2054-11-10",
+      "age": 83.06,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2055-01-24",
+      "age": 83.26,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Milieu du Ciel (MC) (Obstacle/Effort)",
+      "date": "2055-03-06",
+      "age": 83.38,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Fond du Ciel (FC) (Obstacle/Effort)",
+      "date": "2055-03-06",
+      "age": 83.38,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Ascendant (Blocage/Responsabilité)",
+      "date": "2055-03-09",
+      "age": 83.38,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Descendant (Test de Réalité)",
+      "date": "2055-03-09",
+      "age": 83.38,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Inversion des Noeuds (Cycle Karmique)",
+      "date": "2055-06-09",
+      "age": 83.64,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2055-08-20",
+      "age": 83.83,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Retour d'Uranus (84 ans)",
+      "date": "2055-10-02",
+      "age": 83.95,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2055-10-01",
+      "age": 83.95,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Ascendant (Fluidité)",
+      "date": "2056-02-16",
+      "age": 84.33,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2056-12-14",
+      "age": 85.15,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Soleil (Fluidité)",
+      "date": "2057-02-20",
+      "age": 85.34,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Milieu du Ciel (MC) (Fluidité)",
+      "date": "2057-02-28",
+      "age": 85.36,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2057-03-04",
+      "age": 85.37,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Soleil (Blocage/Responsabilité)",
+      "date": "2057-04-18",
+      "age": 85.49,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Lune (Blocage/Responsabilité)",
+      "date": "2057-07-16",
+      "age": 85.74,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2057-07-30",
+      "age": 85.77,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2057-09-11",
+      "age": 85.89,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Lune (Blocage/Responsabilité)",
+      "date": "2057-09-18",
+      "age": 85.91,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Conjonction Uranus-Soleil (Majeur)",
+      "date": "2057-11-11",
+      "age": 86.06,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Lune (Blocage/Responsabilité)",
+      "date": "2058-03-28",
+      "age": 86.43,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Conjonction Uranus-Soleil (Majeur)",
+      "date": "2058-05-04",
+      "age": 86.54,
+      "importance": "Haute"
+    },
+    {
+      "category": "Eclipse",
+      "planet": "Luminaires",
+      "event": "Éclipse Solaire conjointe Milieu du Ciel (MC) Natal (Activateur de Destin)",
+      "date": "2058-06-21",
+      "age": 86.67,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Conjonction Uranus-Soleil (Majeur)",
+      "date": "2058-08-27",
+      "age": 86.85,
+      "importance": "Haute"
+    },
+    {
+      "category": "Progression",
+      "planet": "Ascendant",
+      "event": "Ascendant Progressé entre en Sagittaire",
+      "date": "2058 (approx)",
+      "age": 87,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2059-01-18",
+      "age": 87.25,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2059-04-08",
+      "age": 87.47,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2059-07-05",
+      "age": 87.71,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Ascendant (Fluidité)",
+      "date": "2059-08-11",
+      "age": 87.81,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2059-08-21",
+      "age": 87.84,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Ascendant (Fluidité)",
+      "date": "2059-10-28",
+      "age": 88.02,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Conjonction Uranus-Lune (Majeur)",
+      "date": "2059-11-15",
+      "age": 88.07,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Ascendant (Fluidité)",
+      "date": "2060-03-26",
+      "age": 88.43,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Eclipse",
+      "planet": "Luminaires",
+      "event": "Éclipse Lunaire conjointe Soleil Natal (Activateur de Destin)",
+      "date": "2060-04-15",
+      "age": 88.49,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Retour de Saturne (Maturité)",
+      "date": "2060-05-18",
+      "age": 88.58,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Conjonction Uranus-Lune (Majeur)",
+      "date": "2060-05-23",
+      "age": 88.59,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Lilith",
+      "event": "Lilith sur Soleil (Ombre/Intensité)",
+      "date": "2060-07-10",
+      "age": 88.72,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Soleil (Fluidité)",
+      "date": "2060-07-30",
+      "age": 88.78,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Milieu du Ciel (MC) (Expansion/Chance)",
+      "date": "2060-08-09",
+      "age": 88.8,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Conjonction Uranus-Lune (Majeur)",
+      "date": "2060-08-28",
+      "age": 88.86,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Lilith",
+      "event": "Lilith sur Vénus (Ombre/Intensité)",
+      "date": "2060-11-15",
+      "age": 89.07,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2060-12-08",
+      "age": 89.14,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Milieu du Ciel (MC) (Expansion/Chance)",
+      "date": "2061-01-13",
+      "age": 89.23,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Soleil (Fluidité)",
+      "date": "2061-02-07",
+      "age": 89.3,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2061-02-21",
+      "age": 89.34,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Soleil (Fluidité)",
+      "date": "2061-03-02",
+      "age": 89.37,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Milieu du Ciel (MC) (Expansion/Chance)",
+      "date": "2061-03-27",
+      "age": 89.43,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2061-05-12",
+      "age": 89.56,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2061-07-23",
+      "age": 89.76,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Milieu du Ciel (MC) (Test de Réalité)",
+      "date": "2061-08-08",
+      "age": 89.8,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Fond du Ciel (FC) (Blocage/Responsabilité)",
+      "date": "2061-08-08",
+      "age": 89.8,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Ascendant (Obstacle/Effort)",
+      "date": "2061-08-13",
+      "age": 89.81,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Descendant (Obstacle/Effort)",
+      "date": "2061-08-13",
+      "age": 89.81,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Ascendant (Obstacle/Effort)",
+      "date": "2061-12-15",
+      "age": 90.15,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Descendant (Obstacle/Effort)",
+      "date": "2061-12-15",
+      "age": 90.15,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Milieu du Ciel (MC) (Test de Réalité)",
+      "date": "2061-12-20",
+      "age": 90.17,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Fond du Ciel (FC) (Blocage/Responsabilité)",
+      "date": "2061-12-20",
+      "age": 90.17,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Milieu du Ciel (MC) (Test de Réalité)",
+      "date": "2062-04-27",
+      "age": 90.52,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Fond du Ciel (FC) (Blocage/Responsabilité)",
+      "date": "2062-04-27",
+      "age": 90.52,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Ascendant (Obstacle/Effort)",
+      "date": "2062-05-01",
+      "age": 90.53,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Descendant (Obstacle/Effort)",
+      "date": "2062-05-01",
+      "age": 90.53,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2062-11-12",
+      "age": 91.06,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2062-12-31",
+      "age": 91.2,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2063-04-07",
+      "age": 91.46,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2063-06-21",
+      "age": 91.67,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Soleil (Obstacle/Effort)",
+      "date": "2063-09-05",
+      "age": 91.88,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Ascendant (Expansion/Chance)",
+      "date": "2063-10-19",
+      "age": 92.0,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Soleil (Obstacle/Effort)",
+      "date": "2064-01-19",
+      "age": 92.25,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Soleil (Obstacle/Effort)",
+      "date": "2064-05-24",
+      "age": 92.59,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Conjonction Neptune-Milieu du Ciel (MC) (Majeur)",
+      "date": "2064-07-06",
+      "age": 92.71,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Opposition Neptune-Fond du Ciel (FC) (Confrontation)",
+      "date": "2064-07-06",
+      "age": 92.71,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Ascendant (Tension)",
+      "date": "2064-07-18",
+      "age": 92.74,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Descendant (Tension)",
+      "date": "2064-07-18",
+      "age": 92.74,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Lune (Obstacle/Effort)",
+      "date": "2064-08-07",
+      "age": 92.8,
+      "importance": "Haute"
+    },
+    {
+      "category": "Progression",
+      "planet": "Soleil",
+      "event": "Soleil entre en Verseau",
+      "date": "2064 (approx)",
+      "age": 93,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2064-10-22",
+      "age": 93.01,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Soleil (Expansion/Chance)",
+      "date": "2064-11-07",
+      "age": 93.05,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Milieu du Ciel (MC) (Fluidité)",
+      "date": "2064-11-16",
+      "age": 93.08,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2064-12-05",
+      "age": 93.13,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Ascendant (Tension)",
+      "date": "2064-12-20",
+      "age": 93.17,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Descendant (Tension)",
+      "date": "2064-12-20",
+      "age": 93.17,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Conjonction Neptune-Milieu du Ciel (MC) (Majeur)",
+      "date": "2065-01-04",
+      "age": 93.21,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Opposition Neptune-Fond du Ciel (FC) (Confrontation)",
+      "date": "2065-01-04",
+      "age": 93.21,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Carré Pluton-Milieu du Ciel (MC) (Tension)",
+      "date": "2065-04-16",
+      "age": 93.49,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Carré Pluton-Fond du Ciel (FC) (Tension)",
+      "date": "2065-04-16",
+      "age": 93.49,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Opposition Pluton-Ascendant (Confrontation)",
+      "date": "2065-05-06",
+      "age": 93.54,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Conjonction Pluton-Descendant (Majeur)",
+      "date": "2065-05-06",
+      "age": 93.54,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Conjonction Neptune-Milieu du Ciel (MC) (Majeur)",
+      "date": "2065-05-06",
+      "age": 93.54,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Opposition Neptune-Fond du Ciel (FC) (Confrontation)",
+      "date": "2065-05-06",
+      "age": 93.54,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Ascendant (Tension)",
+      "date": "2065-05-19",
+      "age": 93.58,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Descendant (Tension)",
+      "date": "2065-05-19",
+      "age": 93.58,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2065-06-10",
+      "age": 93.64,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2065-08-14",
+      "age": 93.82,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Opposition Pluton-Ascendant (Confrontation)",
+      "date": "2065-08-21",
+      "age": 93.84,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Conjonction Pluton-Descendant (Majeur)",
+      "date": "2065-08-21",
+      "age": 93.84,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Carré Pluton-Milieu du Ciel (MC) (Tension)",
+      "date": "2065-09-12",
+      "age": 93.9,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Carré Pluton-Fond du Ciel (FC) (Tension)",
+      "date": "2065-09-12",
+      "age": 93.9,
+      "importance": "Haute"
+    },
+    {
+      "category": "Progression",
+      "planet": "MC",
+      "event": "MC Progressé entre en Balance",
+      "date": "2065 (approx)",
+      "age": 94,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Retour de Jupiter",
+      "date": "2066-01-30",
+      "age": 94.28,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Carré Pluton-Milieu du Ciel (MC) (Tension)",
+      "date": "2066-03-02",
+      "age": 94.37,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Carré Pluton-Fond du Ciel (FC) (Tension)",
+      "date": "2066-03-02",
+      "age": 94.37,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Opposition Pluton-Ascendant (Confrontation)",
+      "date": "2066-03-19",
+      "age": 94.41,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Conjonction Pluton-Descendant (Majeur)",
+      "date": "2066-03-19",
+      "age": 94.41,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Retour de Jupiter",
+      "date": "2066-05-22",
+      "age": 94.59,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Retour de Jupiter",
+      "date": "2066-09-29",
+      "age": 94.94,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2066-10-03",
+      "age": 94.95,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Opposition Pluton-Ascendant (Confrontation)",
+      "date": "2066-10-21",
+      "age": 95.0,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Conjonction Pluton-Descendant (Majeur)",
+      "date": "2066-10-21",
+      "age": 95.0,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2066-11-15",
+      "age": 95.07,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Carré Pluton-Milieu du Ciel (MC) (Tension)",
+      "date": "2066-11-25",
+      "age": 95.1,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Carré Pluton-Fond du Ciel (FC) (Tension)",
+      "date": "2066-11-25",
+      "age": 95.1,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Carré Pluton-Milieu du Ciel (MC) (Tension)",
+      "date": "2066-12-27",
+      "age": 95.19,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Carré Pluton-Fond du Ciel (FC) (Tension)",
+      "date": "2066-12-27",
+      "age": 95.19,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Opposition Pluton-Ascendant (Confrontation)",
+      "date": "2067-01-30",
+      "age": 95.28,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Conjonction Pluton-Descendant (Majeur)",
+      "date": "2067-01-30",
+      "age": 95.28,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2067-08-29",
+      "age": 95.86,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2067-11-02",
+      "age": 96.04,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Ascendant (Fluidité)",
+      "date": "2068-01-31",
+      "age": 96.28,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2068-09-14",
+      "age": 96.9,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Milieu du Ciel (MC) (Obstacle/Effort)",
+      "date": "2068-09-24",
+      "age": 96.93,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Fond du Ciel (FC) (Obstacle/Effort)",
+      "date": "2068-09-24",
+      "age": 96.93,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Ascendant (Test de Réalité)",
+      "date": "2068-09-27",
+      "age": 96.94,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Descendant (Blocage/Responsabilité)",
+      "date": "2068-09-27",
+      "age": 96.94,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2068-10-27",
+      "age": 97.02,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Soleil (Fluidité)",
+      "date": "2069-02-04",
+      "age": 97.29,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Milieu du Ciel (MC) (Fluidité)",
+      "date": "2069-02-11",
+      "age": 97.31,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Lilith",
+      "event": "Lilith sur Soleil (Ombre/Intensité)",
+      "date": "2069-05-15",
+      "age": 97.57,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Noeud Nord sur Vénus (Alignement Karmique)",
+      "date": "2069-07-20",
+      "age": 97.75,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Lilith",
+      "event": "Lilith sur Vénus (Ombre/Intensité)",
+      "date": "2069-09-20",
+      "age": 97.92,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Noeud Nord sur Lune (Alignement Karmique)",
+      "date": "2069-09-27",
+      "age": 97.94,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2069-10-22",
+      "age": 98.01,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2070-01-05",
+      "age": 98.21,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Noeud Nord sur Soleil (Alignement Karmique)",
+      "date": "2070-03-09",
+      "age": 98.38,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2070-08-27",
+      "age": 98.85,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2070-10-08",
+      "age": 98.97,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Soleil (Test de Réalité)",
+      "date": "2070-11-15",
+      "age": 99.07,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Soleil (Test de Réalité)",
+      "date": "2071-05-21",
+      "age": 99.58,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Chiron",
+      "event": "Retour de Chiron (Sagesse/Guérison)",
+      "date": "2071-05-22",
+      "age": 99.59,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Ascendant (Fluidité)",
+      "date": "2071-07-13",
+      "age": 99.73,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Soleil (Test de Réalité)",
+      "date": "2071-08-03",
+      "age": 99.79,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Noeud Nord sur Ascendant (Alignement Karmique)",
+      "date": "2071-08-12",
+      "age": 99.81,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Chiron",
+      "event": "Retour de Chiron (Sagesse/Guérison)",
+      "date": "2071-09-06",
+      "age": 99.88,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Lune (Test de Réalité)",
+      "date": "2071-11-01",
+      "age": 100.03,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2071-12-01",
+      "age": 100.11,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Ascendant (Fluidité)",
+      "date": "2071-12-13",
+      "age": 100.15,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Opposition Uranus-Milieu du Ciel (MC) (Confrontation)",
+      "date": "2071-12-18",
+      "age": 100.16,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Conjonction Uranus-Fond du Ciel (FC) (Majeur)",
+      "date": "2071-12-18",
+      "age": 100.16,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Ascendant (Tension)",
+      "date": "2071-12-25",
+      "age": 100.18,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Descendant (Tension)",
+      "date": "2071-12-25",
+      "age": 100.18,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2072-02-19",
+      "age": 100.33,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Ascendant (Fluidité)",
+      "date": "2072-02-27",
+      "age": 100.36,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Chiron",
+      "event": "Retour de Chiron (Sagesse/Guérison)",
+      "date": "2072-03-21",
+      "age": 100.42,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Soleil (Fluidité)",
+      "date": "2072-07-11",
+      "age": 100.73,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Milieu du Ciel (MC) (Expansion/Chance)",
+      "date": "2072-07-20",
+      "age": 100.75,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2072-08-06",
+      "age": 100.8,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Ascendant (Tension)",
+      "date": "2072-08-14",
+      "age": 100.82,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Descendant (Tension)",
+      "date": "2072-08-14",
+      "age": 100.82,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2072-09-18",
+      "age": 100.91,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Ascendant (Tension)",
+      "date": "2072-09-27",
+      "age": 100.94,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Descendant (Tension)",
+      "date": "2072-09-27",
+      "age": 100.94,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2074-01-04",
+      "age": 102.21,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Inversion des Noeuds (Cycle Karmique)",
+      "date": "2074-03-14",
+      "age": 102.4,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2074-03-25",
+      "age": 102.43,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2074-07-15",
+      "age": 102.74,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2074-08-29",
+      "age": 102.86,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Ascendant (Expansion/Chance)",
+      "date": "2075-10-03",
+      "age": 103.95,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2075-12-24",
+      "age": 104.18,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2076-02-08",
+      "age": 104.3,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Milieu du Ciel (MC) (Blocage/Responsabilité)",
+      "date": "2076-02-18",
+      "age": 104.33,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Fond du Ciel (FC) (Test de Réalité)",
+      "date": "2076-02-18",
+      "age": 104.33,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Ascendant (Obstacle/Effort)",
+      "date": "2076-02-24",
+      "age": 104.35,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Descendant (Obstacle/Effort)",
+      "date": "2076-02-24",
+      "age": 104.35,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2076-03-22",
+      "age": 104.42,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2076-04-28",
+      "age": 104.52,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Ascendant (Obstacle/Effort)",
+      "date": "2076-05-22",
+      "age": 104.59,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Descendant (Obstacle/Effort)",
+      "date": "2076-05-22",
+      "age": 104.59,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Milieu du Ciel (MC) (Blocage/Responsabilité)",
+      "date": "2076-05-28",
+      "age": 104.61,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Fond du Ciel (FC) (Test de Réalité)",
+      "date": "2076-05-28",
+      "age": 104.61,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2076-06-10",
+      "age": 104.64,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2076-08-04",
+      "age": 104.79,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Soleil (Tension)",
+      "date": "2076-09-16",
+      "age": 104.91,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Soleil (Expansion/Chance)",
+      "date": "2076-10-22",
+      "age": 105.01,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Milieu du Ciel (MC) (Fluidité)",
+      "date": "2076-10-31",
+      "age": 105.03,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Milieu du Ciel (MC) (Blocage/Responsabilité)",
+      "date": "2076-11-15",
+      "age": 105.07,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Fond du Ciel (FC) (Test de Réalité)",
+      "date": "2076-11-15",
+      "age": 105.07,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Ascendant (Obstacle/Effort)",
+      "date": "2076-11-19",
+      "age": 105.08,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Descendant (Obstacle/Effort)",
+      "date": "2076-11-19",
+      "age": 105.08,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Soleil (Tension)",
+      "date": "2076-12-10",
+      "age": 105.14,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Soleil (Tension)",
+      "date": "2077-07-12",
+      "age": 105.73,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2077-11-21",
+      "age": 106.09,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Retour de Jupiter",
+      "date": "2078-01-09",
+      "age": 106.22,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2078-01-13",
+      "age": 106.23,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Soleil (Tension)",
+      "date": "2078-03-03",
+      "age": 106.37,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Soleil (Tension)",
+      "date": "2078-03-17",
+      "age": 106.41,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2078-03-19",
+      "age": 106.41,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Lilith",
+      "event": "Lilith sur Soleil (Ombre/Intensité)",
+      "date": "2078-03-21",
+      "age": 106.42,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Soleil (Tension)",
+      "date": "2078-04-25",
+      "age": 106.51,
+      "importance": "Haute"
+    },
+    {
+      "category": "Eclipse",
+      "planet": "Luminaires",
+      "event": "Éclipse Lunaire conjointe Lune Natal (Activateur de Destin)",
+      "date": "2078-04-27",
+      "age": 106.52,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2078-06-07",
+      "age": 106.63,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Soleil (Tension)",
+      "date": "2078-07-02",
+      "age": 106.7,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Retour de Jupiter",
+      "date": "2078-07-06",
+      "age": 106.71,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Lilith",
+      "event": "Lilith sur Vénus (Ombre/Intensité)",
+      "date": "2078-07-26",
+      "age": 106.77,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Retour de Jupiter",
+      "date": "2078-08-27",
+      "age": 106.85,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Soleil (Tension)",
+      "date": "2078-12-23",
+      "age": 107.18,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Soleil (Obstacle/Effort)",
+      "date": "2079-01-24",
+      "age": 107.26,
+      "importance": "Haute"
+    },
+    {
+      "category": "Eclipse",
+      "planet": "Luminaires",
+      "event": "Éclipse Lunaire conjointe Soleil Natal (Activateur de Destin)",
+      "date": "2079-04-16",
+      "age": 107.49,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2079-10-30",
+      "age": 108.03,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2079-12-15",
+      "age": 108.15,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Lune (Obstacle/Effort)",
+      "date": "2080-01-15",
+      "age": 108.24,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Ascendant (Fluidité)",
+      "date": "2080-01-15",
+      "age": 108.24,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Lune (Tension)",
+      "date": "2080-03-31",
+      "age": 108.45,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2080-05-12",
+      "age": 108.56,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Lune (Tension)",
+      "date": "2080-06-18",
+      "age": 108.66,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2080-07-21",
+      "age": 108.75,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Lune (Tension)",
+      "date": "2080-10-03",
+      "age": 108.96,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Lune (Tension)",
+      "date": "2080-12-11",
+      "age": 109.14,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Uranus",
+      "event": "Carré Uranus-Lune (Tension)",
+      "date": "2081-01-13",
+      "age": 109.23,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Soleil (Fluidité)",
+      "date": "2081-01-18",
+      "age": 109.25,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Milieu du Ciel (MC) (Fluidité)",
+      "date": "2081-01-26",
+      "age": 109.27,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Lune (Tension)",
+      "date": "2081-07-26",
+      "age": 109.77,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2081-10-10",
+      "age": 109.97,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2081-11-23",
+      "age": 110.09,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Lune (Tension)",
+      "date": "2082-03-14",
+      "age": 110.4,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Neptune",
+      "event": "Carré Neptune-Lune (Tension)",
+      "date": "2082-05-15",
+      "age": 110.57,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2082-07-31",
+      "age": 110.78,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2082-09-29",
+      "age": 110.94,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Ascendant (Fluidité)",
+      "date": "2083-06-23",
+      "age": 111.67,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2083-09-22",
+      "age": 111.92,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2083-11-03",
+      "age": 112.04,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Milieu du Ciel (MC) (Obstacle/Effort)",
+      "date": "2084-04-13",
+      "age": 112.48,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Fond du Ciel (FC) (Obstacle/Effort)",
+      "date": "2084-04-13",
+      "age": 112.48,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Ascendant (Blocage/Responsabilité)",
+      "date": "2084-04-16",
+      "age": 112.49,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Descendant (Test de Réalité)",
+      "date": "2084-04-16",
+      "age": 112.49,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Soleil (Fluidité)",
+      "date": "2084-06-25",
+      "age": 112.68,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Milieu du Ciel (MC) (Expansion/Chance)",
+      "date": "2084-07-03",
+      "age": 112.7,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2084-10-03",
+      "age": 112.96,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Ascendant (Blocage/Responsabilité)",
+      "date": "2084-10-26",
+      "age": 113.02,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Descendant (Test de Réalité)",
+      "date": "2084-10-26",
+      "age": 113.02,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Milieu du Ciel (MC) (Obstacle/Effort)",
+      "date": "2084-11-03",
+      "age": 113.04,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Fond du Ciel (FC) (Obstacle/Effort)",
+      "date": "2084-11-03",
+      "age": 113.04,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2084-12-12",
+      "age": 113.15,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Milieu du Ciel (MC) (Obstacle/Effort)",
+      "date": "2084-12-25",
+      "age": 113.18,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Fond du Ciel (FC) (Obstacle/Effort)",
+      "date": "2084-12-25",
+      "age": 113.18,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Ascendant (Blocage/Responsabilité)",
+      "date": "2085-01-02",
+      "age": 113.2,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Descendant (Test de Réalité)",
+      "date": "2085-01-02",
+      "age": 113.2,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2085-09-03",
+      "age": 113.87,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2085-10-15",
+      "age": 113.99,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Soleil (Blocage/Responsabilité)",
+      "date": "2086-05-31",
+      "age": 114.61,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Soleil (Blocage/Responsabilité)",
+      "date": "2086-10-27",
+      "age": 115.02,
+      "importance": "Haute"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2086-11-17",
+      "age": 115.08,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Lilith",
+      "event": "Lilith sur Soleil (Ombre/Intensité)",
+      "date": "2087-01-24",
+      "age": 115.26,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2087-01-31",
+      "age": 115.28,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Soleil (Blocage/Responsabilité)",
+      "date": "2087-02-20",
+      "age": 115.34,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Lune (Blocage/Responsabilité)",
+      "date": "2087-05-07",
+      "age": 115.55,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Lilith",
+      "event": "Lilith sur Vénus (Ombre/Intensité)",
+      "date": "2087-05-31",
+      "age": 115.61,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2087-08-15",
+      "age": 115.82,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Ascendant (Expansion/Chance)",
+      "date": "2087-09-17",
+      "age": 115.91,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2087-09-27",
+      "age": 115.93,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Eclipse",
+      "planet": "Luminaires",
+      "event": "Éclipse Solaire conjointe Lune Natal (Activateur de Destin)",
+      "date": "2087-10-26",
+      "age": 116.02,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Noeud Nord sur Vénus (Alignement Karmique)",
+      "date": "2088-02-09",
+      "age": 116.3,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Noeud Nord sur Lune (Alignement Karmique)",
+      "date": "2088-06-22",
+      "age": 116.67,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Jupiter sur Soleil (Expansion/Chance)",
+      "date": "2088-10-07",
+      "age": 116.96,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Trigone Jupiter-Milieu du Ciel (MC) (Fluidité)",
+      "date": "2088-10-15",
+      "age": 116.99,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Noeud Nord sur Soleil (Alignement Karmique)",
+      "date": "2088-12-14",
+      "age": 117.15,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2088-12-21",
+      "age": 117.17,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2089-03-11",
+      "age": 117.39,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Retour de Saturne (Maturité)",
+      "date": "2089-06-29",
+      "age": 117.69,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2089-07-24",
+      "age": 117.76,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2089-09-06",
+      "age": 117.88,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Jupiter",
+      "event": "Retour de Jupiter",
+      "date": "2089-12-22",
+      "age": 118.17,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Retour de Saturne (Maturité)",
+      "date": "2089-12-27",
+      "age": 118.19,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Retour de Saturne (Maturité)",
+      "date": "2090-03-13",
+      "age": 118.4,
+      "importance": "Haute"
+    },
+    {
+      "category": "Eclipse",
+      "planet": "Luminaires",
+      "event": "Éclipse Lunaire conjointe Ascendant Natal (Activateur de Destin)",
+      "date": "2090-03-15",
+      "age": 118.4,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Noeud Nord",
+      "event": "Noeud Nord sur Ascendant (Alignement Karmique)",
+      "date": "2090-05-15",
+      "age": 118.57,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Rétrograde",
+      "date": "2091-01-25",
+      "age": 119.27,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Mars Retro",
+      "planet": "Mars",
+      "event": "Mars devient Direct",
+      "date": "2091-04-15",
+      "age": 119.49,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Opposition Pluton-Soleil (Confrontation)",
+      "date": "2091-06-09",
+      "age": 119.64,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Saturne sur Milieu du Ciel (MC) (Test de Réalité)",
+      "date": "2091-06-12",
+      "age": 119.64,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Opposition Saturne-Fond du Ciel (FC) (Blocage/Responsabilité)",
+      "date": "2091-06-12",
+      "age": 119.64,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Ascendant (Obstacle/Effort)",
+      "date": "2091-06-15",
+      "age": 119.65,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Saturne",
+      "event": "Carré de Saturne à Descendant (Obstacle/Effort)",
+      "date": "2091-06-15",
+      "age": 119.65,
+      "importance": "Haute"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Ascendant (Regain d'énergie/Action)",
+      "date": "2091-06-27",
+      "age": 119.69,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Mars",
+      "event": "Mars sur Soleil (Regain d'énergie/Action)",
+      "date": "2091-08-15",
+      "age": 119.82,
+      "importance": "Moyenne"
+    },
+    {
+      "category": "Transit",
+      "planet": "Pluton",
+      "event": "Opposition Pluton-Soleil (Confrontation)",
+      "date": "2091-09-12",
+      "age": 119.9,
+      "importance": "Haute"
+    }
+  ]
+}

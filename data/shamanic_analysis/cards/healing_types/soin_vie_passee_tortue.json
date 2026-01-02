@@ -1,0 +1,22 @@
+{
+  "healing_type": "soin_vie_passee_tortue",
+  "raw_data": {
+    "categorie": "soin_vie_passee",
+    "monde_astral": "monde_milieu",
+    "nature_blocage": "fortuit",
+    "ages_cibles": [
+      "N/A"
+    ],
+    "processus_clefs": [
+      "nettoyage_portails",
+      "reecriture_histoire"
+    ],
+    "animaux_intervenants": [
+      "tortue"
+    ],
+    "couplage": "N/A",
+    "frequency": 1
+  },
+  "card_content": "## 1. Identification\n- Nom: soin_vie_passee_tortue  \n- Fréquence: 1 occurrence documentée  \n- Récits sources: 0 récits  \n\n## 2. Typologie Flamingo\n- **Catégorie**: soin_vie_passee  \n- **Monde astral**: monde_milieu  \n- **Nature blocage**: fortuit  \n- **Couplage**: N/A  \n\n## 3. Âges Ciblés (Fragments d'Âme)\nNon documenté dans le corpus analysé  \n\n## 4. Processus Clefs Observés\n- nettoyage_portails  \n- reecriture_histoire  \n\n## 5. Animaux Intervenants\n- tortue  \n\n## 6. Citations Textuelles du Corpus\nNon documenté dans le corpus analysé  \n\n## 7. Récits Sources\nNon documenté dans le corpus analysé",
+  "generated_at": "2025-12-25T12:04:24.762479"
+}

@@ -1,0 +1,313 @@
+"""Configuration centralisée du système RAG local"""
+from pathlib import Path
+from typing import Optional, List
+from pydantic import Field
+from pydantic_settings import BaseSettings
+
+
+class RagConfig(BaseSettings):
+    """Configuration principale système RAG
+
+    Utilise Pydantic pour validation types et support .env
+    Chemins Windows avec pathlib pour compatibilité / vs \\
+    """
+
+    # === CHEMINS PROJET (Windows absolus) ===
+    PROJECT_ROOT: Path = Field(
+        default=Path("F:/AI-GPU-DEV/DEV/langRag"),
+        description="Racine projet (chemins Windows avec /)"
+    )
+
+    @property
+    def DATA_DIR(self) -> Path:
+        """Répertoire données"""
+        return self.PROJECT_ROOT / "data"
+
+    @property
+    def CHROMA_PERSIST_DIR(self) -> Path:
+        """Répertoire persistence ChromaDB"""
+        return self.DATA_DIR / "vectorstore" / "chroma_db"
+
+    @property
+    def DOCSTORE_DIR(self) -> Path:
+        """Répertoire DocStore (full documents)"""
+        return self.DATA_DIR / "vectorstore" / "docstore"
+
+    @property
+    def MODEL_CACHE_DIR(self) -> Path:
+        """Cache modèles embeddings"""
+        return self.DATA_DIR / "model_cache"
+
+    @property
+    def RAW_DATA_DIR(self) -> Path:
+        """Documents bruts"""
+        return self.DATA_DIR / "raw"
+
+    @property
+    def CHUNKING_CONFIG_DIR(self) -> Path:
+        """Chunking configuration cache directory"""
+        return self.DATA_DIR / "chunking_configs"
+
+    # === LM STUDIO ===
+    LM_STUDIO_API_URL: str = Field(
+        default="http://localhost:1234/v1",
+        description="URL API LM Studio local"
+    )
+
+    LM_STUDIO_MODEL: str = Field(
+        default="openai-gpt-oss-20b-heretic-uncensored-neo-imatrix",
+        description="Nom modèle chargé dans LM Studio (doit matcher exactement le nom dans LM Studio)"
+    )
+
+    LM_STUDIO_TIMEOUT: int = Field(
+        default=600,  # 10 minutes pour modèles lents (GPT-OSS 20B)
+        description="Timeout requêtes API (secondes)"
+    )
+
+    LM_STUDIO_CONTEXT_WINDOW: int = Field(
+        default=0,  # 0 = auto-détection
+        description="Context window manuel (tokens). Si 0, détection automatique. Pour override: mettre valeur exacte (ex: 130000)"
+    )
+
+    LM_STUDIO_MAX_OUTPUT_TOKENS: int = Field(
+        default=0,  # 0 = auto-détection
+        description="Max output tokens manuel. Si 0, détection automatique. Pour override: mettre valeur (ex: 8192)"
+    )
+
+    # === EMBEDDINGS ===
+    EMBEDDING_MODEL: str = Field(
+        default="intfloat/multilingual-e5-large",
+        description="Modèle embeddings HuggingFace (multilingual-e5-large pour meilleur français)"
+    )
+
+    EMBEDDING_DEVICE: str = Field(
+        default="cpu",
+        description="Device embeddings (cpu uniquement, GPU réservé LM Studio)"
+    )
+
+    EMBEDDING_DIMENSION: int = Field(
+        default=1024,
+        description="Dimension vecteurs multilingual-e5-large (était 768 pour nomic-embed)"
+    )
+
+    EMBEDDING_BATCH_SIZE: int = Field(
+        default=64,  # Augmenté pour 32 threads (2x batch par thread)
+        description="Taille batch encoding sentence-transformers"
+    )
+
+    EMBEDDING_NUM_WORKERS: int = Field(
+        default=32,  # Forcer utilisation des 32 threads logiques (Ryzen AI Max+ 395)
+        description="Nombre workers parallèles pour encoding (threads logiques disponibles)"
+    )
+
+    # Préfixes task-specific (multilingual-e5-large utilise passage:/query:)
+    EMBEDDING_DOC_PREFIX: str = "passage: "
+    EMBEDDING_QUERY_PREFIX: str = "query: "
+
+    # === CHROMADB ===
+    CHROMA_COLLECTION_NAME: str = Field(
+        default="rag_demo_collection",
+        description="Nom collection ChromaDB"
+    )
+
+    CHROMA_DISTANCE_METRIC: str = Field(
+        default="cosine",
+        description="Métrique distance HNSW (cosine, l2, ip)"
+    )
+
+    # === CHUNKING ===
+    CHUNK_SIZE: int = Field(
+        default=1000,
+        description="Taille chunks (caractères)"
+    )
+
+    CHUNK_OVERLAP: int = Field(
+        default=200,
+        description="Overlap entre chunks (caractères)"
+    )
+
+    SEPARATORS: List[str] = Field(
+        default=["\\n\\n", "\\n", ". ", " ", ""],
+        description="Séparateurs RecursiveCharacterTextSplitter"
+    )
+
+    # === RETRIEVAL ===
+    TOP_K_RETRIEVAL: int = Field(
+        default=5,
+        description="Nombre documents récupérés"
+    )
+
+    SIMILARITY_THRESHOLD: float = Field(
+        default=0.7,
+        description="Seuil similarité minimum (0-1)"
+    )
+
+    # === GÉNÉRATION ===
+    GENERATION_TEMPERATURE: float = Field(
+        default=0.7,
+        description="Température génération LLM (0=déterministe, 1=créatif)"
+    )
+
+    GENERATION_MAX_TOKENS: int = Field(
+        default=1024,
+        description="Longueur max réponse (tokens)"
+    )
+
+    # === VALIDATION GÉNÉRATION & RETRY ===
+    GENERATION_MIN_RATIO: float = Field(
+        default=0.5,
+        description="Ratio minimal accepté pour validation (50% de longueur attendue)"
+    )
+
+    GENERATION_MAX_RETRIES: int = Field(
+        default=3,
+        description="Nombre maximum de tentatives retry en cas d'échec"
+    )
+
+    GENERATION_INITIAL_BACKOFF: float = Field(
+        default=1.0,
+        description="Délai initial entre retries (secondes), doublé à chaque échec"
+    )
+
+    # Longueurs attendues par section (caractères) - Architecture 12 sections
+    SECTION_EXPECTED_LENGTHS: dict = {
+        "section_1": 2400,   # Vue d'ensemble - 800 mots * 3 chars
+        "section_2": 2400,   # Configurations majeures - 800 mots * 3 chars
+        "section_3": 3000,   # Planètes personnelles - 1000 mots * 3 chars
+        "section_4": 3000,   # Planètes transpersonnelles - 1000 mots * 3 chars
+        "section_5": 3600,   # Dynamiques relationnelles - 1200 mots * 3 chars
+        "section_6": 3000,   # Secteurs de vie - 1000 mots * 3 chars
+        "section_7": 2400,   # Chemin karmique - 800 mots * 3 chars
+        "section_8": 3600,   # Synthèse & conseils - 1200 mots * 3 chars
+        "section_9a": 3000,  # Dates passées Partie 1 - 1000 mots * 3 chars
+        "section_9b": 3000,  # Dates passées Partie 2 - 1000 mots * 3 chars
+        "section_10a": 3600, # Dates futures Partie 1 - 1200 mots * 3 chars
+        "section_10b": 3000  # Dates futures Partie 2 - 1000 mots * 3 chars
+    }
+
+    # === ASTROLOGIE PRÉDICTIVE ===
+    # Planètes prioritaires pour filtrage événements
+    PREDICTIVE_PRIORITY_PLANETS: List[str] = Field(
+        default=["Saturne", "Jupiter"],
+        description="Planètes priorité 1 (constructeurs sociaux)"
+    )
+
+    PREDICTIVE_SLOW_PLANETS: List[str] = Field(
+        default=["Saturne", "Jupiter", "Uranus", "Neptune", "Pluton"],
+        description="Planètes lentes pour priorité 2 (axes IC/MC/Nœuds)"
+    )
+
+    PREDICTIVE_MARS_WINDOW_DAYS: int = Field(
+        default=180,
+        description="Fenêtre temporelle Mars triggers (±6 mois = 180 jours)"
+    )
+
+    # Thèmes de vie disponibles pour analyse prédictive
+    PREDICTIVE_THEMES: List[str] = Field(
+        default=["amour", "argent", "projets", "dev_perso", "famille"],
+        description="Thèmes de vie pour analyse prédictive spécialisée"
+    )
+
+    # === PERFORMANCE (Exploitation RAM 64-128GB) ===
+    MAX_MEMORY_GB: int = Field(
+        default=64,
+        description="Allocation mémoire maximale (GB)"
+    )
+
+    ENABLE_EMBEDDING_CACHE: bool = Field(
+        default=True,
+        description="Activer cache LRU queries"
+    )
+
+    CACHE_SIZE: int = Field(
+        default=1000,
+        description="Taille cache LRU queries"
+    )
+
+    # === PROFILS MÉTIERS ===
+    AVAILABLE_PROFILES: List[str] = Field(
+        default=["generic", "lawyer", "psychologist", "engineer", "journalist", "astrologer", "shamanic_healing"],
+        description="Profils métiers disponibles"
+    )
+
+    # === LOGGING ===
+    LOG_LEVEL: str = Field(
+        default="INFO",
+        description="Niveau logging (DEBUG, INFO, WARNING, ERROR)"
+    )
+
+    # === ADAPTIVE CHUNKING ===
+    ADAPTIVE_CHUNKING_DEFAULTS: dict = {
+        "astrology": {  # Match profile name used in app
+            "chunk_size": 400,      # tokens
+            "overlap": 80,          # tokens
+            "chunk_type": "narrative",  # Astrology is narrative, not technical
+            "structure": "hierarchical"
+        },
+        "astrologer": {  # Legacy alias
+            "chunk_size": 400,
+            "overlap": 80,
+            "chunk_type": "narrative",
+            "structure": "hierarchical"
+        },
+        "shamanic_healing": {
+            "chunk_size": 1000,
+            "overlap": 100,
+            "chunk_type": "narrative",
+            "structure": "linear"
+        },
+        "lawyer": {
+            "chunk_size": 300,
+            "overlap": 60,
+            "chunk_type": "technical",
+            "structure": "reference"
+        },
+        "psychologist": {
+            "chunk_size": 600,
+            "overlap": 80,
+            "chunk_type": "hybrid",
+            "structure": "hierarchical"
+        },
+        "engineer": {
+            "chunk_size": 500,
+            "overlap": 100,
+            "chunk_type": "technical",
+            "structure": "hierarchical"
+        },
+        "journalist": {
+            "chunk_size": 800,
+            "overlap": 80,
+            "chunk_type": "narrative",
+            "structure": "linear"
+        },
+        "generic": {
+            "chunk_size": 600,
+            "overlap": 60,
+            "chunk_type": "hybrid",
+            "structure": "linear"
+        }
+    }
+
+    class Config:
+        """Configuration Pydantic"""
+        env_file = ".env"
+        env_file_encoding = "utf-8"
+        case_sensitive = False
+
+
+# Instance globale configuration
+config = RagConfig()
+
+
+# Validation au chargement
+if __name__ == "__main__":
+    import json
+    print("=== Configuration RAG ===")
+    print(json.dumps(config.model_dump(), indent=2, default=str))
+
+    # Vérification chemins
+    print(f"\nChemins critiques:")
+    print(f"- PROJECT_ROOT: {config.PROJECT_ROOT}")
+    print(f"- DATA_DIR: {config.DATA_DIR}")
+    print(f"- CHROMA_PERSIST_DIR: {config.CHROMA_PERSIST_DIR}")
+    print(f"- MODEL_CACHE_DIR: {config.MODEL_CACHE_DIR}")

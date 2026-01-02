@@ -1,0 +1,14 @@
+{
+  "chunk_size_tokens": 512,
+  "chunk_overlap_tokens": 50,
+  "chunk_type": "technical",
+  "structure": "hierarchical",
+  "source_file": "data\\raw\\test_astrology\\L' astrologie karmique - Sylvie Chermet-Carroy.epub",
+  "profile": "astrologer",
+  "analyzed_at": "2025-12-27T06:42:53.847750",
+  "rationale": "Dense astrological symbolism requires smaller chunks to preserve precision.",
+  "fallback_used": false,
+  "llm_model": "llama-3.1-8b-instruct",
+  "chunk_size_chars": 2048,
+  "chunk_overlap_chars": 200
+}

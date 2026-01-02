@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stellar Oracle | Votre Destin Astral</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #9b59b6;
+            --primary-dark: #8e44ad;
+            --accent: #f1c40f;
+            --bg-dark: #0f0c29;
+            --bg-gradient: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            --glass: rgba(255, 255, 255, 0.05);
+            --glass-border: rgba(255, 255, 255, 0.1);
+            --text-light: #f5f6fa;
+            --text-dim: #d1d8e0;
+        }
+
+        * {
+            box-sizing: border-box;
+            transition: all 0.3s ease;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background: var(--bg-gradient);
+            background-attachment: fixed;
+            color: var(--text-light);
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 900px;
+            margin: 3rem auto;
+            backdrop-filter: blur(10px);
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            border-radius: 24px;
+            padding: 2.5rem;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+
+        h1 {
+            text-align: center;
+            font-weight: 700;
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            background: linear-gradient(to right, #fff, var(--primary));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: -0.5px;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+
+        @media (max-width: 768px) {
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group.full {
+            grid-column: 1 / -1;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 0.6rem;
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: var(--text-dim);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        input {
+            width: 100%;
+            padding: 1rem;
+            background: rgba(0, 0, 0, 0.3);
+            border: 1px solid var(--glass-border);
+            border-radius: 12px;
+            color: white;
+            font-family: inherit;
+            font-size: 1rem;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 4px rgba(155, 89, 182, 0.2);
+            background: rgba(0, 0, 0, 0.4);
+        }
+
+        .search-container {
+            position: relative;
+            margin-bottom: 1rem;
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        #locationSearch {
+            flex: 1;
+        }
+
+        #searchBtn {
+            padding: 0 1.5rem;
+            border-radius: 12px;
+            background: var(--primary-dark);
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        #searchBtn:hover {
+            background: var(--primary);
+            transform: translateY(-2px);
+        }
+
+        #map {
+            height: 350px;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid var(--glass-border);
+            margin-bottom: 1rem;
+        }
+
+        .submit-container {
+            margin-top: 2rem;
+            text-align: center;
+        }
+
+        #submitBtn {
+            padding: 1.2rem 3rem;
+            background: linear-gradient(to right, var(--primary-dark), var(--primary));
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            box-shadow: 0 10px 15px -3px rgba(142, 68, 173, 0.4);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        #submitBtn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 20px 25px -5px rgba(142, 68, 173, 0.5);
+        }
+
+        #submitBtn:disabled {
+            filter: grayscale(1);
+            cursor: not-allowed;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0.5;
+            }
+
+            100% {
+                opacity: 1;
+            }
+        }
+
+        #results {
+            margin-top: 3rem;
+            padding: 2rem;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 20px;
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .result-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .result-link {
+            text-decoration: none;
+            padding: 1rem;
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            border-radius: 12px;
+            color: white;
+            text-align: center;
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--text-dim);
+        }
+
+        .result-link:hover {
+            color: white;
+            border-color: var(--primary);
+            background: rgba(155, 89, 182, 0.1);
+        }
+
+        .result-link.highlight {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        #svgContainer {
+            background: white;
+            padding: 1rem;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        #location-display {
+            font-size: 0.85rem;
+            color: var(--accent);
+            text-align: right;
+            margin-top: -0.5rem;
+        }
+
+        /* Suggestions dropdown */
+        .suggestions {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            background: #1a1a2e;
+            border: 1px solid var(--glass-border);
+            border-radius: 8px;
+            z-index: 1000;
+            max-height: 200px;
+            overflow-y: auto;
+            display: none;
+        }
+
+        .suggestion-item {
+            padding: 0.75rem 1rem;
+            cursor: pointer;
+            border-bottom: 1px solid var(--glass-border);
+        }
+
+        .suggestion-item:hover {
+            background: var(--primary-dark);
+        }
+
+        footer {
+            margin-top: auto;
+            padding: 2rem;
+            color: var(--text-dim);
+            font-size: 0.8rem;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+            <h1>Stellar Oracle</h1>
+            <a href="/globe/" class="result-link highlight"
+                style="height:fit-content; border-radius:50px; padding: 0.5rem 1.2rem;">Visualiseur 3D</a>
+        </div>
+
+        <form id="astroForm">
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="name">Nom / Alias</label>
+                    <input type="text" id="name" name="name" required placeholder="Votre nom céleste">
+                </div>
+
+                <div class="form-group">
+                    <label for="altitude">Altitude (m)</label>
+                    <input type="number" id="altitude" name="altitude" value="0">
+                </div>
+
+                <div class="form-group">
+                    <label for="date">Date Sacrée</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="time">Heure de Passage</label>
+                    <input type="time" id="time" name="time" required>
+                </div>
+
+                <div class="form-group full">
+                    <label>Lieu de Naissance</label>
+                    <div class="search-container">
+                        <input type="text" id="locationSearch" placeholder="Rechercher une ville, un pays...">
+                        <button type="button" id="searchBtn">Chercher</button>
+                        <div id="suggestions" class="suggestions"></div>
+                    </div>
+                    <div id="map"></div>
+                    <input type="hidden" id="lat" name="lat" required>
+                    <input type="hidden" id="lng" name="lng" required>
+                    <p id="location-display">Aucun lieu sélectionné</p>
+                </div>
+            </div>
+
+            <div class="submit-container">
+                <button type="submit" id="submitBtn">Lire dans les Étoiles</button>
+            </div>
+        </form>
+
+        <div id="results">
+            <h2 style="text-align:center; color: var(--accent); margin-top: 0;">Révélations Cosmiques</h2>
+            <div class="result-grid">
+                <a id="svgLink" class="result-link highlight" href="#" target="_blank">Graphique Astral (SVG)</a>
+                <a id="jsonLink" class="result-link" href="#" target="_blank">Analyse Occidentale (JSON)</a>
+                <a id="vedicJsonLink" class="result-link" href="#" target="_blank">Analyse Védique (JSON)</a>
+                <a id="horoscopeLink" class="result-link" href="#" target="_blank">Horoscope 120 ans (JSON)</a>
+                <a id="predictiveLink" class="result-link" href="#" target="_blank">Météo Astrale (JSON)</a>
+            </div>
+            <div id="svgContainer"></div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2025 Antigravity Astro Engine • Basé sur Swiss Ephemeris & Jyotishyamitra
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script>
+        var map = L.map('map').setView([46.603354, 1.888334], 5);
+
+        // Custom dark map style or standard OSM
+        L.tileLayer('https://{s}.tile.openstreetmap.fr/hot/{z}/{x}/{y}.png', {
+            maxZoom: 19,
+            attribution: '&copy; OpenStreetMap'
+        }).addTo(map);
+
+        var marker;
+
+        function setLocation(lat, lng, label) {
+            if (marker) map.removeLayer(marker);
+            marker = L.marker([lat, lng]).addTo(map);
+            map.setView([lat, lng], 12);
+            document.getElementById('lat').value = lat;
+            document.getElementById('lng').value = lng;
+            document.getElementById('location-display').innerText = label || `Lat: ${lat.toFixed(4)}, Lng: ${lng.toFixed(4)}`;
+        }
+
+        map.on('click', function (e) {
+            setLocation(e.latlng.lat, e.latlng.lng);
+        });
+
+        // Search logic
+        const searchInput = document.getElementById('locationSearch');
+        const searchBtn = document.getElementById('searchBtn');
+        const suggestionsDiv = document.getElementById('suggestions');
+
+        searchBtn.addEventListener('click', () => {
+            const query = searchInput.value;
+            if (query.length < 3) return;
+
+            fetch(`https://nominatim.openstreetmap.org/search?format=json&q=${encodeURIComponent(query)}`)
+                .then(res => res.json())
+                .then(data => {
+                    suggestionsDiv.innerHTML = '';
+                    if (data.length > 0) {
+                        suggestionsDiv.style.display = 'block';
+                        data.forEach(item => {
+                            const div = document.createElement('div');
+                            div.className = 'suggestion-item';
+                            div.innerText = item.display_name;
+                            div.onclick = () => {
+                                setLocation(parseFloat(item.lat), parseFloat(item.lon), item.display_name);
+                                searchInput.value = item.display_name;
+                                suggestionsDiv.style.display = 'none';
+                            };
+                            suggestionsDiv.appendChild(div);
+                        });
+
+                        // Default to first result
+                        const first = data[0];
+                        setLocation(parseFloat(first.lat), parseFloat(first.lon), first.display_name);
+                    }
+                });
+        });
+
+        // Close suggestions when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!searchInput.contains(e.target) && !suggestionsDiv.contains(e.target)) {
+                suggestionsDiv.style.display = 'none';
+            }
+        });
+
+        document.getElementById('astroForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            if (!document.getElementById('lat').value) {
+                alert("Veuillez sélectionner un lieu sur la carte ou via la recherche.");
+                return;
+            }
+
+            var formData = new FormData(this);
+            var btn = document.getElementById('submitBtn');
+            var originalText = btn.innerText;
+            btn.innerText = "ALIGNE LES ÉTOILES...";
+            btn.disabled = true;
+
+            fetch('/generate', {
+                method: 'POST',
+                body: formData
+            })
+                .then(response => response.json())
+                .then(data => {
+                    if (data.status === 'success') {
+                        document.getElementById('results').style.display = 'block';
+
+                        document.getElementById('svgLink').href = data.svg_url;
+                        document.getElementById('jsonLink').href = data.json_url;
+                        document.getElementById('vedicJsonLink').href = data.vedic_json_url;
+                        document.getElementById('horoscopeLink').href = data.horoscope_url;
+                        document.getElementById('predictiveLink').href = data.predictive_url;
+
+                        document.getElementById('svgContainer').innerHTML = `<img src="${data.svg_url}" alt="Thème Astral" style="max-width: 100%; height: auto;">`;
+
+                        window.scrollTo({ top: document.getElementById('results').offsetTop - 20, behavior: 'smooth' });
+                    } else {
+                        alert('Erreur: ' + data.message);
+                    }
+                })
+                .catch(error => {
+                    console.error('Error:', error);
+                    alert('Une erreur est survenue lors de la communication avec les astres.');
+                })
+                .finally(() => {
+                    btn.innerText = originalText;
+                    btn.disabled = false;
+                });
+        });
+    </script>
+</body>
+
+</html>

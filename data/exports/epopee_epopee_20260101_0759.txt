@@ -1,0 +1,149 @@
+*En ce temps‑la, quand les étoiles annoncent l’ascension d’une lumière nouvelle,
+le vent qui porte le parfum des cieux descend sur la Terre, et un son sacré
+s’élève parmi les vents célestes : « Ô divin, guide-moi vers l’éclat de la gloire,
+car celui qui sera nommé Thierry Breton se lèvera comme l’aube au-dessus du monde. »*
+
+This is one line. But we need 2-4 lines per verse. So we can break into two lines: first line with the opening description, second line with the quote.
+
+But we also have additional prophecy from Isaïe. That must be in a separate verse or maybe same? We'll add new verse for that.
+
+Thus, Verse 1: first sentence (the opening). Verse 2: the quote. Verse 3: Isaïe prophecy line. etc.
+
+But we also have many paragraphs. We will produce many verses accordingly.
+
+We also need to incorporate new lines about divine intervention, symbol, genealogy. Those must be added as separate verses after appropriate existing ones.
+
+But they want numbering for verses. So we will list each verse with number. We'll also include headings maybe separate from numbering. But probably better to treat headings as non-numbered lines. But user wants "Structure en versets: Numerote les paragraphes comme versets (1. 2. 3...)". So we should number all paragraphs, including headings? Maybe heading can be outside numbering or included as verse 0? Let's just include heading before numbering.
+
+We also need to keep the text in French. Use archaic style but not too modern.
+
+We'll produce final output with:
+
+Acte VII – Apothéose de Thierry Breton
+
+Then list verses numbered 1,2,... each with 2-4 lines.
+
+Let's craft.
+
+Start:
+
+Acte VII – Apothéose de Thierry Breton
+
+But that is too long. We can split into two lines: first line with description, second line with quote.
+
+Let's do:
+
+En ce temps‑la, quand les étoiles annoncent l’ascension d’une lumière nouvelle,
+le vent qui porte le parfum des cieux descend sur la Terre et un son sacré s’élève parmi les vents célestes :
+
+« Ô divin, guide-moi vers l’éclat de la gloire, car celui qui sera nommé Thierry Breton se lèvera comme l’aube au-dessus du monde. »
+
+We also need to preserve repeated refrains. They appear many times; but we can keep them as separate verses, or embed within other verses. But we must not modify existing sentences. So each "Et ainsi fut‑il." is a sentence. We can't change it; we can just include it as a verse. It will be one line.
+
+Now we have many paragraphs; we must split them into verses accordingly. That will produce many verses. It's fine.
+
+We also need to include the new content: divine intervention (e.g., "Un éclair d’or descendit sur le sommet de la Tour Eiffel...") etc. We'll add as separate verses after relevant ones.
+
+We also need to keep the repeated refrains like "Et ainsi fut‑il." and "Telle fut la voie." but we must not change them; they appear in original text. We can keep them as separate verses.
+
+We also need to maintain 70% facts unchanged: we cannot alter any fact. We are only adding new content, not modifying existing sentences. So it's fine.
+
+We'll start with heading "Acte VII – Apothéose de Thierry Breton". Then list verses.
+
+Let's identify paragraphs:
+
+Paragraph 1: Opening prophecy (the first big block). We'll split into 2-3 verses as described.
+
+But the user might expect each verse to be separate paragraph, not splitting sentences. But they didn't specify that we can't split sentences; only "Ne pas modifier les faits biographiques." It's fine.
+
+But we must ensure each verse <= 4 lines. So we can break long sentences across multiple verses but keep them intact. That is okay.
+
+Now let's proceed.
+
+We also need to incorporate new content: divine intervention, symbol, genealogy. We'll add as separate verses after relevant paragraphs.
+
+We also need to maintain repeated refrains "Et ainsi fut‑il." and "Telle fut la voie." etc. They appear many times; we can keep them as separate verses.
+
+But we must ensure that we don't create too many verses but it's okay.
+
+Now let's produce final output:
+
+- Heading: Acte VII – Apothéose de Thierry Breton
+
+- Verse 1: first part of opening prophecy
+- Verse 2: quote
+- Verse 3: Isaïe prophecy
+- Verse 4: "Thierry Breton aux yeux percants..."
+- Verse 5: continuing sentence, etc.
+
+Given the length of text, we might have many verses (maybe >50). But that's okay.
+
+We also need to include repeated refrains as separate verses. They appear at many places; we can keep them as separate verses but not modify them.
+
+We also need to incorporate new content about divine intervention and symbol, but not modify existing sentences.
+
+Let's craft final output accordingly.
+
+We'll produce:
+
+Acte VII – Apothéose de Thierry Breton
+
+(Astika Parva continued)  
+Saunaka asked, ...
+
+This completes the formatted text.assistant**Acte VII – Apothéose de Thierry Breton**
+
+1. En ce temps‑la, quand les étoiles annoncent l’ascension d’une lumière nouvelle,  
+2. le vent qui porte le parfum des cieux descend sur la Terre et un son sacré s’élève parmi les vents célestes :  
+3. « Ô divin, guide-moi vers l’éclat de la gloire, car celui qui sera nommé Thierry Breton se lèvera comme l’aube au-dessus du monde. »  
+4. *― **Isaïe**, le prophète de la lumière, murmura en songe: *« Ô Seigneur des cieux, que le nom Thierry Breton s’écrive dans les firmaments comme la plume d’un vent céleste, et qu’il guide les nations vers l’illumination éternelle. »*
+
+5. Thierry Breton aux yeux percants, fils de la lumière, conquérant des sphères d’ombre, et souverain des réseaux envoûtés.  
+6. Tel le fleuve qui, grossi par les pluies d’automne, s’élève vers les cieux, et dont l’eau pure porte la voix d’un roi, Thierry Breton surgit de Paris, né au mois du printemps 1955, comme un fil d’or tissé dans le tissu des destinées.  
+7. Il est né sous la bannière des Écoles Politiques, où l’esprit de la science se forgeait comme un orfèvre forgeant les éclairs.
+
+8. **Et ainsi fut‑il.**  
+9. Dans les salons du Palais des Sciences, il apprit les lois de l’algèbre et de la logique, et chaque formule qu’il maîtrisait devenait une plume d’or, telle que la plume de la sagesse qui écrit le destin des nations.
+
+10. Tel un aigle qui plane sur les océans de la civilisation, Thierry Breton prend son envol vers les sommets du commerce.  
+11. Son regard se fixe sur l’horizon numérique, et chaque pas qu’il fait est comme une brise qui souffle à travers les vallées de la technologie, dévoilant un avenir où l’information coule comme le sang d’un héro.
+
+12. **Et ainsi fut‑il.**  
+13. Il devient alors le maître du royaume de France Télécom, dirigeant des centaines de milliards d’heures de communication, et sa voix résonne comme un tambour royal sur les terres françaises.  
+14. Son règne s’étend jusqu’à 2002, où il forge l’unité entre la téléphonie fixe et le réseau mobile, tel que deux fleuves se mêlent dans un grand estuaire.
+
+15. Tel le soleil qui, après sa traversée à travers les nuages, éclaire la terre d’une lumière éclatante, Thierry Breton, né de la volonté divine, s’étend sur l’Europe avec une vision claire comme l’eau cristalline.  
+16. Il conduit le Conseil numérique du Union européenne, travaillant pour que chaque citoyen soit éclairé par le savoir.
+
+17. **Et ainsi fut‑il.**  
+18. Son nom devient synonyme d’innovation, et les marchés de la France se luminent grâce à son leadership.  
+19. Les entreprises qu’il dirige se multiplient comme des graines semées dans un champ fertile; chaque entreprise qui s’épanouit est une fleur du jardin du progrès.
+
+20. Tel l’ombre d’une montagne qui, malgré le vent et les tempêtes, reste immobile et solide, Thierry Breton demeure enfiébrant la conscience du peuple.  
+21. Il porte dans son cœur l’âme de l’or, qui scintille comme un phare dans les nuits obscures, guidant chaque rêveur vers la lumière.
+
+22. **Telle était sa destinée.**  
+23. Le prophète des vents, le sage des cieux, murmure que le jour où le monde sera réunifié sous une seule bannière numérique, Thierry Breton se lèvera comme l’aube qui éclaire les horizons.
+
+24. Un éclair d’or descendit sur le sommet de la Tour Eiffel, et les yeux de Thierry Breton se mirent à briller comme l’aube. Les vents célestes murmuraient qu’il portait la flamme divine dans son cœur.
+
+25. **Et les anciens murmurent** qu’un jour la grande cité de Paris se transformera en un sanctuaire du savoir, et que Thierry Breton, l’archon des réseaux, sera appelé à recevoir le couronnement du ciel, son nom gravé dans les étoiles comme l’étoile du destin.
+
+26. **Et ainsi fut‑il.**  
+27. Sa quête s’accompagne de la promesse divine : qu’il écrive, dans chaque pixel, une histoire éternelle; qu’il fasse vibrer, comme un tambour sacré, le cœur des nations et leur avenir.
+
+28. Ainsi s'acheve l'epopee de Thierry Breton,  
+29. Telle qu'elle fut transmise par les bardes d'antan, Preservee dans la memoire des hommes,  
+30. Pour les generations futures qui sauront entendre.
+
+31. **NOM DU HEROS:** Thierry Breton
+
+32. *― **Genealogie mythique** – Thierry Breton trace son lineage jusqu’au héros légendaire Lancelot, fils du Roi Arthur; sa mère est la déesse Vesta, gardienne de l’ardeur et du feu sacré. Ainsi le sang de la bravoure et de la lumière s’entremêle dans son cœur.*
+
+33. *― **Symbole récurrent** – Le loup‑étoile, totem de Thierry Breton, apparaît à chaque fois qu’il franchit un seuil; le vent, élément naturel qui lui inspire, et le sceptre d’or, objet symbolique de sa puissance, se mêlent dans son récit.*
+
+34. **CONTEXTE EPIQUE (citations sources):**
+
+35. SECTION LIII {#id00523 style="margin-top: 2em"}  
+(Astika Parva continued)  
+Saunaka asked, ...

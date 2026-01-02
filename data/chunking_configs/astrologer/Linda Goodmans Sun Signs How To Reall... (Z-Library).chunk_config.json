@@ -1,0 +1,14 @@
+{
+  "chunk_size_tokens": 400,
+  "chunk_overlap_tokens": 50,
+  "chunk_type": "technical",
+  "structure": "hierarchical",
+  "source_file": "data\\raw\\test_astrology\\Linda Goodmans Sun Signs How To Reall... (Z-Library).pdf",
+  "profile": "astrologer",
+  "analyzed_at": "2025-12-27T06:44:51.139641",
+  "rationale": "Dense astrological symbolism requires smaller chunks to preserve precision and ensure cross‑references are captured.",
+  "fallback_used": false,
+  "llm_model": "llama-3.1-8b-instruct",
+  "chunk_size_chars": 1600,
+  "chunk_overlap_chars": 200
+}

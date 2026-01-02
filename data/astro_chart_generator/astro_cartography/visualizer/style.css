@@ -1,0 +1,250 @@
+:root {
+    --primary-glow: conic-gradient(from 180deg at 50% 50%,
+            #16abff33 0deg,
+            #0885ff33 55deg,
+            #54d6ff33 120deg,
+            #0071ff33 160deg,
+            transparent 360deg);
+    --bg-dark: #050a10;
+    --accent: #00d2ff;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Outfit', sans-serif;
+    background-color: var(--bg-dark);
+    color: white;
+    overflow: hidden;
+}
+
+#globeViz {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: #000;
+}
+
+.glass-morphism {
+    background: rgba(15, 23, 42, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.8);
+}
+
+#ui-panel {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 320px;
+    padding: 24px;
+    border-radius: 16px;
+    z-index: 10;
+}
+
+h1 {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+}
+
+.highlight {
+    color: var(--accent);
+    text-shadow: 0 0 10px rgba(0, 210, 255, 0.5);
+}
+
+.subtitle {
+    margin: 4px 0 24px 0;
+    font-size: 0.85rem;
+    opacity: 0.7;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.control-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-size: 0.75rem;
+    margin-bottom: 8px;
+    color: #94a3b8;
+}
+
+input[type="datetime-local"],
+input[type="text"],
+input[type="number"],
+select {
+    width: 100%;
+    background: rgba(15, 23, 42, 0.8);
+    border: 1px solid rgba(0, 210, 255, 0.3);
+    border-radius: 8px;
+    padding: 12px 16px;
+    color: white;
+    font-family: inherit;
+    font-size: 0.9rem;
+    box-sizing: border-box;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    outline: none;
+}
+
+select {
+    appearance: none !important;
+    -webkit-appearance: none !important;
+    -moz-appearance: none !important;
+    background: rgba(15, 23, 42, 0.8) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='white'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'%3E%3C/path%3E%3C/svg%3E") no-repeat right 12px center !important;
+    background-size: 16px !important;
+    padding: 12px 40px 12px 16px;
+    cursor: pointer;
+    height: auto;
+    line-height: normal;
+    vertical-align: middle;
+}
+
+select::-ms-expand {
+    display: none;
+}
+
+select option {
+    background: #0f172a;
+    color: white;
+    padding: 8px;
+}
+
+input:focus,
+select:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 2px rgba(0, 210, 255, 0.2);
+}
+
+.control-row {
+    display: flex;
+    gap: 12px;
+}
+
+.control-row .control-group {
+    flex: 1;
+}
+
+.primary-btn {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #007cf0 0%, #00dfd8 100%);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    margin-bottom: 24px;
+}
+
+.primary-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 20px rgba(0, 210, 255, 0.4);
+}
+
+.planet-toggles h3 {
+    font-size: 0.9rem;
+    margin-bottom: 12px;
+    color: var(--accent);
+}
+
+.toggle-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.planet-checkbox {
+    display: flex;
+    align-items: center;
+    font-size: 0.8rem;
+    cursor: pointer;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 6px;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+
+.planet-checkbox:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.carto-label {
+    background: rgba(15, 23, 42, 0.9);
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px solid var(--accent);
+    color: white;
+    font-size: 0.8rem;
+    max-width: 200px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    pointer-events: none;
+}
+
+.carto-label strong {
+    color: var(--accent);
+    display: block;
+    margin-bottom: 4px;
+}
+
+.carto-label .category {
+    font-size: 0.7rem;
+    color: #94a3b8;
+    font-style: italic;
+}
+
+.planet-checkbox input {
+    margin-right: 8px;
+}
+
+#legend {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 20px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    font-size: 0.85rem;
+    margin-bottom: 10px;
+    color: #cbd5e1;
+}
+
+.line-style {
+    width: 30px;
+    height: 3px;
+    margin-right: 12px;
+    border-radius: 2px;
+}
+
+.mc {
+    background: #ffffff;
+}
+
+.ic {
+    background: #ffffff;
+    border: 1px dashed #ffffff;
+    height: 1px;
+}
+
+.asc {
+    background: #00d2ff;
+}
+
+.dsc {
+    background: #f43f5e;
+}
+
+.info-footer {
+    margin-top: 20px;
+    font-size: 0.65rem;
+    color: #64748b;
+    text-align: center;
+}

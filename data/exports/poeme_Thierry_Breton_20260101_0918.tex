@@ -1,0 +1,160 @@
+\documentclass[11pt,a4paper]{article}
+
+% Encodage et langue
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+
+% Police elegante
+\usepackage{palatino}
+\usepackage{microtype}
+
+% Couleurs parchemin
+\usepackage{xcolor}
+\definecolor{parchment}{RGB}{253, 245, 230}
+\definecolor{gold}{RGB}{184, 134, 11}
+\definecolor{ink}{RGB}{40, 30, 20}
+\definecolor{wine}{RGB}{128, 0, 32}
+
+\pagecolor{parchment}
+\color{ink}
+
+% Mise en page une seule page
+\usepackage[top=2cm, bottom=2cm, left=2.5cm, right=2.5cm]{geometry}
+\usepackage{setspace}
+
+% Pas de numero de page
+\pagestyle{empty}
+
+% Ornement simple
+\newcommand{\orn}{\textcolor{gold}{$\diamond$}}
+
+\begin{document}
+
+% === TITRE ===
+\begin{center}
+\textcolor{wine}{\rule{0.5\textwidth}{0.8pt}}
+\vspace{0.6cm}
+
+{\fontsize{18}{22}\selectfont\textcolor{gold}{ODE À}}
+
+\vspace{0.2cm}
+
+{\fontsize{26}{32}\selectfont\textsc{\textcolor{gold}{Thierry Breton}}}
+
+\vspace{0.6cm}
+\textcolor{wine}{\rule{0.5\textwidth}{0.8pt}}
+\end{center}
+
+\vspace{0.8cm}
+
+% === POEME ===
+\begin{center}
+\begin{minipage}{0.9\textwidth}
+\centering
+\normalsize\itshape
+\setstretch{1.3}
+
+We have current poem with many details: birth, education, circuits, knight, name, light; teaching in NY, Forma S, Futuroscope, Monory art, code sword, digital tapestry; Bull strategy, Thomson titan, France Télécom debt freed, Atos cloud, Siemens Worldline empire, future forged; voice hymns, Breton eternal, deeds stars, eternity circuits, glory psalm, hero ascends.\\[0.3em]
+\vspace{0.8em}
+\vspace{0.8em}
+\vspace{0.8em}
+\vspace{0.8em}
+\vspace{0.8em}
+Stanza1 (birth and education):\\[0.3em]
+\vspace{0.8em}
+- Né sous le soleil parisien, quinze janvier du neuf siècle.\\[0.3em]
+- De l'Alsacienne à Louis-Le-Grand, l'esprit se forge en silence.\\[0.3em]
+- Supélec lui offrit circuits, IHEDN gravant sa destinée.\\[0.3em]
+- Chevalier des sciences, manteau d'ingénieur porté.\\[0.3em]
+- Son nom s'élève comme voix d'un psalmiste glorieux.\\[0.3em]
+- Premier fils du savoir, lumière qui ne cesse.\\[0.3em]
+\vspace{0.8em}
+Stanza2 (NY teaching, Forma S, Futuroscope, Monory, code sword):\\[0.3em]
+\vspace{0.8em}
+- À New-York il tisse les mots de mathématiques, maître des chiffres.\\[0.3em]
+- Fondateur de Forma S, bâtisseur d'informatique sans fin.\\[0.3em]
+- Concepteur du Futuroscope où l'avenir se révèle en lumière.\\[0.3em]
+- Sous Monory son art embrasse terre et mer, éclat de la vie.\\[0.3em]
+- Il trace lignes de code comme épée qui brille, tranchant le silence.\\[0.3em]
+- Son intellect tisse la tapisserie digitale, fil d'éternité.\\[0.3em]
+\vspace{0.8em}
+Stanza3 (Bull strategy, Thomson titan, France Télécom debt freed, Atos cloud, Siemens Worldline):\\[0.3em]
+\vspace{0.8em}
+- À Bull il dirigea stratégie, l'ombre devient lumière.\\[0.3em]
+- Thomson Multimédia qu'il redresse tel titan en bataille.\\[0.3em]
+- France Télécom se désendettait, cinquante milliards s'envolèrent.\\[0.3em]
+- Atos cloud et big-data surgent comme constellations dans le ciel.\\[0.3em]
+- Siemens, Worldline acquisitions bâtissent empire de l'avenir.\\[0.3em]
+- Il forge la destinée comme Pindar chantant les exploits.\\[0.3em]
+\vspace{0.8em}
+Stanza4 (voice hymns, Breton eternal, deeds stars, eternity circuits, glory psalm):\\[0.3em]
+\vspace{0.8em}
+- Sa voix résonne dans cœurs, chant des anciens et modernes.\\[0.3em]
+- Le nom Breton s'écrit éternel, immuable sur le firmament.\\[0.3em]
+- Ses exploits sont étoiles qui brillent sans fin, éclat de l'horizon.\\[0.3em]
+- Il est l’éternité des circuits, lumière du futur à venir.\\[0.3em]
+- Sa gloire demeure psalm dédié aux sages, hymne d'illumination.\\[0.3em]
+- Thierry Breton, héros d'informatique, son nom s’élève pour toujours.\\[0.3em]
+\vspace{0.8em}
+\vspace{0.8em}
+Stanza1: 6 lines yes.\\[0.3em]
+\vspace{0.8em}
+Stanza2: 6 lines yes.\\[0.3em]
+\vspace{0.8em}
+Stanza3: 6 lines yes.\\[0.3em]
+\vspace{0.8em}
+Stanza4: 6 lines yes.\\[0.3em]
+\vspace{0.8em}
+Title line separate. So total lines = 1 title + 24 verses = 25 lines. They said "NE PAS expliquer, NE PAS numeroter" and "Commence directement par le titre". So we will output:\\[0.3em]
+\vspace{0.8em}
+HÉROS DES CIRCUITS\\[0.3em]
+\vspace{0.8em}
+\vspace{0.8em}
+\vspace{0.8em}
+\vspace{0.8em}
+Né sous le soleil parisien, quinze janvier du neuf siècle,  \\[0.3em]
+De l'Alsacienne à Louis-Le-Grand, l'esprit se forge en silence.  \\[0.3em]
+Supélec lui offrit circuits, IHEDN gravant sa destinée,  \\[0.3em]
+Chevalier des sciences, manteau d'ingénieur porté.  \\[0.3em]
+Son nom s'élève comme voix d'un psalmiste glorieux.  \\[0.3em]
+Premier fils du savoir, lumière qui ne cesse.  \\[0.3em]
+\vspace{0.8em}
+À New-York il tisse les mots de mathématiques, maître des chiffres.  \\[0.3em]
+Fondateur de Forma S, bâtisseur d'informatique sans fin.  \\[0.3em]
+Concepteur du Futuroscope où l'avenir se révèle en lumière.  \\[0.3em]
+Sous Monory son art embrasse terre et mer, éclat de la vie.  \\[0.3em]
+Il trace lignes de code comme épée qui brille, tranchant le silence.  \\[0.3em]
+Son intellect tisse la tapisserie digitale, fil d'éternité.  \\[0.3em]
+\vspace{0.8em}
+À Bull il dirigea stratégie, l'ombre devient lumière.  \\[0.3em]
+Thomson Multimédia qu'il redresse tel titan en bataille.  \\[0.3em]
+France Télécom se désendettait, cinquante milliards s'envolèrent.  \\[0.3em]
+Atos cloud et big-data surgent comme constellations dans le ciel.  \\[0.3em]
+Siemens, Worldline acquisitions bâtissent empire de l'avenir.  \\[0.3em]
+Il forge la destinée comme Pindar chantant les exploits.  \\[0.3em]
+\vspace{0.8em}
+Sa voix résonne dans cœurs, chant des anciens et modernes.  \\[0.3em]
+Le nom Breton s'écrit éternel, immuable sur le firmament.  \\[0.3em]
+Ses exploits sont étoiles qui brillent sans fin, éclat de l'horizon.  \\[0.3em]
+Il est l’éternité des circuits, lumière du futur à venir.  \\[0.3em]
+Sa gloire demeure psalm dédié aux sages, hymne d'illumination.  \\[0.3em]
+Thierry Breton, héros d'informatique, son nom s’élève pour toujours.\\[0.3em]
+
+\end{minipage}
+\end{center}
+
+\vfill
+
+% === COLOPHON ===
+\begin{center}
+\orn\quad\orn\quad\orn
+\vspace{0.4cm}
+
+{\small\textcolor{wine}{
+Composé en l'honneur du héros\\[0.2em]
+\textit{01 January 2026}
+}}
+\end{center}
+
+\end{document}

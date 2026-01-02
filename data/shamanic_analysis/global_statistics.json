@@ -1,0 +1,74 @@
+{
+  "analysis_date": "2025-12-25T12:09:02.792973",
+  "corpus_path": "D:\\Resultats\\corpus_chamanique",
+  "total_documents": 40,
+  "animals": {
+    "total_unique_animals": 3,
+    "by_relation_type": {
+      "retrouvailles": [
+        "loup"
+      ],
+      "enseignant": [
+        "baleine"
+      ],
+      "allié_immédiat": [
+        "serpent"
+      ]
+    },
+    "by_mode_action": {
+      "fusion_transformation": [
+        "loup"
+      ],
+      "protection": [
+        "loup"
+      ],
+      "indicateur": [
+        "baleine"
+      ],
+      "guerison": [
+        "serpent"
+      ]
+    },
+    "most_frequent": [
+      {
+        "name": "loup",
+        "frequency": 4,
+        "relation_type": "retrouvailles",
+        "etat_miroir": "blessé, maigre, en colère"
+      },
+      {
+        "name": "baleine",
+        "frequency": 3,
+        "relation_type": "enseignant",
+        "etat_miroir": "calme, majestueux"
+      },
+      {
+        "name": "serpent",
+        "frequency": 2,
+        "relation_type": "allié_immédiat",
+        "etat_miroir": "sombre, calme"
+      }
+    ]
+  },
+  "healing_types": {
+    "total_unique_types": 1,
+    "by_categorie": {
+      "recouvrement_ame": [
+        "recouvrement_ame_monde_bas_organise"
+      ]
+    },
+    "by_monde_astral": {
+      "monde_bas": [
+        "recouvrement_ame_monde_bas_organise"
+      ]
+    },
+    "most_frequent": [
+      {
+        "name": "recouvrement_ame_monde_bas_organise",
+        "frequency": 1,
+        "categorie": "recouvrement_ame",
+        "monde_astral": "monde_bas"
+      }
+    ]
+  }
+}

@@ -1,0 +1,491 @@
+\documentclass[12pt,a4paper]{article}
+
+% ============================================================================
+% Encodage et langue
+% ============================================================================
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+
+% ============================================================================
+% Mise en page
+% ============================================================================
+\usepackage[margin=2.5cm, top=3cm, bottom=3cm]{geometry}
+\usepackage{setspace}
+\onehalfspacing
+
+% ============================================================================
+% Polices professionnelles
+% ============================================================================
+\usepackage{mathpazo}  % Palatino - police élégante pour documents formels
+
+% ============================================================================
+% En-têtes et pieds de page
+% ============================================================================
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}  % Clear all
+\fancyhead[L]{\small\itshape Analyse du Thème Natal}
+\fancyhead[R]{\small\itshape Marie Dupont}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% ============================================================================
+% Citations en bas de page (style académique)
+% ============================================================================
+\usepackage[bottom,hang,flushmargin]{footmisc}
+\usepackage{footnote}
+\setlength{\footnotemargin}{1em}
+\setlength{\footnotesep}{0.8em}
+\renewcommand{\footnoterule}{%
+  \kern -3pt
+  \hrule width 0.4\textwidth height 0.4pt
+  \kern 2.6pt
+}
+% Format des notes: numéro en exposant, texte en retrait
+\renewcommand{\thefootnote}{\arabic{footnote}}
+\renewcommand{\footnotesize}{\small}
+
+% ============================================================================
+% Tableaux améliorés
+% ============================================================================
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{longtable}
+
+% ============================================================================
+% Images (graphiques astrologiques)
+% ============================================================================
+\usepackage{graphicx}
+\usepackage{float}
+\graphicspath{{./}{./charts/}}
+
+% Macro pour un chart seul
+\newcommand{\astrochart}[3]{%
+  % #1=fichier, #2=légende, #3=largeur
+  \begin{figure}[H]
+    \centering
+    \includegraphics[width=#3]{#1}
+    \caption{#2}
+  \end{figure}
+}
+
+% Macro pour deux charts côte à côte
+\newcommand{\astrochartduo}[4]{%
+  % #1=fichier1, #2=légende1, #3=fichier2, #4=légende2
+  \begin{figure}[H]
+    \centering
+    \begin{minipage}{0.48\textwidth}
+      \centering
+      \includegraphics[width=\textwidth]{#1}
+      \caption{#2}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.48\textwidth}
+      \centering
+      \includegraphics[width=\textwidth]{#3}
+      \caption{#4}
+    \end{minipage}
+  \end{figure}
+}
+
+% ============================================================================
+% Couleurs
+% ============================================================================
+\usepackage{xcolor}
+\definecolor{astroBlue}{RGB}{30, 60, 114}
+\definecolor{astroGold}{RGB}{184, 134, 11}
+\definecolor{linkBlue}{RGB}{0, 102, 204}
+
+% ============================================================================
+% Liens et métadonnées PDF
+% ============================================================================
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=astroBlue,
+    urlcolor=linkBlue,
+    citecolor=astroGold,
+    pdftitle={Analyse du Thème Natal - Marie Dupont},
+    pdfauthor={LangRag Astrology},
+    pdfsubject={Thème Natal Astrologique},
+    pdfkeywords={astrologie, thème natal, horoscope}
+}
+
+% ============================================================================
+% Titres personnalisés
+% ============================================================================
+\usepackage{titlesec}
+
+% Style des sections
+\titleformat{\section}
+    {\Large\bfseries\color{astroBlue}}
+    {\thesection.}
+    {0.5em}
+    {}
+    [\vspace{0.3em}\hrule\vspace{0.5em}]
+
+% Style des sous-sections
+\titleformat{\subsection}
+    {\large\bfseries\color{astroBlue!80}}
+    {\thesubsection}
+    {0.5em}
+    {}
+
+% ============================================================================
+% Page de titre personnalisée
+% ============================================================================
+\usepackage{titling}
+
+\pretitle{
+    \begin{center}
+    \vspace*{2cm}
+    {\color{astroGold}\rule{\textwidth}{2pt}}
+    \vspace{1cm}
+    \Huge\bfseries\color{astroBlue}
+}
+\posttitle{
+    \par
+    \vspace{1cm}
+    {\color{astroGold}\rule{\textwidth}{2pt}}
+    \end{center}
+    \vspace{1cm}
+}
+
+\preauthor{\begin{center}\Large\itshape}
+\postauthor{\end{center}}
+
+\predate{\begin{center}\large}
+\postdate{\end{center}\vspace{2cm}}
+
+% ============================================================================
+% Données du document (variables Jinja2)
+% ============================================================================
+\title{Analyse du Thème Natal}
+\author{Marie Dupont}
+\date{Né(e) le 15 janvier 1990 à Paris, France}
+
+% ============================================================================
+% Document
+% ============================================================================
+\begin{document}
+
+% Page de titre
+\maketitle
+\thispagestyle{empty}
+
+\vfill
+
+\begin{center}
+\large\itshape
+Rapport généré le 01/01/2026 à 05:50\\[0.5em]
+\small LangRag Astrology - Analyse basée sur corpus documentaire
+\end{center}
+
+\newpage
+
+% Table des matières
+\tableofcontents
+\thispagestyle{fancy}
+\newpage
+
+% ============================================================================
+% Données de naissance (si disponibles)
+% ============================================================================
+
+\section*{Données de Naissance}
+\addcontentsline{toc}{section}{Données de Naissance}
+
+\begin{center}
+\begin{tabular}{ll}
+\toprule
+\textbf{Date} & 1990-01-15 \\
+\textbf{Heure} & 14:30 \\
+\textbf{Lieu} & Paris, France (2.35, 48.86) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\vspace{1em}
+
+
+% ============================================================================
+% Tableau des planètes (si disponible)
+% ============================================================================
+
+\section*{Positions Planétaires}
+\addcontentsline{toc}{section}{Positions Planétaires}
+
+\begin{center}
+\begin{tabular}{lccc}
+\toprule
+\textbf{Planète} & \textbf{Signe} & \textbf{Maison} & \textbf{Degré} \\
+\midrule
+
+Soleil & Capricorne & 10 & 25.2° \\
+
+Lune & Cancer & 4 & 12.5° \\
+
+Mercure & Verseau & 11 & 3.8° \\
+
+Venus & Sagittaire & 9 & 18.4° \\
+
+Mars & Scorpion & 8 & 7.2° \\
+
+Jupiter & Cancer & 4 & 5.1° \\
+
+Saturne & Capricorne & 10 & 15.9° \\
+
+Noeud\_Nord & Verseau & 11 & 22.3° \\
+
+\bottomrule
+\end{tabular}
+\end{center}
+
+\vspace{1em}
+
+
+% ============================================================================
+% Tableau des aspects (si disponible)
+% ============================================================================
+
+\section*{Aspects Majeurs}
+\addcontentsline{toc}{section}{Aspects Majeurs}
+
+\begin{center}
+\begin{tabular}{lccc}
+\toprule
+\textbf{Planète 1} & \textbf{Aspect} & \textbf{Planète 2} & \textbf{Orbe} \\
+\midrule
+
+Soleil & conjonction & Saturne & 9.3° \\
+
+Lune & opposition & Soleil & 12.7° \\
+
+Lune & trigone & Jupiter & 7.4° \\
+
+Venus & carre & Mars & 11.2° \\
+
+Mercure & sextile & Noeud\_Nord & 18.5° \\
+
+\bottomrule
+\end{tabular}
+\end{center}
+
+\newpage
+
+
+% ============================================================================
+% Graphiques du Thème (si disponibles)
+% ============================================================================
+
+
+% ============================================================================
+% Sections du rapport
+% ============================================================================
+
+\section{\begin{enumerate}
+  \item Vue d'Ensemble \& Dominantes
+\end{enumerate}}
+
+Votre theme natal revele une personnalite structuree et ambitieuse.
+
+\subsection*{1.1 Equilibre des Elements}
+
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+Element & Nombre & Pourcentage \\
+\midrule
+Terre & 4 & 40\% \\
+Eau & 3 & 30\% \\
+Air & 2 & 20\% \\
+Feu & 1 & 10\% \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+La dominante \textbf{Terre} (Capricorne, Saturne) confere stabilite et perseverance.
+La presence de \textit{Lune en Cancer} apporte une sensibilite emotionnelle profonde.
+
+\subsubsection*{Points cles}
+\begin{itemize}
+  \item Soleil conjoint Saturne: discipline \& responsabilite
+  \item Lune trigone Jupiter: optimisme emotionnel
+  \item Mars en maison 8: energie transformatrice
+\end{itemize}
+
+> Citation du corpus: "Le Capricorne structure l'ambition vers des buts concrets."
+
+
+
+\newpage
+
+
+
+\section{\begin{enumerate}
+  \item Le Pilote Interieur (Planetes Personnelles)
+\end{enumerate}}
+
+\subsection*{2.1 Soleil en Capricorne - La Quete du Heros}
+
+Votre Soleil a 25 degres du Capricorne en maison 10 indique une forte ambition professionnelle.
+
+\textbf{Zone de brillance naturelle:}
+\begin{enumerate}
+  \item Leadership structure
+  \item Planification long terme
+  \item Gestion de projets complexes
+\end{enumerate}
+
+\textbf{Defi heroique:} Apprendre a lacher prise sur le controle excessif.
+
+\subsubsection*{Actionnable - Recharger vos batteries solaires}
+\begin{itemize}
+  \item Rituels matinaux de gratitude (5-10 min)
+  \item Objectifs trimestriels ecrits
+  \item Moments de solitude regeneratrice
+\end{itemize}
+
+\subsection*{2.2 Lune en Cancer - Le Monde Interieur}
+
+La Lune en domicile renforce l'intuition et les besoins emotionnels.
+
+\textbf{Besoins non-negociables:}
+\begin{itemize}
+  \item Securite emotionnelle
+  \item Espace intime protege
+  \item Connexion familiale
+\end{itemize}
+
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+Aspect & Force & Defi \\
+\midrule
+Intuition & Elevee & Hyper-sensibilite \\
+Empathie & Naturelle & Absorption emotions \\
+Memoire & Excellente & Rancune possible \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+
+
+\newpage
+
+
+
+\section{\begin{enumerate}
+  \item Dynamiques Relationnelles
+\end{enumerate}}
+
+\subsection*{3.1 Venus en Sagittaire - Style d'Attraction}
+
+Venus en maison 9 oriente vers des relations expansives et philosophiques.
+
+\textbf{Votre langage de l'amour:}
+\begin{itemize}
+  \item Aventure intellectuelle partagee
+  \item Liberte dans l'engagement
+  \item Voyages et decouverte
+\end{itemize}
+
+\subsection*{3.2 Mars en Scorpion - Le Moteur d'Action}
+
+Mars en dignite (domicile) en maison 8:
+\begin{itemize}
+  \item Energie transformatrice intense
+  \item Capacite de regeneration
+  \item Volonte indomptable
+\end{itemize}
+
+\subsubsection*{Gestion de la colere}
+Mars Scorpion peut accumuler les frustrations. Techniques de liberation:
+\begin{enumerate}
+  \item Sport intense (minimum 3x/semaine)
+  \item Expression artistique sombre (ecriture, peinture)
+  \item Therapie de profondeur si necessaire
+\end{enumerate}
+
+\textbf{Attention:} Le carre Venus-Mars (11 degres) cree une tension entre desir d'harmonie et pulsions passionnelles.
+
+
+
+\newpage
+
+
+
+\section{\begin{enumerate}
+  \item Synthese \& Conseils Pratiques
+\end{enumerate}}
+
+\subsection*{4.1 Themes Majeurs du Theme}
+
+Les cinq grands themes qui guident votre vie:
+
+\begin{enumerate}
+  \item \textbf{Structure \& Ambition} - Soleil-Saturne en Capricorne
+  \item \textbf{Securite emotionnelle} - Lune en Cancer maison 4
+  \item \textbf{Transformation profonde} - Mars Scorpion maison 8
+  \item \textbf{Expansion philosophique} - Venus Sagittaire maison 9
+  \item \textbf{Innovation sociale} - Mercure Verseau maison 11
+\end{enumerate}
+
+\subsection*{4.2 Forces a Cultiver}
+
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+Force & Action concrete & Frequence \\
+\midrule
+Discipline & Planning hebdo & Dimanche soir \\
+Intuition & Journal de reves & Quotidien \\
+Resilience & Sport intense & 3x/semaine \\
+Vision & Meditation & 10 min/jour \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection*{4.3 Affirmations Personnalisees}
+
+\begin{itemize}
+  \item "Je structure mes ambitions avec patience et perseverance."
+  \item "Mon intuition me guide vers les bonnes decisions."
+  \item "Je transforme les obstacles en opportunites de croissance."
+\end{itemize}
+
+\subsection*{4.4 Prochaines Etapes}
+
+\begin{enumerate}
+  \item Etablir un plan d'objectifs trimestriels
+  \item Creer un rituel matinal de centrage
+  \item Explorer une pratique creative reguliere
+\end{enumerate}
+
+\vspace{1em}\hrule\vspace{1em}
+
+\textit{Ce rapport est base sur l'analyse de votre theme natal.}
+\textit{Pour un suivi personnalise, consultez un astrologue professionnel.}
+
+
+
+
+
+
+% ============================================================================
+% Pied de page final
+% ============================================================================
+\vfill
+
+\begin{center}
+\rule{0.5\textwidth}{0.4pt}\\[1em]
+{\small\itshape
+Ce rapport a été généré automatiquement par LangRag Astrology\\
+basé sur l'analyse de sources astrologiques de référence.\\[0.5em]
+01/01/2026 à 05:50
+}
+\end{center}
+
+\end{document}

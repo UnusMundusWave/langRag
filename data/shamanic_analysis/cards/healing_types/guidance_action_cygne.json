@@ -1,0 +1,21 @@
+{
+  "healing_type": "guidance_action_cygne",
+  "raw_data": {
+    "categorie": "guidance_action",
+    "monde_astral": "monde_haut",
+    "nature_blocage": "fortuit",
+    "ages_cibles": [
+      "N/A"
+    ],
+    "processus_clefs": [
+      "ancrage_destinee"
+    ],
+    "animaux_intervenants": [
+      "cygne"
+    ],
+    "couplage": "N/A",
+    "frequency": 1
+  },
+  "card_content": "## 1. Identification\n- Nom: guidance_action_cygne  \n- Fréquence: 1 occurrence documentée  \n- Récits sources: 0 récits  \n\n## 2. Typologie Flamingo\n- **Catégorie**: guidance_action  \n- **Monde astral**: monde_haut  \n- **Nature blocage**: fortuit  \n- **Couplage**: N/A  \n\n## 3. Âges Ciblés (Fragments d'Âme)  \nNon documenté dans le corpus analysé  \n\n## 4. Processus Clefs Observés  \nancrage_destinee  \n\n## 5. Animaux Intervenants  \ncygne  \n\n## 6. Citations Textuelles du Corpus  \nNon documenté dans le corpus analysé  \n\n## 7. Récits Sources  \nNon documenté dans le corpus analysé",
+  "generated_at": "2025-12-25T12:04:33.908153"
+}

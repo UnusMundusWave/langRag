@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astrocartographie Pro 3D - Free Edition</title>
+    <link rel="stylesheet" href="style.css?v=1.4">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/globe.gl@2.31.0/dist/globe.gl.min.js"></script>
+</head>
+
+<body>
+    <div id="globeViz"></div>
+
+    <div id="ui-panel" class="glass-morphism">
+        <h1>Astrocartographie <span class="highlight">In Mundo</span></h1>
+        <p class="subtitle">Analyse Personnalisée</p>
+
+        <div class="control-group">
+            <label for="subject-select">Sélectionner un Profil</label>
+            <select id="subject-select">
+                <option value="" disabled selected>-- Choisir un individu --</option>
+            </select>
+        </div>
+
+        <!-- Hidden inputs to store data of the selected profile for calculations -->
+        <input type="hidden" id="subject-name">
+        <input type="hidden" id="birth-lat">
+        <input type="hidden" id="birth-lng">
+        <input type="hidden" id="birth-date">
+
+        <div class="control-group">
+            <label for="display-mode">Mode d'Affichage</label>
+            <select id="display-mode">
+                <option value="hierarchy">Hiérarchie d'Influence</option>
+                <option value="elementary">Élémentaire (Feu, Terre, Air, Eau)</option>
+                <option value="functional_mc">Fonctionnel : Monde Vertical (MC/IC)</option>
+                <option value="functional_horiz">Fonctionnel : Monde Horizontal (ASC/DSC)</option>
+                <option value="all">Toutes les Lignes</option>
+            </select>
+        </div>
+
+        <button id="update-btn" class="primary-btn" style="display:none;">Calculer les Lignes</button>
+
+        <div class="planet-toggles">
+            <h3>Planètes</h3>
+            <div id="planet-list" class="toggle-grid">
+                <!-- Dynamically populated -->
+            </div>
+        </div>
+
+        <div id="legend">
+            <div class="legend-item"><span class="line-style mc"></span> MC (Culmination)</div>
+            <div class="legend-item"><span class="line-style ic"></span> IC (Anti-Culmination)</div>
+            <div class="legend-item"><span class="line-style asc"></span> ASC (Lever)</div>
+            <div class="legend-item"><span class="line-style dsc"></span> DSC (Coucher)</div>
+        </div>
+
+        <div class="info-footer">
+            Modèle Ellipsoïdal WGS84 • Résolution 0.5°
+        </div>
+    </div>
+
+    <script src="main.js?v=1.6"></script>
+</body>
+
+</html>

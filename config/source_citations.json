@@ -1,0 +1,541 @@
+{
+  "version": "1.0",
+  "sources": {
+    "L' astrologie karmique - Sylvie Chermet-Carroy": {
+      "title": "L'Astrologie Karmique",
+      "author": "Sylvie Chermet-Carroy",
+      "short_title": "Astrologie Karmique",
+      "default_citation": "L'Astrologie Karmique (S. Chermet-Carroy)",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Introduction au Karma",
+          "page_start": 1,
+          "page_end": 25
+        },
+        {
+          "number": 2,
+          "title": "Le Soleil Karmique",
+          "page_start": 26,
+          "page_end": 50
+        },
+        {
+          "number": 3,
+          "title": "Les Noeuds Lunaires",
+          "page_start": 51,
+          "page_end": 85
+        }
+      ]
+    },
+    "LAstrologie pour les Nuls, poche, 2e... (Z-Library)": {
+      "title": "L'Astrologie pour les Nuls",
+      "author": "Rae Orion",
+      "short_title": "Astrologie Nuls",
+      "default_citation": "L'Astrologie pour les Nuls (R. Orion)",
+      "chapters": []
+    },
+    "Linda Goodmans Sun Signs How To Reall... (Z-Library)": {
+      "title": "Linda Goodman's Sun Signs",
+      "author": "Linda Goodman",
+      "short_title": "Sun Signs",
+      "default_citation": "Sun Signs (L. Goodman)",
+      "chapters": []
+    },
+    "Argent, L_": {
+      "title": "L'Argent",
+      "author": "Émile Zola",
+      "short_title": "Argent",
+      "default_citation": "L'Argent (É. Zola, 1891)",
+      "year": "1891",
+      "chapters": []
+    },
+    "Astrologia, psicologia e os quatro el... (Z-Library)": {
+      "title": "Astrologia, psicologia e os quatro elementos",
+      "author": "Stephen Arroyo",
+      "short_title": "Astrologia",
+      "default_citation": "Astrologia (S. Arroyo)",
+      "chapters": []
+    },
+    "Astrologie (Sasha Fenton) (Z-Library)": {
+      "title": "Astrologie",
+      "author": "Sasha Fenton",
+      "short_title": "Astrologie",
+      "default_citation": "Astrologie (S. Fenton)",
+      "chapters": []
+    },
+    "Astrology for Yourself How to Underst... (Z-Library)": {
+      "title": "Astrology for Yourself",
+      "author": "Douglas Bloch and Demetra George",
+      "short_title": "Astrology for Yourself",
+      "default_citation": "Astrology for Yourself (D. George)",
+      "chapters": []
+    },
+    "ASTROLOGY Understanding the Zodiac Si... (Z-Library)": {
+      "title": "ASTROLOGY: Understanding the Zodiac Signs for Incredible Relationships, Wealth & Wisdom (Astrology for the Soul, Soulmate, Horoscope, Love Astrology, Astrological Signs)",
+      "author": "Mary Armstrong",
+      "short_title": "ASTROLOGY",
+      "default_citation": "ASTROLOGY (M. Armstrong)",
+      "chapters": []
+    },
+    "Au bonheur des dames": {
+      "title": "Au bonheur des dames",
+      "author": "Émile Zola",
+      "short_title": "Au bonheur des dames",
+      "default_citation": "Au bonheur des dames (É. Zola)",
+      "chapters": []
+    },
+    "Christian Astrology, Books 1 and 2 (W... (Z-Library)": {
+      "title": "Christian Astrology",
+      "author": "William Lilly",
+      "short_title": "Christian Astrology",
+      "default_citation": "Christian Astrology (W. Lilly, 1647)",
+      "chapters": [],
+      "year": "1647",
+      "publisher": "John Macock"
+    },
+    "Germinal (French Edition)": {
+      "title": "Germinal",
+      "author": "Émile Zola",
+      "short_title": "Germinal",
+      "default_citation": "Germinal (É. Zola, 1885)",
+      "chapters": [],
+      "year": "1885"
+    },
+    "Karmic Astrology - Joy and the Part o... (Z-Library)": {
+      "title": "Karmic Astrology: Joy and the Part of Fortune",
+      "author": "Martin Schulman",
+      "short_title": "Karmic Astrology",
+      "default_citation": "Karmic Astrology (M. Schulman, 1978)",
+      "chapters": [],
+      "year": "1978",
+      "publisher": "Samuel Weiser, Inc."
+    },
+    "Karmic Astrology - Volume 2 - Retrogr... (Z-Library)": {
+      "title": "Karmic Astrology – Volume 2",
+      "author": "Martin Schulman",
+      "short_title": "Karmic Astrology",
+      "default_citation": "Karmic Astrology (M. Schulman)",
+      "chapters": []
+    },
+    "Karmic Astrology - Volume 4 - The Kar... (Z-Library)": {
+      "title": "Karmic Astrology - Volume 4",
+      "author": "Martin Schulman",
+      "short_title": "Karmic Astrology",
+      "default_citation": "Karmic Astrology (M. Schulman)",
+      "chapters": []
+    },
+    "Karmic Astrology, Volume 1 The Moons... (Z-Library)": {
+      "title": "Karmic Astrology Volume I: The Moon's Nodes and Reincarnation",
+      "author": "Martin Schulman",
+      "short_title": "Karmic Astrology Volume I",
+      "default_citation": "Karmic Astrology Volume I (M. Schulman, 1975)",
+      "chapters": [],
+      "year": "1975",
+      "publisher": "Samuel Weiser, Inc."
+    },
+    "L_Œuvre": {
+      "title": "L'Œuvre",
+      "author": "Émile Zola",
+      "short_title": "Œuvre",
+      "default_citation": "Œuvre (É. Zola, 1891)",
+      "chapters": [],
+      "year": "1891"
+    },
+    "La Bête Humaine": {
+      "title": "La Bête Humaine",
+      "author": "Émile Zola",
+      "short_title": "Bête Humaine",
+      "default_citation": "Bête Humaine (É. Zola, 1890)",
+      "chapters": [],
+      "year": "1890"
+    },
+    "La conquête de Plassans": {
+      "title": "La conquête de Plassans",
+      "author": "Émile Zola",
+      "short_title": "conquête de Plassans",
+      "default_citation": "conquête de Plassans (É. Zola, 1874)",
+      "chapters": [],
+      "year": "1874"
+    },
+    "La Curée": {
+      "title": "La Curée",
+      "author": "Émile Zola",
+      "short_title": "Curée",
+      "default_citation": "Curée (É. Zola, 1872)",
+      "chapters": [],
+      "year": "1872"
+    },
+    "La débâcle": {
+      "title": "La débâcle",
+      "author": "Émile Zola",
+      "short_title": "débâcle",
+      "default_citation": "débâcle (É. Zola, 1892)",
+      "chapters": [],
+      "year": "1892",
+      "publisher": "Bibebook"
+    },
+    "La faute de l’abbé Mouret": {
+      "title": "La faute de l’abbé Mouret",
+      "author": "Émile Zola",
+      "short_title": "faute de l’abbé Mouret",
+      "default_citation": "faute de l’abbé Mouret (É. Zola, 1875)",
+      "chapters": [],
+      "year": "1875"
+    },
+    "La Fortune des Rougon": {
+      "title": "La Fortune des Rougon",
+      "author": "Émile Zola",
+      "short_title": "Fortune des Rougon",
+      "default_citation": "Fortune des Rougon (É. Zola, 1871)",
+      "chapters": [],
+      "year": "1871",
+      "publisher": "CHARPENTIER"
+    },
+    "La joie de vivre": {
+      "title": "La joie de vivre",
+      "author": "Émile Zola",
+      "short_title": "joie de vivre",
+      "default_citation": "joie de vivre (É. Zola, 1884)",
+      "chapters": [],
+      "year": "1884",
+      "publisher": "Bibebook"
+    },
+    "La terre": {
+      "title": "La Terre",
+      "author": "Émile Zola",
+      "short_title": "Terre",
+      "default_citation": "Terre (É. Zola, 1890)",
+      "chapters": [],
+      "year": "1890"
+    },
+    "Le docteur Pascal": {
+      "title": "Le docteur Pascal",
+      "author": "Émile Zola",
+      "short_title": "docteur Pascal",
+      "default_citation": "docteur Pascal (É. Zola, 1893)",
+      "chapters": [],
+      "year": "1893"
+    },
+    "Le rêve": {
+      "title": "Le Rêve",
+      "author": "Émile Zola",
+      "short_title": "Rêve",
+      "default_citation": "Rêve (É. Zola, 1889)",
+      "chapters": [],
+      "year": "1889"
+    },
+    "Le Ventre de Paris": {
+      "title": "Le Ventre de Paris",
+      "author": "Émile Zola",
+      "short_title": "Ventre de Paris",
+      "default_citation": "Ventre de Paris (É. Zola, 1873)",
+      "chapters": [],
+      "year": "1873",
+      "publisher": "Charpentier"
+    },
+    "Le verseau (Cheret, Brigitte, Halbro... (Z-Library)": {
+      "title": "Le Verseau",
+      "author": "Brigitte Chéret",
+      "short_title": "Verseau",
+      "default_citation": "Verseau (B. Chéret, 1992)",
+      "chapters": [],
+      "year": "1992",
+      "publisher": "Club France Loisirs"
+    },
+    "Lunivers de Saturne (Andre Barbault) (Z-Library)": {
+      "title": "L'univers de Saturne",
+      "author": "André Barbault",
+      "short_title": "univers de Saturne",
+      "default_citation": "univers de Saturne (A. Barbault et al., 2011)",
+      "chapters": [],
+      "year": "2011"
+    },
+    "L’Assommoir": {
+      "title": "L’Assommoir",
+      "author": "Émile Zola",
+      "short_title": "L’Assommoir",
+      "default_citation": "L’Assommoir (É. Zola, 1879)",
+      "chapters": [],
+      "year": "1879"
+    },
+    "Manual de interpretación de la carta... (Z-Library)": {
+      "title": "Manual de interpretación de la carta...",
+      "author": "Martin Schulman",
+      "short_title": "Manual de interpretación de la carta...",
+      "default_citation": "Manual de interpretación de la carta... (M. Schulman)",
+      "chapters": []
+    },
+    "Midpoints Identify  Integrate Midpoin... (Z-Library)": {
+      "title": "Identify & Integrate Midpoints Into Horoscope Synthesis",
+      "author": "Don McBroom",
+      "short_title": "Identify & Integrate Midpoints Into H...",
+      "default_citation": "Identify & Integrate Midpoints Into H... (D. McBroom)",
+      "chapters": [],
+      "publisher": "Llewellyn Publications"
+    },
+    "Nana": {
+      "title": "Nana",
+      "author": "Émile Zola",
+      "short_title": "Nana",
+      "default_citation": "Nana (É. Zola, 1880)",
+      "chapters": [],
+      "year": "1880",
+      "publisher": "Bibebook"
+    },
+    "Parkers Encyclopedia of Astrology Eve... (Z-Library)": {
+      "title": "PARKERS’ ENCYCLOPEDIA OF ASTROLOGY",
+      "author": "Derek Parker, Julia Parker",
+      "short_title": "PARKERS’ ENCYCLOPEDIA OF ASTROLOGY",
+      "default_citation": "PARKERS’ ENCYCLOPEDIA OF ASTROLOGY (D. Parker et al.)",
+      "chapters": []
+    },
+    "Person to person Astrology (Stephen A... (Z-Library)": {
+      "title": "Person-to-Person Astrology: Energy Factors in Love, Sex & Compatibility",
+      "author": "Stephen Arroyo",
+      "short_title": "Person-to-Person Astrology",
+      "default_citation": "Person-to-Person Astrology (S. Arroyo, 2007)",
+      "chapters": [],
+      "year": "2007",
+      "publisher": "Frog Books"
+    },
+    "Planets in transit  life cycles for l... (Z-Library)": {
+      "title": "Planets in Transit: Life Cycles for Living",
+      "author": "Robert Hand",
+      "short_title": "Planets in Transit",
+      "default_citation": "Planets in Transit (R. Hand et al., 1976)",
+      "chapters": [],
+      "year": "1976",
+      "publisher": "Whitford Press"
+    },
+    "Pot-bouille": {
+      "title": "Pot-bouille",
+      "author": "Émile Zola",
+      "short_title": "Pot-bouille",
+      "default_citation": "Pot-bouille (É. Zola, 1883)",
+      "chapters": [],
+      "year": "1883"
+    },
+    "Predictive astrology  tools to foreca... (Z-Library)": {
+      "title": "Predictive Astrology",
+      "author": "Bernadette Brady",
+      "short_title": "Predictive Astrology",
+      "default_citation": "Predictive Astrology (B. Brady, 2022)",
+      "chapters": [],
+      "year": "2022",
+      "publisher": "Weiser Books"
+    },
+    "Rise and Shine An Astrological Guide... (Z-Library)": {
+      "title": "Rise and shine: an astrological guide to how you show up in the world",
+      "author": "Christopher Renstrom",
+      "short_title": "Rise and shine",
+      "default_citation": "Rise and shine (C. Renstrom, 2022)",
+      "chapters": [],
+      "year": "2022",
+      "publisher": "TarcherPerigee"
+    },
+    "Son Excellence Eugène Rougon": {
+      "title": "Son Excellence Eugène Rougon",
+      "author": "Émile Zola",
+      "short_title": "Son Excellence Eugène Rougon",
+      "default_citation": "Son Excellence Eugène Rougon (É. Zola, 1876)",
+      "chapters": [],
+      "year": "1876",
+      "publisher": "CHARPENTIER"
+    },
+    "The Ascendant Your Karmic Doorway (Ma... (Z-Library)": {
+      "title": "The Ascendant: Your Karmic Doorway",
+      "author": "Martin Schulman",
+      "short_title": "Ascendant",
+      "default_citation": "Ascendant (M. Schulman)",
+      "chapters": []
+    },
+    "The Astrological Guide to Self-Care H... (Z-Library)": {
+      "title": "The astrological guide to self-care",
+      "author": "Constance Stellas",
+      "short_title": "astrological guide to self-care",
+      "default_citation": "astrological guide to self-care (C. Stellas, 2019)",
+      "chapters": [],
+      "year": "2019",
+      "publisher": "Adams Media"
+    },
+    "The Astrology Guide Understanding Your Signs, Your Gifts, and Yourself (Claudia Trivelas) (Z-Library)": {
+      "title": "The Astrology Guide Understanding Your Signs, Your Gifts, and Yourself",
+      "author": "Claudia Trivelas",
+      "short_title": "Astrology Guide Understanding Your Si...",
+      "default_citation": "Astrology Guide Understanding Your Si... (C. Trivelas)",
+      "chapters": []
+    },
+    "The Astrology of Personality A Re-For... (Z-Library)": {
+      "title": "The Astrology of Personality",
+      "author": "Dane Rudhyar",
+      "short_title": "Astrology of Personality",
+      "default_citation": "Astrology of Personality (D. Rudhyar, 1991)",
+      "chapters": [],
+      "year": "1991",
+      "publisher": "Aurora Press"
+    },
+    "The astrology of the Four Horsemen  h... (Z-Library)": {
+      "title": "The Astrology of the Four Horsemen: How You Can Heal Yourself and Planet Earth",
+      "author": "Elizabeth Clare Prophet",
+      "short_title": "Astrology of the Four Horsemen",
+      "default_citation": "Astrology of the Four Horsemen (E. Prophet, 1991)",
+      "chapters": [],
+      "year": "1991",
+      "publisher": "Summit University Press"
+    },
+    "The Biggest Book of Horoscopes Ever L... (Z-Library)": {
+      "title": "The Biggest Book of Horoscopes Ever",
+      "author": "Trish MacGregor",
+      "short_title": "Biggest Book of Horoscopes Ever",
+      "default_citation": "Biggest Book of Horoscopes Ever (T. MacGregor)",
+      "chapters": [],
+      "publisher": "Page Street Publishing Co."
+    },
+    "The Inner Sky (Steven Forrest) (Z-Library)": {
+      "title": "The Inner Sky: The Dynamic New Astrology for Everyone",
+      "author": "Steven Forrest",
+      "short_title": "Inner Sky",
+      "default_citation": "Inner Sky (S. Forrest, 1984)",
+      "chapters": [],
+      "year": "1984",
+      "publisher": "Bantam Books"
+    },
+    "The only astrology book youll ever ne... (Z-Library)": {
+      "title": "The Only Astrology Book You'll Ever Need",
+      "author": "Joanna Martine Woolfolk",
+      "short_title": "Only Astrology Book You'll Ever Need",
+      "default_citation": "Only Astrology Book You'll Ever Need (J. Woolfolk)",
+      "chapters": []
+    },
+    "Traité Pratique dAstrologie (André Ba... (Z-Library)": {
+      "title": "TRAITÉ PRATIQUE D’ASTROLOGIE",
+      "author": "André Barbault",
+      "short_title": "TRAITÉ PRATIQUE D’ASTROLOGIE",
+      "default_citation": "TRAITÉ PRATIQUE D’ASTROLOGIE (A. Barbault et al., 1961)",
+      "chapters": [],
+      "year": "1961",
+      "publisher": "Éditions du Seuil"
+    },
+    "Une page d’amour": {
+      "title": "Une page d'amour",
+      "author": "Émile Zola",
+      "short_title": "Une page d'amour",
+      "default_citation": "Une page d'amour (É. Zola, 1878)",
+      "chapters": [],
+      "year": "1878"
+    },
+    "Votre_Mission_spirituelle_selon_votre_signe_astrologique_Nadeau": {
+      "title": "Votre signe astrologique",
+      "author": "Marie-Claude Nadeau",
+      "short_title": "Votre signe astrologique",
+      "default_citation": "Votre signe astrologique (M. Nadeau, 2013)",
+      "chapters": [],
+      "year": "2013",
+      "publisher": "Le Dauphin Blanc"
+    },
+    "The Nine Tailors (Lord Peter Wimsey,... (Z-Library)": {
+      "title": "The Nine Tailors",
+      "author": "Dorothy L. Sayers",
+      "short_title": "Nine Tailors",
+      "default_citation": "The Nine Tailors (D.L. Sayers, 1934)",
+      "year": "1934",
+      "chapters": []
+    },
+    "Hunter's Lodge Case, The - Agatha Christie": {
+      "title": "The Hunter's Lodge Case",
+      "author": "Agatha Christie",
+      "short_title": "Hunter's Lodge Case",
+      "default_citation": "The Hunter's Lodge Case (A. Christie)",
+      "chapters": []
+    },
+    "Missing Will, The - Agatha Christie": {
+      "title": "The Missing Will",
+      "author": "Agatha Christie",
+      "short_title": "Missing Will",
+      "default_citation": "The Missing Will (A. Christie)",
+      "chapters": []
+    },
+    "Secret of Chimneys, The - Agatha Christie": {
+      "title": "The Secret of Chimneys",
+      "author": "Agatha Christie",
+      "short_title": "Secret of Chimneys",
+      "default_citation": "The Secret of Chimneys (A. Christie, 1925)",
+      "year": "1925",
+      "chapters": []
+    },
+    "Plymouth Express Affair, The - Agatha Christie": {
+      "title": "The Plymouth Express Affair",
+      "author": "Agatha Christie",
+      "short_title": "Plymouth Express",
+      "default_citation": "The Plymouth Express (A. Christie)",
+      "chapters": []
+    },
+    "The Maltese Falcon - Dashiell Hammett": {
+      "title": "The Maltese Falcon",
+      "author": "Dashiell Hammett",
+      "short_title": "Maltese Falcon",
+      "default_citation": "The Maltese Falcon (D. Hammett, 1930)",
+      "year": "1930",
+      "chapters": []
+    },
+    "The Mysterious Affair at Styles - Agatha Christie": {
+      "title": "The Mysterious Affair at Styles",
+      "author": "Agatha Christie",
+      "short_title": "Mysterious Affair at Styles",
+      "default_citation": "The Mysterious Affair at Styles (A. Christie, 1920)",
+      "year": "1920",
+      "chapters": []
+    },
+    "The Mystery of the Blue Train - Agatha Christie": {
+      "title": "The Mystery of the Blue Train",
+      "author": "Agatha Christie",
+      "short_title": "Blue Train",
+      "default_citation": "The Mystery of the Blue Train (A. Christie, 1928)",
+      "year": "1928",
+      "chapters": []
+    },
+    "The Secret Adversary - Agatha Christie": {
+      "title": "The Secret Adversary",
+      "author": "Agatha Christie",
+      "short_title": "Secret Adversary",
+      "default_citation": "The Secret Adversary (A. Christie, 1922)",
+      "year": "1922",
+      "chapters": []
+    },
+    "Agatha Christie - Collection": {
+      "title": "Agatha Christie Collection",
+      "author": "Agatha Christie",
+      "short_title": "A. Christie",
+      "default_citation": "Agatha Christie",
+      "chapters": []
+    },
+    "John Dickson Carr - Dr Fell": {
+      "title": "Dr. Fell Mystery",
+      "author": "John Dickson Carr",
+      "short_title": "Dr. Fell",
+      "default_citation": "Dr. Fell (J.D. Carr)",
+      "chapters": []
+    },
+    "Miss Marple Stories - Agatha Christie": {
+      "title": "Miss Marple Stories",
+      "author": "Agatha Christie",
+      "short_title": "Miss Marple",
+      "default_citation": "Miss Marple (A. Christie)",
+      "chapters": []
+    },
+    "Hercule Poirot Stories - Agatha Christie": {
+      "title": "Hercule Poirot Stories",
+      "author": "Agatha Christie",
+      "short_title": "Poirot",
+      "default_citation": "Poirot (A. Christie)",
+      "chapters": []
+    },
+    "nfo": {
+      "title": "Author Biography",
+      "author": "Various",
+      "short_title": "Biography",
+      "default_citation": "Author Biography",
+      "chapters": []
+    }
+  }
+}

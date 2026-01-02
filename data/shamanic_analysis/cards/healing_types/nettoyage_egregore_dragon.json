@@ -1,0 +1,23 @@
+{
+  "healing_type": "nettoyage_egregore_dragon",
+  "raw_data": {
+    "categorie": "nettoyage_egregore",
+    "monde_astral": "monde_bas",
+    "nature_blocage": "organisé",
+    "ages_cibles": [
+      "adolescence",
+      "3 ans"
+    ],
+    "processus_clefs": [
+      "digestion_par_sol",
+      "comblement_trou"
+    ],
+    "animaux_intervenants": [
+      "dragon"
+    ],
+    "couplage": "extraction_comblement",
+    "frequency": 2
+  },
+  "card_content": "## 1. Identification\n- Nom: nettoyage_egregore_dragon  \n- Fréquence: 2 occurrences documentées  \n- Récits sources: Non documenté dans le corpus analysé  \n\n## 2. Typologie Flamingo\n- **Catégorie**: nettoyage_egregore  \n- **Monde astral**: monde_bas  \n- **Nature blocage**: organisé  \n- **Couplage**: extraction_comblement  \n\n## 3. Âges Ciblés (Fragments d'Âme)\nadolescence, 3 ans  \n\n## 4. Processus Clefs Observés\ndigestion_par_sol, comblement_trou  \n\n## 5. Animaux Intervenants\ndragon  \n\n## 6. Citations Textuelles du Corpus\nNon documenté dans le corpus analysé  \n\n## 7. Récits Sources\nNon documenté dans le corpus analysé",
+  "generated_at": "2025-12-25T12:04:29.667456"
+}

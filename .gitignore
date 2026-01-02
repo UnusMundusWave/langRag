@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+venv_rag/
+venv/
+.env
+*.egg-info/
+
+# Data (trop volumineux)
+data/vectorstore/
+data/raw/
+data/analytics/
+data/model_cache/
+*.qdrant/
+qdrant_storage/
+*.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+logs/
+
+# Output
+output/
+*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+*.tmp
+.cache/
+.pytest_cache/
+
+# Package builds
+build/
+dist/

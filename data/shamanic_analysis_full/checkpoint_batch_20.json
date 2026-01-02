@@ -1,0 +1,1307 @@
+[
+  {
+    "animaux_pouvoir": {},
+    "types_soins": {}
+  },
+  {
+    "animaux_pouvoir": {
+      "renard": {
+        "relation_type": "allié_immédiat",
+        "etat_miroir": "joyeux puis part dans les forêts, creuse un trou",
+        "mode_action": [
+          "indicateur"
+        ],
+        "filiation_age": "N/A",
+        "symbolique_specifique": "guide vers la zone où se trouvent les morceaux d'âme",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": ". À un moment, on suit le renard.",
+            "contexte": "début de l'exploration guidée par le renard"
+          },
+          {
+            "texte": "Le renard, il est assez joyeux, puis à un moment, il part comme ça dans les forêts, puis il commence à creuser dans un trou et tout.",
+            "contexte": "description du comportement du renard qui indique le chemin"
+          }
+        ],
+        "recits_sources": [
+          "récit 3"
+        ]
+      },
+      "lapin": {
+        "relation_type": "enseignant",
+        "etat_miroir": "très joyeux, montre les autres enfants",
+        "mode_action": [
+          "indicateur"
+        ],
+        "filiation_age": "N/A",
+        "symbolique_specifique": "représente la connexion aux enfants et à l'innocence",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": ". Quand vous avez de nouveau pris plus de contact avec les animaux, le lapin est venu, très joyeux.",
+            "contexte": "moment où le lapin apparaît pour guider"
+          },
+          {
+            "texte": "et il nous a montré les autres enfants.",
+            "contexte": "le lapin guide vers les enfants dans le monde du milieu"
+          }
+        ],
+        "recits_sources": [
+          "récit 6"
+        ]
+      },
+      "serpent": {
+        "relation_type": "enseignant",
+        "etat_miroir": "extrêmement fine, comme un serpent",
+        "mode_action": [
+          "guerison"
+        ],
+        "filiation_age": "N/A",
+        "symbolique_specifique": "transformation et purification du corps/âme",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": ". Et puis, bon, à un moment, tu arrives à te rendre extrêmement fine, comme un serpent.",
+            "contexte": "description de la transformation corporelle"
+          }
+        ],
+        "recits_sources": [
+          "récit 5"
+        ]
+      },
+      "tentacule_de_méduse": {
+        "relation_type": "enseignant",
+        "etat_miroir": "toujours présente, tentaculaire",
+        "mode_action": [
+          "indicateur"
+        ],
+        "filiation_age": "N/A",
+        "symbolique_specifique": "représente les attaques et la présence d'entités parasites",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "C'était une tentacule de méduse.",
+            "contexte": "répétition de l'apparition de la tentacule"
+          },
+          {
+            "texte": "Il y avait toujours ce truc-là de tentaculaire.",
+            "contexte": "description de la présence persistante de la tentacule"
+          }
+        ],
+        "recits_sources": [
+          "récit 2"
+        ]
+      }
+    },
+    "types_soins": {
+      "nettoyage_egregore": {
+        "categorie": "nettoyage_egregore",
+        "monde_astral": "monde_bas",
+        "nature_blocage": "organisé",
+        "ages_cibles": [
+          "N/A"
+        ],
+        "processus_clefs": [
+          "nettoyage_portails",
+          "comblement_trou"
+        ],
+        "animaux_intervenants": [
+          "renard",
+          "lapin"
+        ],
+        "couplage": "extraction_comblement",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": ". Et quand vous avez de nouveau pris plus de contact avec les animaux, le lapin est venu, très joyeux.",
+            "contexte": "début du nettoyage des égrégore via l'intervention animale"
+          },
+          {
+            "texte": "Et puis, on arrive dans le monde du bas.",
+            "contexte": "transition vers le monde où se trouvent les captures organisées"
+          }
+        ],
+        "recits_sources": [
+          "récit 6",
+          "récit 5"
+        ]
+      },
+      "recouvrement_ame": {
+        "categorie": "recouvrement_ame",
+        "monde_astral": "monde_milieu",
+        "nature_blocage": "fortuit",
+        "ages_cibles": [
+          "3 ans",
+          "adolescence"
+        ],
+        "processus_clefs": [
+          "digestion_par_sol",
+          "reecriture_histoire"
+        ],
+        "animaux_intervenants": [
+          "renard"
+        ],
+        "couplage": "recouvrement_animal",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": ". Et puis, on arrive dans le monde du bas.",
+            "contexte": "début de la récupération des fragments d'âme"
+          },
+          {
+            "texte": "Et alors qu'il n'y avait pas de lien entre vous il n'y a rien quoi",
+            "contexte": "description de l'état fortuit du blocage"
+          }
+        ],
+        "recits_sources": [
+          "récit 3",
+          "récit 5"
+        ]
+      }
+    }
+  },
+  {
+    "animaux_pouvoir": {},
+    "types_soins": {}
+  },
+  {
+    "animaux_pouvoir": {
+      "girafe": {
+        "relation_type": "retrouvailles",
+        "etat_miroir": "N/A",
+        "mode_action": [
+          "protection"
+        ],
+        "filiation_age": "N/A",
+        "symbolique_specifique": "présence d'un animal de pouvoir qui accompagne l'enfant vers le cœur du consultant, symbolisant la protection et la guidance.",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "Et voilà, tout de suite, la girafe la prend avec son roule autour d'elle.",
+            "contexte": "récit 4 – arrivée de l'animal de pouvoir auprès de l'enfant"
+          },
+          {
+            "texte": "L'enfant est très content.",
+            "contexte": "récit 4 – réaction de l'enfant à la présence de l'animal"
+          }
+        ],
+        "recits_sources": [
+          "récit 4"
+        ]
+      },
+      "serpent": {
+        "relation_type": "N/A",
+        "etat_miroir": "N/A",
+        "mode_action": [],
+        "filiation_age": "N/A",
+        "symbolique_specifique": "présence d'un serpent évoquée comme une scène de nettoyage ou de transformation.",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "Bon, il me manquait une scène avec les serpents en bas, mais OK.",
+            "contexte": "récit 2 – mention d'une scène serpentielle"
+          }
+        ],
+        "recits_sources": [
+          "récit 2"
+        ]
+      },
+      "dragon": {
+        "relation_type": "N/A",
+        "etat_miroir": "N/A",
+        "mode_action": [],
+        "filiation_age": "N/A",
+        "symbolique_specifique": "éventuelle présence d'un dragon comme animal de pouvoir ou guide.",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "je vois arriver alors un animal, tu dis dragon, j'arrivais pas à voir exactement, donc...",
+            "contexte": "récit 3 – apparition d'un dragon"
+          }
+        ],
+        "recits_sources": [
+          "récit 3"
+        ]
+      },
+      "sirène": {
+        "relation_type": "N/A",
+        "etat_miroir": "N/A",
+        "mode_action": [],
+        "filiation_age": "N/A",
+        "symbolique_specifique": "transformation en sirène comme métaphore de l'union corps-esprit.",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "je me transformer en sirène.",
+            "contexte": "récit 8 – transformation corporelle"
+          }
+        ],
+        "recits_sources": [
+          "récit 8"
+        ]
+      }
+    },
+    "types_soins": {
+      "recouvrement_ame": {
+        "categorie": "recouvrement_ame",
+        "monde_astral": "monde_milieu",
+        "nature_blocage": "fortuit",
+        "ages_cibles": [
+          "3 ans",
+          "12 ans"
+        ],
+        "processus_clefs": [
+          "comblement_trou"
+        ],
+        "animaux_intervenants": [
+          "girafe"
+        ],
+        "couplage": "recouvrement_animal",
+        "frequency": 2,
+        "citations": [
+          {
+            "texte": "celles reviennent avec les souvenirs de ce qui s'est passé.",
+            "contexte": "récit 1 – récupération d'anciennes expériences"
+          },
+          {
+            "texte": "Et voilà, tout de suite, la girafe la prend avec son roule autour d'elle.",
+            "contexte": "récit 4 – animal de pouvoir accompagne le retour d'un fragment d'âme"
+          }
+        ],
+        "recits_sources": [
+          "récit 1",
+          "récit 4"
+        ]
+      },
+      "extraction_entite": {
+        "categorie": "extraction_entite",
+        "monde_astral": "monde_bas",
+        "nature_blocage": "organisé",
+        "ages_cibles": [],
+        "processus_clefs": [
+          "nettoyage_serpent"
+        ],
+        "animaux_intervenants": [],
+        "couplage": "extraction_comblement",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "Dans certains, tu vas récupérer peut-être une particule d'énergie, mais globalement, ils vont tous se désagréger ou s'enfoncer un petit peu dans la vase.",
+            "contexte": "récit 2 – extraction de J.I. et désagrégation"
+          }
+        ],
+        "recits_sources": [
+          "récit 2"
+        ]
+      },
+      "nettoyage_egregore": {
+        "categorie": "nettoyage_egregore",
+        "monde_astral": "monde_bas",
+        "nature_blocage": "organisé",
+        "ages_cibles": [],
+        "processus_clefs": [
+          "nettoyage_portails"
+        ],
+        "animaux_intervenants": [],
+        "couplage": "N/A",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "et on enlève des sortes de plaques, comme si ça avait été des doublures dans un manteau.",
+            "contexte": "récit 2 – nettoyage physique et énergétique"
+          }
+        ],
+        "recits_sources": [
+          "récit 2"
+        ]
+      },
+      "guidance_action": {
+        "categorie": "guidance_action",
+        "monde_astral": "monde_haut",
+        "nature_blocage": "fortuit",
+        "ages_cibles": [],
+        "processus_clefs": [
+          "ancrage_destinee"
+        ],
+        "animaux_intervenants": [],
+        "couplage": "N/A",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "je vois que la zone qui est concernée par le foie, elle est sombre.",
+            "contexte": "récit 9 – observation d'un blocage énergétique"
+          }
+        ],
+        "recits_sources": [
+          "récit 9"
+        ]
+      }
+    }
+  },
+  {
+    "animaux_pouvoir": {
+      "aigle": {
+        "relation_type": "enseignant",
+        "etat_miroir": "N/A",
+        "mode_action": [
+          "fusion_transformation"
+        ],
+        "filiation_age": "N/A",
+        "symbolique_specifique": "l’ascension spirituelle et la transformation du soi en guide aérien.",
+        "frequency": 2,
+        "citations": [
+          {
+            "texte": "\"Il y a deux animaux qui sont venus vers toi. Au début... Pas vraiment au début, mais à un moment, il y a un aigle.\"",
+            "contexte": "déclaration de l’apparition d’un animal de pouvoir"
+          },
+          {
+            "texte": "\"au début, on ne sait pas vraiment que c'est un animal de pouvoir, mais moi, je deviens cet aigle.\"",
+            "contexte": "transformation du narrateur en aigle"
+          }
+        ],
+        "recits_sources": [
+          "récit 4"
+        ]
+      }
+    },
+    "types_soins": {
+      "extraction_entite_serpent": {
+        "categorie": "extraction_entite",
+        "monde_astral": "monde_bas",
+        "nature_blocage": "organisé",
+        "ages_cibles": [
+          "N/A"
+        ],
+        "processus_clefs": [
+          "nettoyage_serpent"
+        ],
+        "animaux_intervenants": [
+          "serpent"
+        ],
+        "couplage": "N/A",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "\"Il y a le serpent qui rentre, qui nettoie.\"",
+            "contexte": "décrit la purification par le serpent dans le processus d’extraction"
+          }
+        ],
+        "recits_sources": [
+          "récit 4"
+        ]
+      },
+      "densification_jambes": {
+        "categorie": "soin_vie_passee",
+        "monde_astral": "monde_milieu",
+        "nature_blocage": "fortuit",
+        "ages_cibles": [
+          "N/A"
+        ],
+        "processus_clefs": [
+          "densification_plantes"
+        ],
+        "animaux_intervenants": [],
+        "couplage": "N/A",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "\"Les jambes ont été densifiées.\"",
+            "contexte": "reconstruction et stabilisation des membres après traitement"
+          }
+        ],
+        "recits_sources": [
+          "récit 4"
+        ]
+      }
+    }
+  },
+  {
+    "animaux_pouvoir": {
+      "jaguar": {
+        "relation_type": "allié_immédiat",
+        "etat_miroir": "calme, doux, yeux argentés perçants",
+        "mode_action": [
+          "enseignant"
+        ],
+        "filiation_age": "N/A",
+        "symbolique_specifique": "animal de pouvoir représentant la douceur et l'amour, guide spirituel présent en permanence",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "Je voyais pendant des mois et des mois, jusqu'à il y a peut-être 4 ou 5 mois, un jaguar noir.",
+            "contexte": "début de la description de l'animal"
+          },
+          {
+            "texte": "Mais... Je ne sentais ni la peur, ni l'agressivité, d'une douceur avec des yeux argentés, perçants.",
+            "contexte": "caractérisation du jaguar comme guide doux"
+          },
+          {
+            "texte": "c'est un de vos animaux de pouvoir. Je l'ai tout le temps avec moi.",
+            "contexte": "affirmation de la présence permanente du jaguar"
+          }
+        ],
+        "recits_sources": [
+          "récit 2"
+        ]
+      },
+      "loup": {
+        "relation_type": "retrouvailles",
+        "etat_miroir": "N/A",
+        "mode_action": [
+          "indicateur"
+        ],
+        "filiation_age": "N/A",
+        "symbolique_specifique": "animal de pouvoir revenant après le recouvrement d'âme, signe du retour des fragments d'enfance",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "Quand le loup est revenu, c'est parce qu'on a fait revenir des morceaux d'âme de votre enfance.",
+            "contexte": "explication du retour du loup"
+          },
+          {
+            "texte": "Donc c'est probablement, le loup s'est",
+            "contexte": "début de la phrase sur le loup"
+          }
+        ],
+        "recits_sources": [
+          "récit 2"
+        ]
+      }
+    },
+    "types_soins": {
+      "recouvrement_ame": {
+        "categorie": "recouvrement_ame",
+        "monde_astral": "monde_milieu",
+        "nature_blocage": "fortuit",
+        "ages_cibles": [],
+        "processus_clefs": [
+          "comblement_trou"
+        ],
+        "animaux_intervenants": [
+          "jaguar",
+          "loup"
+        ],
+        "couplage": "recouvrement_animal",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "Quand le loup est revenu, c'est parce qu'on a fait revenir des morceaux d'âme de votre enfance.",
+            "contexte": "processus de recouvrement d'âme"
+          },
+          {
+            "texte": "c'est un de vos animaux de pouvoir. Je l'ai tout le temps avec moi.",
+            "contexte": "présence du jaguar comme résultat du recouvrement"
+          }
+        ],
+        "recits_sources": [
+          "récit 2"
+        ]
+      }
+    }
+  },
+  {
+    "animaux_pouvoir": {},
+    "types_soins": {}
+  },
+  {
+    "animaux_pouvoir": {
+      "lapin": {
+        "relation_type": "allié_immédiat",
+        "etat_miroir": "N/A",
+        "mode_action": [],
+        "filiation_age": "N/A",
+        "symbolique_specifique": "présence d'un animal familier symbolisant la guidance et l'accompagnement dans le voyage.",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "\"vois un lapin\"",
+            "contexte": "déclaration du guide lors de la description du voyage."
+          },
+          {
+            "texte": "\"je vois un lapin, et puis pareil dans le voyage à un moment je vois aussi un profil de loup de très très près\"",
+            "contexte": "description d'une scène où plusieurs animaux apparaissent simultanément."
+          }
+        ],
+        "recits_sources": [
+          "récit 7"
+        ]
+      },
+      "loup": {
+        "relation_type": "allié_immédiat",
+        "etat_miroir": "N/A",
+        "mode_action": [],
+        "filiation_age": "N/A",
+        "symbolique_specifique": "animal de force et d'intuition, représentant la protection et l'instinct.",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "\"je vois un lapin, et puis pareil dans le voyage à un moment je vois aussi un profil de loup de très très près\"",
+            "contexte": "description d'une scène où plusieurs animaux apparaissent simultanément."
+          }
+        ],
+        "recits_sources": [
+          "récit 7"
+        ]
+      },
+      "girafe": {
+        "relation_type": "allié_immédiat",
+        "etat_miroir": "N/A",
+        "mode_action": [],
+        "filiation_age": "N/A",
+        "symbolique_specifique": "animal de hauteur et de perspective, symbolisant la vision claire et l'élévation.",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "\"je vois un lapin, et puis pareil dans le voyage à un moment je vois aussi un profil de loup de très très près\"",
+            "contexte": "description d'une scène où plusieurs animaux apparaissent simultanément."
+          }
+        ],
+        "recits_sources": [
+          "récit 7"
+        ]
+      },
+      "tortue": {
+        "relation_type": "allié_immédiat",
+        "etat_miroir": "N/A",
+        "mode_action": [],
+        "filiation_age": "N/A",
+        "symbolique_specifique": "animal de patience et de protection, représentant la stabilité.",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "\"On a cette tortue.\"",
+            "contexte": "déclaration du guide lors d'une description des animaux présents."
+          }
+        ],
+        "recits_sources": [
+          "récit 10"
+        ]
+      },
+      "otary": {
+        "relation_type": "allié_immédiat",
+        "etat_miroir": "N/A",
+        "mode_action": [],
+        "filiation_age": "N/A",
+        "symbolique_specifique": "animal de force marine, symbolisant la puissance et l'adaptabilité.",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "\"On a ces otaries.\"",
+            "contexte": "déclaration du guide lors d'une description des animaux présents."
+          }
+        ],
+        "recits_sources": [
+          "récit 10"
+        ]
+      },
+      "oiseau_blanc": {
+        "relation_type": "allié_immédiat",
+        "etat_miroir": "N/A",
+        "mode_action": [],
+        "filiation_age": "N/A",
+        "symbolique_specifique": "animal de pureté et d'élévation spirituelle, représentant la lumière.",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "\"c'est le grand oiseau blanc.\"",
+            "contexte": "déclaration du guide lors d'une description des animaux présents."
+          }
+        ],
+        "recits_sources": [
+          "récit 10"
+        ]
+      }
+    },
+    "types_soins": {
+      "extraction_entite": {
+        "categorie": "extraction_entite",
+        "monde_astral": "monde_bas",
+        "nature_blocage": "organisé",
+        "ages_cibles": [
+          "N/A"
+        ],
+        "processus_clefs": [
+          "nettoyage_serpent",
+          "comblement_trou"
+        ],
+        "animaux_intervenants": [],
+        "couplage": "extraction_comblement",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "\"Indistinctement, c'est tous les esprits des éléments, l'eau, le feu, l'air, la terre-mer, tout ça passe en toi.\"",
+            "contexte": "début de la description du nettoyage des esprits élémentaires."
+          },
+          {
+            "texte": "\"Puis on sent qu'on détache ça.\"",
+            "contexte": "description de l'action d'extraction des éléments."
+          },
+          {
+            "texte": "\"Ok ? Après, j'envoie toujours ces petits graviers, pas du gravier, vraiment très fin, du sable qui sort un peu de ton corps, comme ça, doucement, comme s'il y avait une sorte de crépit sur toi.\"",
+            "contexte": "description de la libération des éléments sous forme de grains."
+          }
+        ],
+        "recits_sources": [
+          "récit 4"
+        ]
+      }
+    }
+  },
+  {
+    "animaux_pouvoir": {
+      "crocodile": {
+        "relation_type": "enseignant",
+        "etat_miroir": "enorme crocodile qui s'approche",
+        "mode_action": [
+          "indicateur"
+        ],
+        "filiation_age": "N/A",
+        "symbolique_specifique": "animal de pouvoir enseignant, transmet des connaissances de crocodile",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "\"Et le dernier animal qu'on voit, mais je me demande s'il m'en manque pas entre-temps, c'est un gros crocodile.\"",
+            "contexte": "description du dernier animal observé"
+          },
+          {
+            "texte": "\"Il t'enseigne des choses de crocodile, il te montre des trucs.\"",
+            "contexte": "l'animal transmet des enseignements"
+          }
+        ],
+        "recits_sources": [
+          "récit 3"
+        ]
+      },
+      "serpent": {
+        "relation_type": "enseignant",
+        "etat_miroir": "vient nettoyer, entre par la bouche",
+        "mode_action": [
+          "guerison"
+        ],
+        "filiation_age": "N/A",
+        "symbolique_specifique": "nettoyage et purification du corps intérieur",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "\"il rentre par ta bouche et puis il vient nettoyer, il vient nettoyer, voilà, entre ici\"",
+            "contexte": "le serpent nettoie l'intérieur"
+          }
+        ],
+        "recits_sources": [
+          "récit 4"
+        ]
+      },
+      "cheval": {
+        "relation_type": "enseignant",
+        "etat_miroir": "le cheval et le lams qui grognent un peu",
+        "mode_action": [
+          "indicateur"
+        ],
+        "filiation_age": "N/A",
+        "symbolique_specifique": "présence d'un animal de pouvoir pour guider la purification",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "\"Mon cheval, alors voilà, il y a le cheval et le lams qui grognent un peu\"",
+            "contexte": "description du cheval présent"
+          }
+        ],
+        "recits_sources": [
+          "récit 4"
+        ]
+      },
+      "ours": {
+        "relation_type": "enseignant",
+        "etat_miroir": "N/A",
+        "mode_action": [
+          "indicateur"
+        ],
+        "filiation_age": "N/A",
+        "symbolique_specifique": "animal de pouvoir, mentionné comme guide",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "\"je ne sais pas exactement ce que vous faites, mais voilà.\"",
+            "contexte": "mention d'un ours parmi les animaux"
+          }
+        ],
+        "recits_sources": [
+          "récit 3"
+        ]
+      },
+      "girafe": {
+        "relation_type": "enseignant",
+        "etat_miroir": "N/A",
+        "mode_action": [
+          "indicateur"
+        ],
+        "filiation_age": "N/A",
+        "symbolique_specifique": "animal de pouvoir, mentionné comme guide",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "\"je ne sais pas exactement ce que vous faites, mais voilà.\"",
+            "contexte": "mention d'une girafe parmi les animaux"
+          }
+        ],
+        "recits_sources": [
+          "récit 3"
+        ]
+      },
+      "oiseau": {
+        "relation_type": "N/A",
+        "etat_miroir": "N/A",
+        "mode_action": [],
+        "filiation_age": "N/A",
+        "symbolique_specifique": "N/A",
+        "frequency": 0,
+        "citations": [],
+        "recits_sources": []
+      }
+    },
+    "types_soins": {
+      "nettoyage_serpent": {
+        "categorie": "extraction_entite",
+        "monde_astral": "monde_bas",
+        "nature_blocage": "organisé",
+        "ages_cibles": [],
+        "processus_clefs": [
+          "nettoyage_serpent"
+        ],
+        "animaux_intervenants": [
+          "serpent"
+        ],
+        "couplage": "N/A",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "\"il rentre par ta bouche et puis il vient nettoyer, il vient nettoyer, voilà, entre ici\"",
+            "contexte": "processus de nettoyage serpent"
+          }
+        ],
+        "recits_sources": [
+          "récit 4"
+        ]
+      },
+      "nettoyage_egregore": {
+        "categorie": "nettoyage_egregore",
+        "monde_astral": "monde_bas",
+        "nature_blocage": "organisé",
+        "ages_cibles": [],
+        "processus_clefs": [
+          "nettoyage_portails"
+        ],
+        "animaux_intervenants": [],
+        "couplage": "N/A",
+        "frequency": 0,
+        "citations": [],
+        "recits_sources": []
+      },
+      "recouvrement_ame": {
+        "categorie": "recouvrement_ame",
+        "monde_astral": "monde_milieu",
+        "nature_blocage": "fortuit",
+        "ages_cibles": [
+          "7 ans"
+        ],
+        "processus_clefs": [],
+        "animaux_intervenants": [],
+        "couplage": "recouvrement_animal",
+        "frequency": 0,
+        "citations": [],
+        "recits_sources": []
+      }
+    }
+  },
+  {
+    "animaux_pouvoir": {},
+    "types_soins": {}
+  },
+  {
+    "animaux_pouvoir": {},
+    "types_soins": {}
+  },
+  {
+    "animaux_pouvoir": {
+      "baleine": {
+        "relation_type": "retrouvailles",
+        "etat_miroir": "sous la baleine, nage sous la baleine, comme un baleineau",
+        "mode_action": [
+          "fusion_transformation"
+        ],
+        "filiation_age": "N/A",
+        "symbolique_specifique": "représente le retour à l'élément aquatique et la réintégration du fragment d'âme lié à la fluidité émotionnelle",
+        "frequency": 3,
+        "citations": [
+          {
+            "texte": "on passe par la baleine, et là les enfants, alors là j'en vois qu'un d'enfant, mais bon, je sais que c'est les deux en même temps, elle devient une sorte de baleineau, en tout cas elle nage sous la baleine, comme un baleineau",
+            "contexte": "récit 3, scène où l'enfant est récupéré et placé dans le corps du consultant"
+          },
+          {
+            "texte": "on vient le détacher. Tranquillement, on vient le détacher.",
+            "contexte": "récit 9, description de la libération d'un être lié à la baleine"
+          },
+          {
+            "texte": "tu te réchauffes un moment, tu viens dans la baleine, tu fusionnes avec la baleine, et puis on comprend qu'elle te met au centre de la baleine et qu'elle te réchauffe aussi",
+            "contexte": "récit 9, processus d'intégration énergétique"
+          }
+        ],
+        "recits_sources": [
+          "récit 3",
+          "récit 9"
+        ]
+      },
+      "serpent": {
+        "relation_type": "enseignant",
+        "etat_miroir": "blessé, en colère",
+        "mode_action": [
+          "indicateur"
+        ],
+        "filiation_age": "N/A",
+        "symbolique_specifique": "le serpent indique la présence d'une entité parasite à retirer ou un blocage karmique lié à l'auto-destruction",
+        "frequency": 2,
+        "citations": [
+          {
+            "texte": "et moi, je ne les voyais pas. Et puis, c'est le fait de faire passer les esprits des éléments.",
+            "contexte": "récit 7, introduction du serpent comme guide"
+          },
+          {
+            "texte": "il y a un serpent qui faisait signe qu'il y aurait un truc à faire sortir",
+            "contexte": "récit 7, indication de la présence d'une entité à extraire"
+          }
+        ],
+        "recits_sources": [
+          "récit 7"
+        ]
+      },
+      "cheval": {
+        "relation_type": "enseignant",
+        "etat_miroir": "maigre",
+        "mode_action": [
+          "indicateur"
+        ],
+        "filiation_age": "N/A",
+        "symbolique_specifique": "le cheval représente la force vitale et l'orientation vers le monde supérieur",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "moi, il y a le cheval et le serpent qui faisaient signe qu'il y aurait un truc à faire sortir",
+            "contexte": "récit 7, mention du cheval comme guide"
+          }
+        ],
+        "recits_sources": [
+          "récit 7"
+        ]
+      }
+    },
+    "types_soins": {
+      "recouvrement_ame": {
+        "categorie": "recouvrement_ame",
+        "monde_astral": "monde_milieu",
+        "nature_blocage": "fortuit",
+        "ages_cibles": [
+          "N/A"
+        ],
+        "processus_clefs": [
+          "reecriture_histoire"
+        ],
+        "animaux_intervenants": [
+          "baleine",
+          "serpent"
+        ],
+        "couplage": "recouvrement_animal",
+        "frequency": 2,
+        "citations": [
+          {
+            "texte": "on répare ça, non, on répare, c'est pas qu'on répare, mais les morceaux de vies passées, coincés dans des vies passées, parce que",
+            "contexte": "récit 1, description du processus de réparation des fragments d'âme"
+          },
+          {
+            "texte": "tu te réchauffes un moment, tu viens dans la baleine, tu fusionnes avec la baleine, et puis on comprend qu'elle te met au centre de la baleine et qu'elle te réchauffe aussi",
+            "contexte": "récit 9, intégration du fragment d'âme via l'animal"
+          }
+        ],
+        "recits_sources": [
+          "récit 1",
+          "récit 9"
+        ]
+      },
+      "extraction_entite": {
+        "categorie": "extraction_entite",
+        "monde_astral": "monde_bas",
+        "nature_blocage": "organisé",
+        "ages_cibles": [
+          "N/A"
+        ],
+        "processus_clefs": [
+          "nettoyage_serpent",
+          "comblement_trou"
+        ],
+        "animaux_intervenants": [
+          "serpent"
+        ],
+        "couplage": "extraction_comblement",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "il y a un serpent qui faisait signe qu'il y aurait un truc à faire sortir",
+            "contexte": "récit 7, indication de l'extraction d'une entité parasite"
+          }
+        ],
+        "recits_sources": [
+          "récit 7"
+        ]
+      },
+      "nettoyage_egregore": {
+        "categorie": "nettoyage_egregore",
+        "monde_astral": "monde_bas",
+        "nature_blocage": "organisé",
+        "ages_cibles": [
+          "N/A"
+        ],
+        "processus_clefs": [
+          "nettoyage_portails"
+        ],
+        "animaux_intervenants": [],
+        "couplage": "N/A",
+        "frequency": 0,
+        "citations": [],
+        "recits_sources": []
+      }
+    }
+  },
+  {
+    "animaux_pouvoir": {},
+    "types_soins": {}
+  },
+  {
+    "animaux_pouvoir": {},
+    "types_soins": {}
+  },
+  {
+    "animaux_pouvoir": {},
+    "types_soins": {}
+  },
+  {
+    "animaux_pouvoir": {},
+    "types_soins": {}
+  },
+  {
+    "animaux_pouvoir": {
+      "serpent": {
+        "relation_type": "retrouvailles",
+        "etat_miroir": "non serpent du tout mais ressemblant à un serpent, symbolisant la confusion et l’illusion de l’identité",
+        "mode_action": [
+          "indicateur"
+        ],
+        "filiation_age": "N/A",
+        "symbolique_specifique": "le serpent représente la réincarnation des fragments d'âme perdus qui se manifestent sous forme d'entité ambiguë, rappelant que les âmes ne sont pas toujours visibles sous leur forme originelle.",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "\"mais qui n'est pas vraiment qui n'est pas un serpent du tout\"",
+            "contexte": "déclaration de l'apparence du serpent dans le récit 9"
+          },
+          {
+            "texte": "\"et clairement quand les deux serpents quand les deux se sont regardés ils se ressemblaient vraiment\"",
+            "contexte": "comparaison entre le serpent et une autre entité dans le récit 9"
+          }
+        ],
+        "recits_sources": [
+          "récit 9"
+        ]
+      },
+      "ours": {
+        "relation_type": "enseignant",
+        "etat_miroir": "l'ours lèche les yeux, apportant un miel ou salive qui symbolise la purification et le rétablissement de l'équilibre énergétique.",
+        "mode_action": [
+          "guerison"
+        ],
+        "filiation_age": "N/A",
+        "symbolique_specifique": "l'ours représente la force intérieure et la capacité à nettoyer les énergies négatives, agissant comme un guide pour la restauration du corps astral.",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "\"et l'ours, il est là, il te lèche les yeux\"",
+            "contexte": "description de l'action de l'ours dans le récit 8"
+          },
+          {
+            "texte": "\"à un moment, il nous donne une sorte de salive ou de miel\"",
+            "contexte": "détails du processus de guérison par l'ours dans le récit 8"
+          }
+        ],
+        "recits_sources": [
+          "récit 8"
+        ]
+      }
+    },
+    "types_soins": {
+      "recouvrement_ame_serpent": {
+        "categorie": "recouvrement_ame",
+        "monde_astral": "monde_milieu",
+        "nature_blocage": "fortuit",
+        "ages_cibles": [
+          "8 ans"
+        ],
+        "processus_clefs": [
+          "comblement_trou",
+          "reecriture_histoire"
+        ],
+        "animaux_intervenants": [
+          "serpent"
+        ],
+        "couplage": "recouvrement_animal",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "\"on a enlevé ça en l'enlevant ça fait une sorte de vide\"",
+            "contexte": "début du processus de retrait d'une entité dans le récit 9"
+          },
+          {
+            "texte": "\"mais ce vide on a pu le remplir avec les enfants de 8 ans\"",
+            "contexte": "remplissage du vide par des fragments d'âme dans le récit 9"
+          }
+        ],
+        "recits_sources": [
+          "récit 9"
+        ]
+      },
+      "extraction_entite_ours": {
+        "categorie": "extraction_entite",
+        "monde_astral": "monde_bas",
+        "nature_blocage": "organisé",
+        "ages_cibles": [],
+        "processus_clefs": [
+          "nettoyage_serpent",
+          "nettoyage_portails"
+        ],
+        "animaux_intervenants": [
+          "ours"
+        ],
+        "couplage": "extraction_comblement",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "\"on nettoie le champ astral, etc.\"",
+            "contexte": "début de la procédure d'extraction dans le récit 6"
+          },
+          {
+            "texte": "\"et l'ours, il est là, il te lèche les yeux\"",
+            "contexte": "utilisation de l'ours pour nettoyer et stabiliser après extraction dans le récit 8"
+          }
+        ],
+        "recits_sources": [
+          "récit 6",
+          "récit 8"
+        ]
+      },
+      "nettoyage_egregore_maman": {
+        "categorie": "nettoyage_egregore",
+        "monde_astral": "monde_bas",
+        "nature_blocage": "organisé",
+        "ages_cibles": [],
+        "processus_clefs": [
+          "ancrage_destinee"
+        ],
+        "animaux_intervenants": [],
+        "couplage": "N/A",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "\"Il y a un égrégore qui a organisé ça.\"",
+            "contexte": "déclaration de l'organisation d'un égrégore dans le récit 2"
+          },
+          {
+            "texte": "\"Tu es libre de tes mouvements. Tu n'es plus du tout enchaîné, en danger.\"",
+            "contexte": "résultat de la libération de l'égrégore dans le récit 2"
+          }
+        ],
+        "recits_sources": [
+          "récit 2"
+        ]
+      }
+    }
+  },
+  {
+    "animaux_pouvoir": {
+      "ours_de_l_ouest": {
+        "relation_type": "enseignant",
+        "etat_miroir": "N/A",
+        "mode_action": [
+          "indicateur"
+        ],
+        "filiation_age": "N/A",
+        "symbolique_specifique": "l'ours de l'ouest ramène une destinée, symbolisant la guidance et le renouveau.",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "\"Bon, à un moment, on fait le tour de direction, et puis l'ours de l'ouest ramène une destinée.\"",
+            "contexte": "récit 7, scène où l'ours guide la transition vers une nouvelle destinée."
+          }
+        ],
+        "recits_sources": [
+          "récit 7"
+        ]
+      },
+      "lion": {
+        "relation_type": "allié_immédiat",
+        "etat_miroir": "N/A",
+        "mode_action": [],
+        "filiation_age": "N/A",
+        "symbolique_specifique": "le lion apparaît comme un chemin clair dans la jungle, représentant la clarté et l'orientation.",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "\"Là, il y a une sorte de petit chemin, un petit lion comme ça, qui est assez clair.\"",
+            "contexte": "récit 1, description du chemin guidé par le son chamanique."
+          }
+        ],
+        "recits_sources": [
+          "récit 1"
+        ]
+      },
+      "dragon": {
+        "relation_type": "enseignant",
+        "etat_miroir": "N/A",
+        "mode_action": [],
+        "filiation_age": "N/A",
+        "symbolique_specifique": "le dragon est mentionné comme un animal parmi les animaux qui travaillent l'énergie.",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "\"Je pars avec un dragon, parmi mes animaux, moi, pour travailler, et on renvoie de l'énergie sur ceux qui ont activé cette sorcellerie.\"",
+            "contexte": "récit 9, scène d'utilisation du dragon pour le travail énergétique."
+          }
+        ],
+        "recits_sources": [
+          "récit 9"
+        ]
+      }
+    },
+    "types_soins": {
+      "guidance_action": {
+        "categorie": "guidance_action",
+        "monde_astral": "monde_haut",
+        "nature_blocage": "fortuit",
+        "ages_cibles": [],
+        "processus_clefs": [
+          "ancrage_destinee"
+        ],
+        "animaux_intervenants": [
+          "ours_de_l_ouest"
+        ],
+        "couplage": "N/A",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "\"Bon, à un moment, on fait le tour de direction, et puis l'ours de l'ouest ramène une destinée.\"",
+            "contexte": "récit 7, processus d'ancrage de la destinée."
+          }
+        ],
+        "recits_sources": [
+          "récit 7"
+        ]
+      },
+      "extraction_entite": {
+        "categorie": "extraction_entite",
+        "monde_astral": "monde_bas",
+        "nature_blocage": "organisé",
+        "ages_cibles": [],
+        "processus_clefs": [
+          "nettoyage_portails"
+        ],
+        "animaux_intervenants": [],
+        "couplage": "N/A",
+        "frequency": 0,
+        "citations": [],
+        "recits_sources": []
+      }
+    }
+  },
+  {
+    "animaux_pouvoir": {},
+    "types_soins": {}
+  },
+  {
+    "animaux_pouvoir": {
+      "tortue": {
+        "relation_type": "retrouvailles",
+        "etat_miroir": "arrive doucement, tranquille, sur le côté droit, touche légèrement le cou",
+        "mode_action": [
+          "guerison"
+        ],
+        "filiation_age": "N/A",
+        "symbolique_specifique": "représente la patience et la guérison lente, reflet du besoin de soin intérieur après un blocage énergétique",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "Elle arrive assez lentement comme ça, mais tu sens que c'est une grand-mère, qu'elle est vraiment tranquille.",
+            "contexte": "Description de l'apparition de la tortue dans le récit 6"
+          },
+          {
+            "texte": "Et puis, elle vient taper un peu dans le cou ici.",
+            "contexte": "Interaction physique de la tortue avec le consultant pour initier la guérison"
+          }
+        ],
+        "recits_sources": [
+          "récit 6"
+        ]
+      }
+    },
+    "types_soins": {
+      "recouvrement_ame_tortue": {
+        "categorie": "recouvrement_ame",
+        "monde_astral": "monde_milieu",
+        "nature_blocage": "organisé",
+        "ages_cibles": [
+          "N/A"
+        ],
+        "processus_clefs": [
+          "comblement_trou"
+        ],
+        "animaux_intervenants": [
+          "tortue"
+        ],
+        "couplage": "recouvrement_animal",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "On voit justement des ancêtres apparaître, ... Et là, tu reviens dans un lien avec eux.",
+            "contexte": "Processus de recouvrement d'âme via la tortue et les ancêtres dans le récit 6"
+          },
+          {
+            "texte": "Et on commence à travailler aussi dans cette zone-là. Et on évacue de la matière au niveau du cou.",
+            "contexte": "Action de guérison et comblement du trou énergétique par la tortue dans le récit 6"
+          }
+        ],
+        "recits_sources": [
+          "récit 6"
+        ]
+      },
+      "digestion_par_sol": {
+        "categorie": "extraction_entite",
+        "monde_astral": "monde_bas",
+        "nature_blocage": "organisé",
+        "ages_cibles": [
+          "N/A"
+        ],
+        "processus_clefs": [
+          "digestion_par_sol"
+        ],
+        "animaux_intervenants": [],
+        "couplage": "extraction_comblement",
+        "frequency": 1,
+        "citations": [
+          {
+            "texte": "Tu as sorti, tu as été soigné dans l'eau, tu as été digéré.",
+            "contexte": "Description de la digestion par le sol comme processus d'extraction et de purification dans le récit 10"
+          }
+        ],
+        "recits_sources": [
+          "récit 10"
+        ]
+      }
+    }
+  }
+]

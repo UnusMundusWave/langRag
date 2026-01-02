@@ -1,0 +1,14 @@
+{
+  "chunk_size_tokens": 400,
+  "chunk_overlap_tokens": 80,
+  "chunk_type": "technical",
+  "structure": "hierarchical",
+  "source_file": "data\\raw\\test_astrology\\LAstrologie pour les Nuls, poche, 2e... (Z-Library).pdf",
+  "profile": "astrologer",
+  "analyzed_at": "2025-12-27T06:43:08.972379",
+  "rationale": "The guide is a dense reference with specialized terminology; smaller, overlapping chunks ensure context and cross-references are preserved.",
+  "fallback_used": false,
+  "llm_model": "llama-3.1-8b-instruct",
+  "chunk_size_chars": 1600,
+  "chunk_overlap_chars": 320
+}

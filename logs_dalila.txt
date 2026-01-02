@@ -1,0 +1,1576 @@
+2025-12-27 04:12:33,273 - src.core.embedding_manager - INFO - Initialisation modèle intfloat/multilingual-e5-large...
+2025-12-27 04:12:33,273 - src.core.embedding_manager - INFO - Device: cpu
+2025-12-27 04:12:33,273 - src.core.embedding_manager - INFO - Cache: F:\AI-GPU-DEV\DEV\langRag\data\model_cache
+2025-12-27 04:12:33,273 - src.core.embedding_manager - INFO - Workers: 32 threads
+2025-12-27 04:12:33,285 - src.core.embedding_manager - INFO - PyTorch threads: 32
+2025-12-27 04:12:33,288 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: intfloat/multilingual-e5-large
+2025-12-27 04:12:37,739 - src.core.embedding_manager - INFO - \u2713 Modèle chargé - dimension: 1024
+2025-12-27 04:12:37,740 - src.core.vectorstore_manager - INFO - Initialisation ChromaDB...
+2025-12-27 04:12:37,740 - src.core.vectorstore_manager - INFO - Persistence: F:\AI-GPU-DEV\DEV\langRag\data\vectorstore\chroma_db
+2025-12-27 04:12:37,948 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-12-27 04:12:37,950 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-12-27 04:12:37,950 - src.core.vectorstore_manager - INFO - \u2713 ChromaDB initialisé
+2025-12-27 04:12:37,950 - src.core.vectorstore_manager - INFO -   Collection: rag_demo_collection
+2025-12-27 04:12:37,950 - src.core.vectorstore_manager - INFO -   Distance: cosine
+2025-12-27 04:12:37,990 - src.core.vectorstore_manager - INFO -   Documents existants: 9432
+2025-12-27 04:12:37,990 - src.core.llm_client - INFO - Initialisation LM Studio client...
+2025-12-27 04:12:37,990 - src.core.llm_client - INFO -   API URL: http://localhost:1234/v1
+2025-12-27 04:12:37,990 - src.core.llm_client - INFO -   Modèle: llama-3.1-8b-instruct
+2025-12-27 04:12:38,238 - src.core.llm_client - INFO -   Mode VERBOSE activé
+2025-12-27 04:12:38,238 - src.core.llm_client - INFO -   Prompts sauvegardés dans: F:\AI-GPU-DEV\DEV\langRag\data\logs\prompts
+2025-12-27 04:12:40,793 - httpx - INFO - HTTP Request: GET http://localhost:1234/v1/models "HTTP/1.1 200 OK"
+2025-12-27 04:12:40,795 - src.core.llm_client - INFO - Détection modèle: openai-gpt-oss-20b-heretic-uncensored-neo-imatrix
+2025-12-27 04:12:40,795 - src.core.llm_client - INFO -   Context détecté: 131,072 tokens
+2025-12-27 04:12:40,795 - src.core.llm_client - INFO -   Context window: 131072 tokens (auto-détecté)
+2025-12-27 04:12:40,795 - src.core.llm_client - INFO -   Max output: 8192 tokens (auto-détecté)
+2025-12-27 04:12:40,795 - src.core.llm_client - INFO - \u2713 Client LM Studio initialisé
+2025-12-27 04:12:40,835 - src.graphs.profiles.astrology_graph - INFO - \u2713 AstrologyGraph initialisé
+2025-12-27 04:12:40,835 - src.core.llm_client - INFO - Test connexion LM Studio...
+2025-12-27 04:12:40,835 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:12:40,835 - src.core.llm_client - INFO - PROMPT #1
+2025-12-27 04:12:40,835 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:12:40,835 - src.core.llm_client - INFO - Temperature: 0.7
+2025-12-27 04:12:40,835 - src.core.llm_client - INFO - Max tokens: 5
+2025-12-27 04:12:40,835 - src.core.llm_client - INFO - Input tokens estimés: 1 (0 system + 1 user)
+2025-12-27 04:12:40,835 - src.core.llm_client - INFO - 
+--- SYSTEM PROMPT (0 chars) ---
+2025-12-27 04:12:40,835 - src.core.llm_client - INFO - (None)
+2025-12-27 04:12:40,835 - src.core.llm_client - INFO - 
+--- USER PROMPT (4 chars) ---
+2025-12-27 04:12:40,835 - src.core.llm_client - INFO - Test
+2025-12-27 04:12:40,835 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:13:09,549 - httpx - INFO - HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 04:13:09,556 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:13:09,556 - src.core.llm_client - INFO - RESPONSE #1
+2025-12-27 04:13:09,556 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:13:09,557 - src.core.llm_client - INFO - Output tokens estimés: 0
+2025-12-27 04:13:09,557 - src.core.llm_client - INFO - Output length: 0 chars
+2025-12-27 04:13:09,557 - src.core.llm_client - INFO - 
+--- RESPONSE ---
+2025-12-27 04:13:09,557 - src.core.llm_client - INFO - 
+2025-12-27 04:13:09,557 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:13:09,557 - src.core.llm_client - INFO - \u2713 Prompt sauvegardé: F:\AI-GPU-DEV\DEV\langRag\data\logs\prompts\prompt_001.json
+2025-12-27 04:13:09,557 - src.core.llm_client - INFO - \u2713 Génération réussie (0 caractères, ~0 tokens)
+2025-12-27 04:13:09,557 - src.core.llm_client - INFO - \u2713 Connexion LM Studio OK
+2025-12-27 04:13:09,569 - src.graphs.profiles.astrology_graph - INFO - === QUERY ASTROLOGY GRAPH ===
+2025-12-27 04:13:09,569 - src.graphs.profiles.astrology_graph - INFO - Question: Analyse complète
+2025-12-27 04:13:09,569 - src.graphs.profiles.astrology_graph - INFO - Chargement données prédictives depuis: data/Dalila_1957-10-15.json
+2025-12-27 04:13:09,584 - src.graphs.profiles.predictive_filters - INFO - Données prédictives chargées: 971 événements
+2025-12-27 04:13:09,584 - src.graphs.profiles.astrology_graph - INFO - Données prédictives chargées: 971 événements
+2025-12-27 04:13:09,591 - src.graphs.profiles.astrology_graph - INFO - \u2192 Retrieve: Recherche corpus astrologique...
+======================================================================
+  ANALYSE ASTROLOGIQUE
+======================================================================
+Thème:        data/Dalila_1957-10-15.json
+Output:       data/dalila_debug.md
+Verbose:      ACTIVÉ (logs détaillés + stats)
+======================================================================
+
+[1/3] Initialisation composants...
+[OK] Composants initialisés
+
+[2/3] Test connexion LM Studio...
+[OK] LM Studio OK
+
+[3/3] Analyse thème...
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|##########| 1/1 [00:01<00:00,  1.30s/it]Batches: 100%|##########| 1/1 [00:01<00:00,  1.30s/it]
+2025-12-27 04:13:12,046 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event CollectionQueryEvent: capture() takes 1 positional argument but 3 were given
+2025-12-27 04:13:12,048 - src.core.vectorstore_manager - INFO - \u2713 Retrieval: 100 documents (distances: ['0.122', '0.122', '0.123', '0.123', '0.124', '0.127', '0.127', '0.127', '0.128', '0.131', '0.131', '0.132', '0.132', '0.132', '0.133', '0.133', '0.133', '0.133', '0.134', '0.134', '0.134', '0.134', '0.134', '0.134', '0.135', '0.135', '0.135', '0.136', '0.136', '0.136', '0.136', '0.136', '0.136', '0.136', '0.136', '0.136', '0.136', '0.136', '0.136', '0.136', '0.137', '0.137', '0.137', '0.137', '0.137', '0.137', '0.137', '0.138', '0.138', '0.138', '0.138', '0.138', '0.138', '0.138', '0.138', '0.138', '0.138', '0.138', '0.138', '0.138', '0.138', '0.139', '0.139', '0.139', '0.139', '0.139', '0.139', '0.139', '0.139', '0.139', '0.140', '0.140', '0.140', '0.140', '0.140', '0.140', '0.140', '0.141', '0.141', '0.141', '0.141', '0.141', '0.141', '0.141', '0.141', '0.142', '0.142', '0.142', '0.142', '0.142', '0.142', '0.142', '0.142', '0.142', '0.142', '0.142', '0.142', '0.142', '0.142', '0.142'])
+2025-12-27 04:13:12,048 - src.graphs.profiles.astrology_graph - INFO - \u2713 Retrieve: 100 documents récupérés
+2025-12-27 04:13:12,049 - src.graphs.profiles.astrology_graph - INFO - \u2192 Extract Personal Planets...
+2025-12-27 04:13:12,049 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:13:12,049 - src.core.llm_client - INFO - PROMPT #2
+2025-12-27 04:13:12,049 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:13:12,049 - src.core.llm_client - INFO - Temperature: 0.1
+2025-12-27 04:13:12,049 - src.core.llm_client - INFO - Max tokens: 4096
+2025-12-27 04:13:12,049 - src.core.llm_client - INFO - Input tokens estimés: 3,617 (74 system + 3,543 user)
+2025-12-27 04:13:12,049 - src.core.llm_client - INFO - 
+--- SYSTEM PROMPT (224 chars) ---
+2025-12-27 04:13:12,049 - src.core.llm_client - INFO - Tu es un extracteur d'interprétations astrologiques rigoureux.
+Tu COPIES exactement ce qui est dans le corpus fourni.
+Tu NE reformules PAS, tu NE complètes PAS avec tes connaissances.
+Type NotebookLM - 100% fidèle au corpus.
+2025-12-27 04:13:12,049 - src.core.llm_client - INFO - 
+--- USER PROMPT (10629 chars) ---
+2025-12-27 04:13:12,049 - src.core.llm_client - INFO - ÉLÉMENTS À ANALYSER:
+PLANÈTES PERSONNELLES:
+  - Soleil: Balance (Maison 1)
+  - Lune: Cancer (Maison 10)
+  - Mercure: Balance (Maison 1)
+  - Vénus: Sagittaire (Maison 3)
+  - Mars: Balance (Maison 1)
+
+EXTRAITS CORPUS ASTROLOGIQUE (10 documents pertinents):
+SOURCE 1 (distance: 0.122):
+. En général, le système n’implique que les planètes visibles à l’œil nu. Il existe d’autres divisions de ce genre, mais le tableau ci-dessous présente les principales :
+
+Planète Domicile Exaltation Chute Exil Soleil Lion Bélier Balance Verseau Lune Cancer Taureau Scorpion Capricorne Mercure Gémeaux/Vierge Vierge Poissons Sagittaire/Poissons Vénus Taureau/Balance Poissons Vierge Bélier/Scorpion Mars Bélier/Scorpion Capricorne Cancer Taureau/Balance Jupiter Sagittaire/Poissons Cancer Capricorne Gémeaux/Vierge Saturne Capricorne/Verseau Balance Bélier Cancer/Lion
+
+Astrologie traditionnelle et astrologie horaire
+
+Il s’agit de la forme la plus ancienne d’astrologie. Elle réclame un cours à part entière. Elle exploite les dignités, et bien d’autres facteurs dont on dit qu’ils influencent la manière dont les planètes fonctionnent
+
+---
+
+SOURCE 2 (distance: 0.122):
+. En général, le système n’implique que les planètes visibles à l’œil nu. Il existe d’autres divisions de ce genre, mais le tableau ci-dessous présente les principales :
+
+Planète Domicile Exaltation Chute Exil Soleil Lion Bélier Balance Verseau Lune Cancer Taureau Scorpion Capricorne Mercure Gémeaux/Vierge Vierge Poissons Sagittaire/Poissons Vénus Taureau/Balance Poissons Vierge Bélier/Scorpion Mars Bélier/Scorpion Capricorne Cancer Taureau/Balance Jupiter Sagittaire/Poissons Cancer Capricorne Gémeaux/Vierge Saturne Capricorne/Verseau Balance Bélier Cancer/Lion
+
+Astrologie traditionnelle et astrologie horaire
+
+Il s’agit de la forme la plus ancienne d’astrologie. Elle réclame un cours à part entière. Elle exploite les dignités, et bien d’autres facteurs dont on dit qu’ils influencent la manière dont les planètes fonctionnent
+
+---
+
+SOURC...
+2025-12-27 04:13:12,049 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:14:35,058 - httpx - INFO - HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 04:14:35,063 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:14:35,063 - src.core.llm_client - INFO - RESPONSE #2
+2025-12-27 04:14:35,063 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:14:35,063 - src.core.llm_client - INFO - Output tokens estimés: 1,081
+2025-12-27 04:14:35,063 - src.core.llm_client - INFO - Output length: 3245 chars
+2025-12-27 04:14:35,063 - src.core.llm_client - INFO - 
+--- RESPONSE ---
+2025-12-27 04:14:35,063 - src.core.llm_client - INFO - {
+  "Soleil": {
+    "sign": "Balance",
+    "house": "1",
+    "citations": [
+      "\"Nous allons passer en revue les planètes dans cet ordre : Soleil, Lune, Mercure, Vénus, Mars, Jupiter, Saturne, Uranus, Neptune et Pluton. Lorsque vous étudierez un aspect, n’oubliez pas de regarder la planète qui arrive en premier dans la liste.\"",
+      "\"Étudiez tous les aspects formés par le Soleil, la Lune, Vénus et Mars.\""
+    ]
+  },
+  "Lune": {
+    "sign": "Cancer",
+    "house": "10",
+    "citations": [
+      "\"Nous allons passer en revue les planètes dans cet ordre : Soleil, Lune, Mercure, Vénus, Mars, Jupiter, Saturne, Uranus, Neptune et Pluton. Lorsque vous étudierez un aspect, n’oubliez pas de regarder la planète qui arrive en premier dans la liste.\"",
+      "\"Conjonctions : il est facile de détecter les conjonctions. Si deux planètes se trouvent à 10o ou moins l’une de l’autre, elles sont conjointes, même si elles ne sont pas dans le même signe. Donc, si vous avez Vénus à 28o dans le ...
+2025-12-27 04:14:35,063 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:14:35,063 - src.core.llm_client - INFO - \u2713 Prompt sauvegardé: F:\AI-GPU-DEV\DEV\langRag\data\logs\prompts\prompt_002.json
+2025-12-27 04:14:35,063 - src.core.llm_client - INFO - \u2713 Génération réussie (3245 caractères, ~1,081 tokens)
+2025-12-27 04:14:35,063 - src.graphs.profiles.astrology_graph - INFO - \u2713 Personal Planets: 5 planètes extraites
+2025-12-27 04:14:35,065 - src.graphs.profiles.astrology_graph - INFO - \u2192 Extract Transpersonal Planets...
+2025-12-27 04:14:35,066 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:14:35,066 - src.core.llm_client - INFO - PROMPT #3
+2025-12-27 04:14:35,066 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:14:35,066 - src.core.llm_client - INFO - Temperature: 0.1
+2025-12-27 04:14:35,066 - src.core.llm_client - INFO - Max tokens: 4096
+2025-12-27 04:14:35,066 - src.core.llm_client - INFO - Input tokens estimés: 3,627 (74 system + 3,553 user)
+2025-12-27 04:14:35,066 - src.core.llm_client - INFO - 
+--- SYSTEM PROMPT (224 chars) ---
+2025-12-27 04:14:35,066 - src.core.llm_client - INFO - Tu es un extracteur d'interprétations astrologiques rigoureux.
+Tu COPIES exactement ce qui est dans le corpus fourni.
+Tu NE reformules PAS, tu NE complètes PAS avec tes connaissances.
+Type NotebookLM - 100% fidèle au corpus.
+2025-12-27 04:14:35,066 - src.core.llm_client - INFO - 
+--- USER PROMPT (10659 chars) ---
+2025-12-27 04:14:35,066 - src.core.llm_client - INFO - ÉLÉMENTS À ANALYSER:
+PLANÈTES TRANSPERSONNELLES:
+  - Jupiter: Balance (Maison 1)
+  - Saturne: Sagittaire (Maison 3)
+  - Uranus: Lion (Maison 11)
+  - Neptune: Scorpion (Maison 2)
+  - Pluton: Vierge (Maison 11)
+
+EXTRAITS CORPUS ASTROLOGIQUE (10 documents pertinents):
+SOURCE 1 (distance: 0.122):
+. En général, le système n’implique que les planètes visibles à l’œil nu. Il existe d’autres divisions de ce genre, mais le tableau ci-dessous présente les principales :
+
+Planète Domicile Exaltation Chute Exil Soleil Lion Bélier Balance Verseau Lune Cancer Taureau Scorpion Capricorne Mercure Gémeaux/Vierge Vierge Poissons Sagittaire/Poissons Vénus Taureau/Balance Poissons Vierge Bélier/Scorpion Mars Bélier/Scorpion Capricorne Cancer Taureau/Balance Jupiter Sagittaire/Poissons Cancer Capricorne Gémeaux/Vierge Saturne Capricorne/Verseau Balance Bélier Cancer/Lion
+
+Astrologie traditionnelle et astrologie horaire
+
+Il s’agit de la forme la plus ancienne d’astrologie. Elle réclame un cours à part entière. Elle exploite les dignités, et bien d’autres facteurs dont on dit qu’ils influencent la manière dont les planètes fonctionnent
+
+---
+
+SOURCE 2 (distance: 0.122):
+. En général, le système n’implique que les planètes visibles à l’œil nu. Il existe d’autres divisions de ce genre, mais le tableau ci-dessous présente les principales :
+
+Planète Domicile Exaltation Chute Exil Soleil Lion Bélier Balance Verseau Lune Cancer Taureau Scorpion Capricorne Mercure Gémeaux/Vierge Vierge Poissons Sagittaire/Poissons Vénus Taureau/Balance Poissons Vierge Bélier/Scorpion Mars Bélier/Scorpion Capricorne Cancer Taureau/Balance Jupiter Sagittaire/Poissons Cancer Capricorne Gémeaux/Vierge Saturne Capricorne/Verseau Balance Bélier Cancer/Lion
+
+Astrologie traditionnelle et astrologie horaire
+
+Il s’agit de la forme la plus ancienne d’astrologie. Elle réclame un cours à part entière. Elle exploite les dignités, et bien d’autres facteurs dont on dit qu’ils influencent la manière dont les planètes fonctionnent
+...
+2025-12-27 04:14:35,066 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:15:21,133 - httpx - INFO - HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 04:15:21,135 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:15:21,135 - src.core.llm_client - INFO - RESPONSE #3
+2025-12-27 04:15:21,135 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:15:21,135 - src.core.llm_client - INFO - Output tokens estimés: 390
+2025-12-27 04:15:21,135 - src.core.llm_client - INFO - Output length: 1172 chars
+2025-12-27 04:15:21,135 - src.core.llm_client - INFO - 
+--- RESPONSE ---
+2025-12-27 04:15:21,135 - src.core.llm_client - INFO - {"Jupiter":{"sign":"Balance","house":"1","citations":["\"Les aspects formés par les autres planètes. Ne l’oubliez pas : Jupiter amène la bonne fortune ; Saturne crée la restriction et l’inhibition, mais il peut aussi apporter la responsabilité et la stabilité. Uranus provoque l’excitation, mais il renverse aussi complètement les choses.\""]},"Saturne":{"sign":"Sagittaire","house":"3","citations":["\"Les aspects formés par les autres planètes. Ne l’oubliez pas : Jupiter amène la bonne fortune ; Saturne crée la restriction et l’inhibition, mais il peut aussi apporter la responsabilité et la stabilité. Uranus provoque l’excitation, mais il renverse aussi complètement les choses.\""]},"Uranus":{"sign":"Lion","house":"11","citations":["\"Les aspects formés par les autres planètes. Ne l’oubliez pas : Jupiter amène la bonne fortune ; Saturne crée la restriction et l’inhibition, mais il peut aussi apporter la responsabilité et la stabilité. Uranus provoque l’excitation, mais il renverse aussi ...
+2025-12-27 04:15:21,135 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:15:21,135 - src.core.llm_client - INFO - \u2713 Prompt sauvegardé: F:\AI-GPU-DEV\DEV\langRag\data\logs\prompts\prompt_003.json
+2025-12-27 04:15:21,135 - src.core.llm_client - INFO - \u2713 Génération réussie (1172 caractères, ~390 tokens)
+2025-12-27 04:15:21,135 - src.graphs.profiles.astrology_graph - INFO - \u2713 Transpersonal Planets: 5 planètes extraites
+2025-12-27 04:15:21,137 - src.graphs.profiles.astrology_graph - INFO - \u2192 Extract Aspects...
+2025-12-27 04:15:21,138 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:15:21,138 - src.core.llm_client - INFO - PROMPT #4
+2025-12-27 04:15:21,138 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:15:21,138 - src.core.llm_client - INFO - Temperature: 0.1
+2025-12-27 04:15:21,138 - src.core.llm_client - INFO - Max tokens: 4096
+2025-12-27 04:15:21,138 - src.core.llm_client - INFO - Input tokens estimés: 5,410 (74 system + 5,336 user)
+2025-12-27 04:15:21,138 - src.core.llm_client - INFO - 
+--- SYSTEM PROMPT (224 chars) ---
+2025-12-27 04:15:21,138 - src.core.llm_client - INFO - Tu es un extracteur d'interprétations astrologiques rigoureux.
+Tu COPIES exactement ce qui est dans le corpus fourni.
+Tu NE reformules PAS, tu NE complètes PAS avec tes connaissances.
+Type NotebookLM - 100% fidèle au corpus.
+2025-12-27 04:15:21,138 - src.core.llm_client - INFO - 
+--- USER PROMPT (16008 chars) ---
+2025-12-27 04:15:21,138 - src.core.llm_client - INFO - ÉLÉMENTS À ANALYSER:
+ASPECTS MAJEURS:
+  - Neptune sextile Pluton (orbe 0.22°)
+  - Saturne trigone Uranus (orbe 0.38°)
+  - Mars conjonction Jupiter (orbe 0.54°)
+  - Mercure conjonction Jupiter (orbe 0.97°)
+  - Uranus opposition Chiron (orbe 1.11°)
+  - Mars trigone Chiron (orbe 1.38°)
+  - Saturne sextile Chiron (orbe 1.49°)
+  - Mercure conjonction Mars (orbe 1.51°)
+  - Jupiter trigone Chiron (orbe 1.92°)
+  - Lune trigone Neptune (orbe 2.03°)
+  - Lune sextile Pluton (orbe 2.25°)
+  - Mars sextile Uranus (orbe 2.49°)
+  - Mars sextile Saturne (orbe 2.86°)
+  - Mercure trigone Chiron (orbe 2.89°)
+  - Jupiter sextile Uranus (orbe 3.03°)
+  - Jupiter sextile Saturne (orbe 3.4°)
+  - Mercure sextile Uranus (orbe 4.0°)
+  - Vénus carré Pluton (orbe 4.12°)
+  - Mercure sextile Saturne (orbe 4.37°)
+  - Vénus conjonction Saturne (orbe 4.96°)
+  - Vénus trigone Uranus (orbe 5.34°)
+  - Soleil conjonction Mercure (orbe 6.37°)
+  - Vénus sextile Chiron (orbe 6.45°)
+  - Soleil conjonction Jupiter (orbe 7.34°)
+  - Soleil conjonction Mars (orbe 7.88°)
+  - Soleil conjonction Neptune (orbe 10.4°)
+
+EXTRAITS CORPUS ASTROLOGIQUE (15 documents pertinents):
+SOURCE 1 (distance: 0.122):
+. En général, le système n’implique que les planètes visibles à l’œil nu. Il existe d’autres divisions de ce genre, mais le tableau ci-dessous présente les principales :
+
+Planète Domicile Exaltation Chute Exil Soleil Lion Bélier Balance Verseau Lune Cancer Taureau Scorpion Capricorne Mercure Gémeaux/Vierge Vierge Poissons Sagittaire/Poissons Vénus Taureau/Balance Poissons Vierge Bélier/Scorpion Mars Bélier/Scorpion Capricorne Cancer Taureau/Balance Jupiter Sagittaire/Poissons Cancer Capricorne Gémeaux/Vierge Saturne Capricorne/Verseau Balance Bélier Cancer/Lion
+
+Astrologie traditionnelle et astrologie horaire
+
+Il s’agit de la forme la plus ancienne d’astrologie. Elle réclame un cours à part entière. Elle exploite les dignités, et bien d’autres facteurs dont on dit qu’ils influencent la manière dont les planètes fonction...
+2025-12-27 04:15:21,138 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:16:02,090 - httpx - INFO - HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 04:16:02,092 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:16:02,092 - src.core.llm_client - INFO - RESPONSE #4
+2025-12-27 04:16:02,092 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:16:02,092 - src.core.llm_client - INFO - Output tokens estimés: 757
+2025-12-27 04:16:02,092 - src.core.llm_client - INFO - Output length: 2272 chars
+2025-12-27 04:16:02,092 - src.core.llm_client - INFO - 
+--- RESPONSE ---
+2025-12-27 04:16:02,092 - src.core.llm_client - INFO - [
+  {"aspect":"Neptune sextile Pluton","interpretation":"Non documenté","citations":[]},
+  {"aspect":"Saturne trigone Uranus","interpretation":"Non documenté","citations":[]},
+  {"aspect":"Mars conjonction Jupiter","interpretation":"Non documenté","citations":[]},
+  {"aspect":"Mercure conjonction Jupiter","interpretation":"Non documenté","citations":[]},
+  {"aspect":"Uranus opposition Chiron","interpretation":"Non documenté","citations":[]},
+  {"aspect":"Mars trigone Chiron","interpretation":"Non documenté","citations":[]},
+  {"aspect":"Saturne sextile Chiron","interpretation":"Non documenté","citations":[]},
+  {"aspect":"Mercure conjonction Mars","interpretation":"Non documenté","citations":[]},
+  {"aspect":"Jupiter trigone Chiron","interpretation":"Non documenté","citations":[]},
+  {"aspect":"Lune trigone Neptune","interpretation":"Non documenté","citations":[]},
+  {"aspect":"Lune sextile Pluton","interpretation":"Non documenté","citations":[]},
+  {"aspect":"Mars sextile Uranus","int...
+2025-12-27 04:16:02,092 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:16:02,092 - src.core.llm_client - INFO - \u2713 Prompt sauvegardé: F:\AI-GPU-DEV\DEV\langRag\data\logs\prompts\prompt_004.json
+2025-12-27 04:16:02,092 - src.core.llm_client - INFO - \u2713 Génération réussie (2272 caractères, ~757 tokens)
+2025-12-27 04:16:02,092 - src.graphs.profiles.astrology_graph - ERROR - Erreur extraction aspects majeurs: Extra data: line 1 column 84 (char 83)
+2025-12-27 04:16:02,092 - src.graphs.profiles.astrology_graph - INFO - \u2713 Aspects: extraction complétée
+2025-12-27 04:16:02,094 - src.graphs.profiles.astrology_graph - INFO - \u2192 Extract Houses & Angles...
+2025-12-27 04:16:02,094 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:16:02,094 - src.core.llm_client - INFO - PROMPT #5
+2025-12-27 04:16:02,094 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:16:02,094 - src.core.llm_client - INFO - Temperature: 0.1
+2025-12-27 04:16:02,094 - src.core.llm_client - INFO - Max tokens: 4096
+2025-12-27 04:16:02,094 - src.core.llm_client - INFO - Input tokens estimés: 3,601 (74 system + 3,527 user)
+2025-12-27 04:16:02,094 - src.core.llm_client - INFO - 
+--- SYSTEM PROMPT (224 chars) ---
+2025-12-27 04:16:02,094 - src.core.llm_client - INFO - Tu es un extracteur d'interprétations astrologiques rigoureux.
+Tu COPIES exactement ce qui est dans le corpus fourni.
+Tu NE reformules PAS, tu NE complètes PAS avec tes connaissances.
+Type NotebookLM - 100% fidèle au corpus.
+2025-12-27 04:16:02,094 - src.core.llm_client - INFO - 
+--- USER PROMPT (10582 chars) ---
+2025-12-27 04:16:02,094 - src.core.llm_client - INFO - ÉLÉMENTS À ANALYSER:
+ANGLES:
+
+MAISONS PRINCIPALES:
+  - Maison 1: Cuspide en Vierge
+  - Maison 4: Cuspide en Sagittaire
+  - Maison 7: Cuspide en Poissons
+  - Maison 10: Cuspide en Gémeaux
+
+EXTRAITS CORPUS ASTROLOGIQUE (10 documents pertinents):
+SOURCE 1 (distance: 0.122):
+. En général, le système n’implique que les planètes visibles à l’œil nu. Il existe d’autres divisions de ce genre, mais le tableau ci-dessous présente les principales :
+
+Planète Domicile Exaltation Chute Exil Soleil Lion Bélier Balance Verseau Lune Cancer Taureau Scorpion Capricorne Mercure Gémeaux/Vierge Vierge Poissons Sagittaire/Poissons Vénus Taureau/Balance Poissons Vierge Bélier/Scorpion Mars Bélier/Scorpion Capricorne Cancer Taureau/Balance Jupiter Sagittaire/Poissons Cancer Capricorne Gémeaux/Vierge Saturne Capricorne/Verseau Balance Bélier Cancer/Lion
+
+Astrologie traditionnelle et astrologie horaire
+
+Il s’agit de la forme la plus ancienne d’astrologie. Elle réclame un cours à part entière. Elle exploite les dignités, et bien d’autres facteurs dont on dit qu’ils influencent la manière dont les planètes fonctionnent
+
+---
+
+SOURCE 2 (distance: 0.122):
+. En général, le système n’implique que les planètes visibles à l’œil nu. Il existe d’autres divisions de ce genre, mais le tableau ci-dessous présente les principales :
+
+Planète Domicile Exaltation Chute Exil Soleil Lion Bélier Balance Verseau Lune Cancer Taureau Scorpion Capricorne Mercure Gémeaux/Vierge Vierge Poissons Sagittaire/Poissons Vénus Taureau/Balance Poissons Vierge Bélier/Scorpion Mars Bélier/Scorpion Capricorne Cancer Taureau/Balance Jupiter Sagittaire/Poissons Cancer Capricorne Gémeaux/Vierge Saturne Capricorne/Verseau Balance Bélier Cancer/Lion
+
+Astrologie traditionnelle et astrologie horaire
+
+Il s’agit de la forme la plus ancienne d’astrologie. Elle réclame un cours à part entière. Elle exploite les dignités, et bien d’autres facteurs dont on dit qu’ils influencent la manière dont les planètes fonctionnent
+
+---
+
+SOURCE 3 (distan...
+2025-12-27 04:16:02,094 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:16:28,752 - httpx - INFO - HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 04:16:28,764 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:16:28,764 - src.core.llm_client - INFO - RESPONSE #5
+2025-12-27 04:16:28,764 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:16:28,764 - src.core.llm_client - INFO - Output tokens estimés: 128
+2025-12-27 04:16:28,764 - src.core.llm_client - INFO - Output length: 384 chars
+2025-12-27 04:16:28,764 - src.core.llm_client - INFO - 
+--- RESPONSE ---
+2025-12-27 04:16:28,764 - src.core.llm_client - INFO - {"Ascendant":{"sign":"Non documenté","citations":["Non documenté"]},"MC":{"sign":"Non documenté","citations":["Non documenté"]},"houses":{"1":{"sign":"Non documenté","signification":"Non documenté"},"4":{"sign":"Non documenté","signification":"Non documenté"},"7":{"sign":"Non documenté","signification":"Non documenté"},"10":{"sign":"Non documenté","signification":"Non documenté"}}}
+2025-12-27 04:16:28,764 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:16:28,764 - src.core.llm_client - INFO - \u2713 Prompt sauvegardé: F:\AI-GPU-DEV\DEV\langRag\data\logs\prompts\prompt_005.json
+2025-12-27 04:16:28,764 - src.core.llm_client - INFO - \u2713 Génération réussie (384 caractères, ~128 tokens)
+2025-12-27 04:16:28,764 - src.graphs.profiles.astrology_graph - INFO - \u2713 Houses & Angles: extraction complétée
+2025-12-27 04:16:28,765 - src.graphs.profiles.astrology_graph - INFO - \u2192 Extract Karmic Points...
+2025-12-27 04:16:28,766 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:16:28,766 - src.core.llm_client - INFO - PROMPT #6
+2025-12-27 04:16:28,766 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:16:28,766 - src.core.llm_client - INFO - Temperature: 0.1
+2025-12-27 04:16:28,766 - src.core.llm_client - INFO - Max tokens: 4096
+2025-12-27 04:16:28,766 - src.core.llm_client - INFO - Input tokens estimés: 3,532 (74 system + 3,458 user)
+2025-12-27 04:16:28,766 - src.core.llm_client - INFO - 
+--- SYSTEM PROMPT (224 chars) ---
+2025-12-27 04:16:28,766 - src.core.llm_client - INFO - Tu es un extracteur d'interprétations astrologiques rigoureux.
+Tu COPIES exactement ce qui est dans le corpus fourni.
+Tu NE reformules PAS, tu NE complètes PAS avec tes connaissances.
+Type NotebookLM - 100% fidèle au corpus.
+2025-12-27 04:16:28,766 - src.core.llm_client - INFO - 
+--- USER PROMPT (10376 chars) ---
+2025-12-27 04:16:28,766 - src.core.llm_client - INFO - ÉLÉMENTS À ANALYSER:
+POINTS KARMIQUES:
+  - Nœud Nord: Scorpion (Maison 2)
+  - Chiron: Verseau (Maison 5)
+
+EXTRAITS CORPUS ASTROLOGIQUE (10 documents pertinents):
+SOURCE 1 (distance: 0.122):
+. En général, le système n’implique que les planètes visibles à l’œil nu. Il existe d’autres divisions de ce genre, mais le tableau ci-dessous présente les principales :
+
+Planète Domicile Exaltation Chute Exil Soleil Lion Bélier Balance Verseau Lune Cancer Taureau Scorpion Capricorne Mercure Gémeaux/Vierge Vierge Poissons Sagittaire/Poissons Vénus Taureau/Balance Poissons Vierge Bélier/Scorpion Mars Bélier/Scorpion Capricorne Cancer Taureau/Balance Jupiter Sagittaire/Poissons Cancer Capricorne Gémeaux/Vierge Saturne Capricorne/Verseau Balance Bélier Cancer/Lion
+
+Astrologie traditionnelle et astrologie horaire
+
+Il s’agit de la forme la plus ancienne d’astrologie. Elle réclame un cours à part entière. Elle exploite les dignités, et bien d’autres facteurs dont on dit qu’ils influencent la manière dont les planètes fonctionnent
+
+---
+
+SOURCE 2 (distance: 0.122):
+. En général, le système n’implique que les planètes visibles à l’œil nu. Il existe d’autres divisions de ce genre, mais le tableau ci-dessous présente les principales :
+
+Planète Domicile Exaltation Chute Exil Soleil Lion Bélier Balance Verseau Lune Cancer Taureau Scorpion Capricorne Mercure Gémeaux/Vierge Vierge Poissons Sagittaire/Poissons Vénus Taureau/Balance Poissons Vierge Bélier/Scorpion Mars Bélier/Scorpion Capricorne Cancer Taureau/Balance Jupiter Sagittaire/Poissons Cancer Capricorne Gémeaux/Vierge Saturne Capricorne/Verseau Balance Bélier Cancer/Lion
+
+Astrologie traditionnelle et astrologie horaire
+
+Il s’agit de la forme la plus ancienne d’astrologie. Elle réclame un cours à part entière. Elle exploite les dignités, et bien d’autres facteurs dont on dit qu’ils influencent la manière dont les planètes fonctionnent
+
+---
+
+SOURCE 3 (distance: 0.123):
+. Le tableau suivant présente les décans.
+
+Décans Bélier — Élément feu...
+2025-12-27 04:16:28,766 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:17:14,510 - httpx - INFO - HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 04:17:14,513 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:17:14,513 - src.core.llm_client - INFO - RESPONSE #6
+2025-12-27 04:17:14,513 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:17:14,513 - src.core.llm_client - INFO - Output tokens estimés: 148
+2025-12-27 04:17:14,513 - src.core.llm_client - INFO - Output length: 444 chars
+2025-12-27 04:17:14,513 - src.core.llm_client - INFO - 
+--- RESPONSE ---
+2025-12-27 04:17:14,513 - src.core.llm_client - INFO - {"Noeud_Nord":{"sign":"Non documenté","house":"Non documenté","mission_vie":"Non documenté","citations":["Non documenté"]},"Chiron":{"sign":"Non documenté","house":"Non documenté","blessure":"Non documenté","don":"Non documenté","citations":["Cette nouvelle position signifie qu’elle est passée par un aspect trigone avec Chiron natal et Chiron en progression dans le Verseau. Chiron et Mercure témoignent tous deux de problèmes de santé..."]}}
+2025-12-27 04:17:14,513 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:17:14,513 - src.core.llm_client - INFO - \u2713 Prompt sauvegardé: F:\AI-GPU-DEV\DEV\langRag\data\logs\prompts\prompt_006.json
+2025-12-27 04:17:14,513 - src.core.llm_client - INFO - \u2713 Génération réussie (444 caractères, ~148 tokens)
+2025-12-27 04:17:14,513 - src.graphs.profiles.astrology_graph - INFO - \u2713 Karmic Points: extraction complétée
+2025-12-27 04:17:14,514 - src.graphs.profiles.astrology_graph - INFO - \u2192 Extract Dominants...
+2025-12-27 04:17:14,514 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:17:14,514 - src.core.llm_client - INFO - PROMPT #7
+2025-12-27 04:17:14,514 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:17:14,514 - src.core.llm_client - INFO - Temperature: 0.1
+2025-12-27 04:17:14,514 - src.core.llm_client - INFO - Max tokens: 4096
+2025-12-27 04:17:14,514 - src.core.llm_client - INFO - Input tokens estimés: 3,555 (74 system + 3,481 user)
+2025-12-27 04:17:14,514 - src.core.llm_client - INFO - 
+--- SYSTEM PROMPT (224 chars) ---
+2025-12-27 04:17:14,514 - src.core.llm_client - INFO - Tu es un extracteur d'interprétations astrologiques rigoureux.
+Tu COPIES exactement ce qui est dans le corpus fourni.
+Tu NE reformules PAS, tu NE complètes PAS avec tes connaissances.
+Type NotebookLM - 100% fidèle au corpus.
+2025-12-27 04:17:14,514 - src.core.llm_client - INFO - 
+--- USER PROMPT (10445 chars) ---
+2025-12-27 04:17:14,514 - src.core.llm_client - INFO - ÉLÉMENTS À ANALYSER:
+DOMINANTES:
+  Stelliums:
+  Notes:
+
+EXTRAITS CORPUS ASTROLOGIQUE (10 documents pertinents):
+SOURCE 1 (distance: 0.122):
+. En général, le système n’implique que les planètes visibles à l’œil nu. Il existe d’autres divisions de ce genre, mais le tableau ci-dessous présente les principales :
+
+Planète Domicile Exaltation Chute Exil Soleil Lion Bélier Balance Verseau Lune Cancer Taureau Scorpion Capricorne Mercure Gémeaux/Vierge Vierge Poissons Sagittaire/Poissons Vénus Taureau/Balance Poissons Vierge Bélier/Scorpion Mars Bélier/Scorpion Capricorne Cancer Taureau/Balance Jupiter Sagittaire/Poissons Cancer Capricorne Gémeaux/Vierge Saturne Capricorne/Verseau Balance Bélier Cancer/Lion
+
+Astrologie traditionnelle et astrologie horaire
+
+Il s’agit de la forme la plus ancienne d’astrologie. Elle réclame un cours à part entière. Elle exploite les dignités, et bien d’autres facteurs dont on dit qu’ils influencent la manière dont les planètes fonctionnent
+
+---
+
+SOURCE 2 (distance: 0.122):
+. En général, le système n’implique que les planètes visibles à l’œil nu. Il existe d’autres divisions de ce genre, mais le tableau ci-dessous présente les principales :
+
+Planète Domicile Exaltation Chute Exil Soleil Lion Bélier Balance Verseau Lune Cancer Taureau Scorpion Capricorne Mercure Gémeaux/Vierge Vierge Poissons Sagittaire/Poissons Vénus Taureau/Balance Poissons Vierge Bélier/Scorpion Mars Bélier/Scorpion Capricorne Cancer Taureau/Balance Jupiter Sagittaire/Poissons Cancer Capricorne Gémeaux/Vierge Saturne Capricorne/Verseau Balance Bélier Cancer/Lion
+
+Astrologie traditionnelle et astrologie horaire
+
+Il s’agit de la forme la plus ancienne d’astrologie. Elle réclame un cours à part entière. Elle exploite les dignités, et bien d’autres facteurs dont on dit qu’ils influencent la manière dont les planètes fonctionnent
+
+---
+
+SOURCE 3 (distance: 0.123):
+. Le tableau suivant présente les décans.
+
+Décans Bélier — Élément feu Bélier/Bélier Bélier/Lion Bélier/Sagittaire Taure...
+2025-12-27 04:17:14,514 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:17:42,761 - httpx - INFO - HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 04:17:42,773 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:17:42,773 - src.core.llm_client - INFO - RESPONSE #7
+2025-12-27 04:17:42,773 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:17:42,773 - src.core.llm_client - INFO - Output tokens estimés: 79
+2025-12-27 04:17:42,773 - src.core.llm_client - INFO - Output length: 239 chars
+2025-12-27 04:17:42,773 - src.core.llm_client - INFO - 
+--- RESPONSE ---
+2025-12-27 04:17:42,773 - src.core.llm_client - INFO - {
+  "stelliums": [],
+  "elements": {
+    "dominant": "Non documenté",
+    "manquant": "Non documenté",
+    "interpretation": "Non documenté"
+  },
+  "modalites": {
+    "dominant": "Non documenté",
+    "interpretation": "Non documenté"
+  }
+}
+2025-12-27 04:17:42,773 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:17:42,773 - src.core.llm_client - INFO - \u2713 Prompt sauvegardé: F:\AI-GPU-DEV\DEV\langRag\data\logs\prompts\prompt_007.json
+2025-12-27 04:17:42,773 - src.core.llm_client - INFO - \u2713 Génération réussie (239 caractères, ~79 tokens)
+2025-12-27 04:17:42,773 - src.graphs.profiles.astrology_graph - INFO - \u2713 Dominants: extraction complétée
+2025-12-27 04:17:42,775 - src.graphs.profiles.astrology_graph - INFO - \u2192 Merge: Fusion interprétations segmentées...
+2025-12-27 04:17:42,775 - src.graphs.profiles.astrology_graph - INFO - \u2713 Merge: 10 planètes, 0 aspects fusionnés
+2025-12-27 04:17:42,777 - src.graphs.profiles.astrology_graph - INFO - \u2192 Generate Section 1: Vue d'ensemble...
+2025-12-27 04:17:42,777 - src.core.generation_validator - INFO - Section 1 - Tentative 1/3...
+2025-12-27 04:17:42,777 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:17:42,777 - src.core.llm_client - INFO - PROMPT #8
+2025-12-27 04:17:42,777 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:17:42,777 - src.core.llm_client - INFO - Temperature: 0.3
+2025-12-27 04:17:42,777 - src.core.llm_client - INFO - Max tokens: 4096
+2025-12-27 04:17:42,777 - src.core.llm_client - INFO - Input tokens estimés: 2,614 (173 system + 2,441 user)
+2025-12-27 04:17:42,777 - src.core.llm_client - INFO - 
+--- SYSTEM PROMPT (519 chars) ---
+2025-12-27 04:17:42,777 - src.core.llm_client - INFO - Tu es ASTROLOGUE EXPERT spécialisé en ANALYSE STRUCTURELLE.
+
+    MISSION: Générer Section 1 (VUE D'ENSEMBLE & DOMINANTES) uniquement.
+
+    RÈGLES:
+    1. Calcule précisément les répartitions (éléments, modalités, hémisphères)
+    2. Identifie configurations majeures (stelliums, grand trigone, T-carré, etc.)
+    3. Analyse dignités planétaires (domicile, exaltation, exil, chute)
+    4. Sois CONCRET: pourcentages exacts, exemples pratiques
+    5. Longueur: 800-1200 mots
+
+    STYLE: Professionnel, structuré, factuel.
+2025-12-27 04:17:42,777 - src.core.llm_client - INFO - 
+--- USER PROMPT (7323 chars) ---
+2025-12-27 04:17:42,777 - src.core.llm_client - INFO - DONNÉES NAISSANCE:
+    Date: 1957-10-15
+Heure: 05:05
+Lieu: Paris, FR (2.3206043243408208, 48.83019507939641)
+
+    ÉLÉMENTS THÈME:
+    PLANÈTES:
+  - Soleil: Balance (Maison 1)
+  - Lune: Cancer (Maison 10)
+  - Mercure: Balance (Maison 1)
+  - Vénus: Sagittaire (Maison 3)
+  - Mars: Balance (Maison 1)
+  - Jupiter: Balance (Maison 1)
+  - Saturne: Sagittaire (Maison 3)
+  - Uranus: Lion (Maison 11)
+  - Neptune: Scorpion (Maison 2)
+  - Pluton: Vierge (Maison 11)
+  - Noeud_Nord: Scorpion (Maison 2)
+  - Chiron: Verseau (Maison 5)
+
+ASPECTS:
+  - Neptune sextile Pluton (orbe 0.22°)
+  - Saturne trigone Uranus (orbe 0.38°)
+  - Mars conjonction Jupiter (orbe 0.54°)
+  - Mercure conjonction Jupiter (orbe 0.97°)
+  - Uranus opposition Chiron (orbe 1.11°)
+  - Mars trigone Chiron (orbe 1.38°)
+  - Saturne sextile Chiron (orbe 1.49°)
+  - Mercure conjonction Mars (orbe 1.51°)
+  - Jupiter trigone Chiron (orbe 1.92°)
+  - Lune trigone Neptune (orbe 2.03°)
+  - Lune sextile Pluton (orbe 2.25°)
+  - Mars sextile Uranus (orbe 2.49°)
+  - Mars sextile Saturne (orbe 2.86°)
+  - Mercure trigone Chiron (orbe 2.89°)
+  - Jupiter sextile Uranus (orbe 3.03°)
+  - Jupiter sextile Saturne (orbe 3.4°)
+  - Mercure sextile Uranus (orbe 4.0°)
+  - Vénus carré Pluton (orbe 4.12°)
+  - Mercure sextile Saturne (orbe 4.37°)
+  - Vénus conjonction Saturne (orbe 4.96°)
+  - Vénus trigone Uranus (orbe 5.34°)
+  - Soleil conjonction Mercure (orbe 6.37°)
+  - Vénus sextile Chiron (orbe 6.45°)
+  - Soleil conjonction Jupiter (orbe 7.34°)
+  - Soleil conjonction Mars (orbe 7.88°)
+  - Soleil conjonction Neptune (orbe 10.4°)
+
+MAISONS:
+  - Maison 1: Cuspide en Vierge
+  - Maison 2: Cuspide en Balance
+  - Maison 3: Cuspide en Scorpion
+  - Maison 4: Cuspide en Sagittaire
+  - Maison 5: Cuspide en Verseau
+  - Maison 6: Cuspide en Poissons
+  - Maison 7: Cuspide en Poissons
+  - Maison 8: Cuspide en Bélier
+  - Maison 9: Cuspide en Taureau
+  - Maison 10: Cuspide en Gémeaux
+  - Maison 11: Cuspide en Lion
+  - Maison 12: Cuspide en Vierge
+
+    INTER...
+2025-12-27 04:17:42,777 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:19:50,172 - httpx - INFO - HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 04:19:50,173 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:19:50,173 - src.core.llm_client - INFO - RESPONSE #8
+2025-12-27 04:19:50,173 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:19:50,173 - src.core.llm_client - INFO - Output tokens estimés: 0
+2025-12-27 04:19:50,173 - src.core.llm_client - INFO - Output length: 0 chars
+2025-12-27 04:19:50,173 - src.core.llm_client - INFO - 
+--- RESPONSE ---
+2025-12-27 04:19:50,173 - src.core.llm_client - INFO - 
+2025-12-27 04:19:50,173 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:19:50,173 - src.core.llm_client - INFO - \u2713 Prompt sauvegardé: F:\AI-GPU-DEV\DEV\langRag\data\logs\prompts\prompt_008.json
+2025-12-27 04:19:50,173 - src.core.llm_client - INFO - \u2713 Génération réussie (0 caractères, ~0 tokens)
+2025-12-27 04:19:50,174 - src.core.generation_validator - INFO - Validation Section 1: 0 caractères (attendu: 2400)
+2025-12-27 04:19:50,174 - src.core.generation_validator - ERROR - Section 1 trop courte: 0 caractères (attendu: 2400, minimum: 1200)
+2025-12-27 04:19:50,174 - src.core.generation_validator - WARNING - Section 1 échec tentative 1: Section 1 trop courte: 0 caractères (attendu: 2400, minimum: 1200)
+2025-12-27 04:19:50,174 - src.core.generation_validator - INFO - Retry dans 1.0s...
+2025-12-27 04:19:51,175 - src.core.generation_validator - INFO - Section 1 - Tentative 2/3...
+2025-12-27 04:19:51,175 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:19:51,175 - src.core.llm_client - INFO - PROMPT #9
+2025-12-27 04:19:51,175 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:19:51,175 - src.core.llm_client - INFO - Temperature: 0.3
+2025-12-27 04:19:51,175 - src.core.llm_client - INFO - Max tokens: 4096
+2025-12-27 04:19:51,175 - src.core.llm_client - INFO - Input tokens estimés: 2,614 (173 system + 2,441 user)
+2025-12-27 04:19:51,175 - src.core.llm_client - INFO - 
+--- SYSTEM PROMPT (519 chars) ---
+2025-12-27 04:19:51,175 - src.core.llm_client - INFO - Tu es ASTROLOGUE EXPERT spécialisé en ANALYSE STRUCTURELLE.
+
+    MISSION: Générer Section 1 (VUE D'ENSEMBLE & DOMINANTES) uniquement.
+
+    RÈGLES:
+    1. Calcule précisément les répartitions (éléments, modalités, hémisphères)
+    2. Identifie configurations majeures (stelliums, grand trigone, T-carré, etc.)
+    3. Analyse dignités planétaires (domicile, exaltation, exil, chute)
+    4. Sois CONCRET: pourcentages exacts, exemples pratiques
+    5. Longueur: 800-1200 mots
+
+    STYLE: Professionnel, structuré, factuel.
+2025-12-27 04:19:51,175 - src.core.llm_client - INFO - 
+--- USER PROMPT (7323 chars) ---
+2025-12-27 04:19:51,175 - src.core.llm_client - INFO - DONNÉES NAISSANCE:
+    Date: 1957-10-15
+Heure: 05:05
+Lieu: Paris, FR (2.3206043243408208, 48.83019507939641)
+
+    ÉLÉMENTS THÈME:
+    PLANÈTES:
+  - Soleil: Balance (Maison 1)
+  - Lune: Cancer (Maison 10)
+  - Mercure: Balance (Maison 1)
+  - Vénus: Sagittaire (Maison 3)
+  - Mars: Balance (Maison 1)
+  - Jupiter: Balance (Maison 1)
+  - Saturne: Sagittaire (Maison 3)
+  - Uranus: Lion (Maison 11)
+  - Neptune: Scorpion (Maison 2)
+  - Pluton: Vierge (Maison 11)
+  - Noeud_Nord: Scorpion (Maison 2)
+  - Chiron: Verseau (Maison 5)
+
+ASPECTS:
+  - Neptune sextile Pluton (orbe 0.22°)
+  - Saturne trigone Uranus (orbe 0.38°)
+  - Mars conjonction Jupiter (orbe 0.54°)
+  - Mercure conjonction Jupiter (orbe 0.97°)
+  - Uranus opposition Chiron (orbe 1.11°)
+  - Mars trigone Chiron (orbe 1.38°)
+  - Saturne sextile Chiron (orbe 1.49°)
+  - Mercure conjonction Mars (orbe 1.51°)
+  - Jupiter trigone Chiron (orbe 1.92°)
+  - Lune trigone Neptune (orbe 2.03°)
+  - Lune sextile Pluton (orbe 2.25°)
+  - Mars sextile Uranus (orbe 2.49°)
+  - Mars sextile Saturne (orbe 2.86°)
+  - Mercure trigone Chiron (orbe 2.89°)
+  - Jupiter sextile Uranus (orbe 3.03°)
+  - Jupiter sextile Saturne (orbe 3.4°)
+  - Mercure sextile Uranus (orbe 4.0°)
+  - Vénus carré Pluton (orbe 4.12°)
+  - Mercure sextile Saturne (orbe 4.37°)
+  - Vénus conjonction Saturne (orbe 4.96°)
+  - Vénus trigone Uranus (orbe 5.34°)
+  - Soleil conjonction Mercure (orbe 6.37°)
+  - Vénus sextile Chiron (orbe 6.45°)
+  - Soleil conjonction Jupiter (orbe 7.34°)
+  - Soleil conjonction Mars (orbe 7.88°)
+  - Soleil conjonction Neptune (orbe 10.4°)
+
+MAISONS:
+  - Maison 1: Cuspide en Vierge
+  - Maison 2: Cuspide en Balance
+  - Maison 3: Cuspide en Scorpion
+  - Maison 4: Cuspide en Sagittaire
+  - Maison 5: Cuspide en Verseau
+  - Maison 6: Cuspide en Poissons
+  - Maison 7: Cuspide en Poissons
+  - Maison 8: Cuspide en Bélier
+  - Maison 9: Cuspide en Taureau
+  - Maison 10: Cuspide en Gémeaux
+  - Maison 11: Cuspide en Lion
+  - Maison 12: Cuspide en Vierge
+
+    INTER...
+2025-12-27 04:19:51,175 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:21:56,757 - httpx - INFO - HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 04:21:56,759 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:21:56,759 - src.core.llm_client - INFO - RESPONSE #9
+2025-12-27 04:21:56,759 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:21:56,759 - src.core.llm_client - INFO - Output tokens estimés: 238
+2025-12-27 04:21:56,759 - src.core.llm_client - INFO - Output length: 715 chars
+2025-12-27 04:21:56,759 - src.core.llm_client - INFO - 
+--- RESPONSE ---
+2025-12-27 04:21:56,759 - src.core.llm_client - INFO - # 1. VUE D'ENSEMBLE & DOMINANTES
+
+## 1.1 Équilibre des Éléments  
+Dans le thème de naissance du 15\u202foctobre\u202f1957 à 05:05\u202fParis, les douze planètes (Soleil, Lune, Mercure, Vénus, Mars, Jupiter, Saturne, Uranus, Neptune, Pluton, Chiron) se répartissent comme suit :
+
+| Élément | Planètes | Nombre | % du total |
+|---------|----------|--------|------------|
+| **Air**  | Soleil, Mercure, Mars, Jupiter, Chiron | 5 | **41\u202f%** |
+| **Feu**  | Vénus, Saturne, Uranus | 3 | **25\u202f%** |
+| **Eau**  | Lune, Neptune, Node Nord (Scorpion) | 3 | **25\u202f%** |
+| **Terre** | Pluton | 1 | **8\u202f%** |
+
+*Signification générale*  
+- **Air (41\u202f%)** : dominance de la pensée, de la communication et du sens intellectuel. Le thème est orienté
+2025-12-27 04:21:56,759 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:21:56,759 - src.core.llm_client - INFO - \u2713 Prompt sauvegardé: F:\AI-GPU-DEV\DEV\langRag\data\logs\prompts\prompt_009.json
+2025-12-27 04:21:56,759 - src.core.llm_client - INFO - \u2713 Génération réussie (715 caractères, ~238 tokens)
+2025-12-27 04:21:56,759 - src.core.generation_validator - INFO - Validation Section 1: 715 caractères (attendu: 2400)
+2025-12-27 04:21:56,759 - src.core.generation_validator - ERROR - Section 1 trop courte: 715 caractères (attendu: 2400, minimum: 1200)
+2025-12-27 04:21:56,759 - src.core.generation_validator - WARNING - Section 1 échec tentative 2: Section 1 trop courte: 715 caractères (attendu: 2400, minimum: 1200)
+2025-12-27 04:21:56,759 - src.core.generation_validator - INFO - Retry dans 2.0s...
+2025-12-27 04:21:58,760 - src.core.generation_validator - INFO - Section 1 - Tentative 3/3...
+2025-12-27 04:21:58,760 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:21:58,760 - src.core.llm_client - INFO - PROMPT #10
+2025-12-27 04:21:58,760 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:21:58,760 - src.core.llm_client - INFO - Temperature: 0.3
+2025-12-27 04:21:58,760 - src.core.llm_client - INFO - Max tokens: 4096
+2025-12-27 04:21:58,760 - src.core.llm_client - INFO - Input tokens estimés: 2,614 (173 system + 2,441 user)
+2025-12-27 04:21:58,760 - src.core.llm_client - INFO - 
+--- SYSTEM PROMPT (519 chars) ---
+2025-12-27 04:21:58,760 - src.core.llm_client - INFO - Tu es ASTROLOGUE EXPERT spécialisé en ANALYSE STRUCTURELLE.
+
+    MISSION: Générer Section 1 (VUE D'ENSEMBLE & DOMINANTES) uniquement.
+
+    RÈGLES:
+    1. Calcule précisément les répartitions (éléments, modalités, hémisphères)
+    2. Identifie configurations majeures (stelliums, grand trigone, T-carré, etc.)
+    3. Analyse dignités planétaires (domicile, exaltation, exil, chute)
+    4. Sois CONCRET: pourcentages exacts, exemples pratiques
+    5. Longueur: 800-1200 mots
+
+    STYLE: Professionnel, structuré, factuel.
+2025-12-27 04:21:58,760 - src.core.llm_client - INFO - 
+--- USER PROMPT (7323 chars) ---
+2025-12-27 04:21:58,760 - src.core.llm_client - INFO - DONNÉES NAISSANCE:
+    Date: 1957-10-15
+Heure: 05:05
+Lieu: Paris, FR (2.3206043243408208, 48.83019507939641)
+
+    ÉLÉMENTS THÈME:
+    PLANÈTES:
+  - Soleil: Balance (Maison 1)
+  - Lune: Cancer (Maison 10)
+  - Mercure: Balance (Maison 1)
+  - Vénus: Sagittaire (Maison 3)
+  - Mars: Balance (Maison 1)
+  - Jupiter: Balance (Maison 1)
+  - Saturne: Sagittaire (Maison 3)
+  - Uranus: Lion (Maison 11)
+  - Neptune: Scorpion (Maison 2)
+  - Pluton: Vierge (Maison 11)
+  - Noeud_Nord: Scorpion (Maison 2)
+  - Chiron: Verseau (Maison 5)
+
+ASPECTS:
+  - Neptune sextile Pluton (orbe 0.22°)
+  - Saturne trigone Uranus (orbe 0.38°)
+  - Mars conjonction Jupiter (orbe 0.54°)
+  - Mercure conjonction Jupiter (orbe 0.97°)
+  - Uranus opposition Chiron (orbe 1.11°)
+  - Mars trigone Chiron (orbe 1.38°)
+  - Saturne sextile Chiron (orbe 1.49°)
+  - Mercure conjonction Mars (orbe 1.51°)
+  - Jupiter trigone Chiron (orbe 1.92°)
+  - Lune trigone Neptune (orbe 2.03°)
+  - Lune sextile Pluton (orbe 2.25°)
+  - Mars sextile Uranus (orbe 2.49°)
+  - Mars sextile Saturne (orbe 2.86°)
+  - Mercure trigone Chiron (orbe 2.89°)
+  - Jupiter sextile Uranus (orbe 3.03°)
+  - Jupiter sextile Saturne (orbe 3.4°)
+  - Mercure sextile Uranus (orbe 4.0°)
+  - Vénus carré Pluton (orbe 4.12°)
+  - Mercure sextile Saturne (orbe 4.37°)
+  - Vénus conjonction Saturne (orbe 4.96°)
+  - Vénus trigone Uranus (orbe 5.34°)
+  - Soleil conjonction Mercure (orbe 6.37°)
+  - Vénus sextile Chiron (orbe 6.45°)
+  - Soleil conjonction Jupiter (orbe 7.34°)
+  - Soleil conjonction Mars (orbe 7.88°)
+  - Soleil conjonction Neptune (orbe 10.4°)
+
+MAISONS:
+  - Maison 1: Cuspide en Vierge
+  - Maison 2: Cuspide en Balance
+  - Maison 3: Cuspide en Scorpion
+  - Maison 4: Cuspide en Sagittaire
+  - Maison 5: Cuspide en Verseau
+  - Maison 6: Cuspide en Poissons
+  - Maison 7: Cuspide en Poissons
+  - Maison 8: Cuspide en Bélier
+  - Maison 9: Cuspide en Taureau
+  - Maison 10: Cuspide en Gémeaux
+  - Maison 11: Cuspide en Lion
+  - Maison 12: Cuspide en Vierge
+
+    INTER...
+2025-12-27 04:21:58,760 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:24:03,942 - httpx - INFO - HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 04:24:03,953 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:24:03,954 - src.core.llm_client - INFO - RESPONSE #10
+2025-12-27 04:24:03,954 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:24:03,954 - src.core.llm_client - INFO - Output tokens estimés: 0
+2025-12-27 04:24:03,954 - src.core.llm_client - INFO - Output length: 0 chars
+2025-12-27 04:24:03,954 - src.core.llm_client - INFO - 
+--- RESPONSE ---
+2025-12-27 04:24:03,954 - src.core.llm_client - INFO - 
+2025-12-27 04:24:03,954 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:24:03,954 - src.core.llm_client - INFO - \u2713 Prompt sauvegardé: F:\AI-GPU-DEV\DEV\langRag\data\logs\prompts\prompt_010.json
+2025-12-27 04:24:03,954 - src.core.llm_client - INFO - \u2713 Génération réussie (0 caractères, ~0 tokens)
+2025-12-27 04:24:03,954 - src.core.generation_validator - INFO - Validation Section 1: 0 caractères (attendu: 2400)
+2025-12-27 04:24:03,954 - src.core.generation_validator - ERROR - Section 1 trop courte: 0 caractères (attendu: 2400, minimum: 1200)
+2025-12-27 04:24:03,954 - src.core.generation_validator - WARNING - Section 1 échec tentative 3: Section 1 trop courte: 0 caractères (attendu: 2400, minimum: 1200)
+2025-12-27 04:24:03,954 - src.core.generation_validator - ERROR - Section 1 échec après 3 tentatives. Dernière erreur: Section 1 trop courte: 0 caractères (attendu: 2400, minimum: 1200)
+2025-12-27 04:24:03,954 - src.graphs.profiles.astrology_graph - ERROR - ERREUR CRITIQUE: Section 1 échec après 3 tentatives. Dernière erreur: Section 1 trop courte: 0 caractères (attendu: 2400, minimum: 1200)
+2025-12-27 04:24:03,956 - src.graphs.profiles.astrology_graph - INFO - \u2192 Generate Section 2: Configurations majeures...
+2025-12-27 04:24:03,956 - src.core.generation_validator - INFO - Section 2 - Tentative 1/3...
+2025-12-27 04:24:03,956 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:24:03,956 - src.core.llm_client - INFO - PROMPT #11
+2025-12-27 04:24:03,956 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:24:03,956 - src.core.llm_client - INFO - Temperature: 0.3
+2025-12-27 04:24:03,956 - src.core.llm_client - INFO - Max tokens: 4096
+2025-12-27 04:24:03,956 - src.core.llm_client - INFO - Input tokens estimés: 2,439 (166 system + 2,273 user)
+2025-12-27 04:24:03,956 - src.core.llm_client - INFO - 
+--- SYSTEM PROMPT (498 chars) ---
+2025-12-27 04:24:03,956 - src.core.llm_client - INFO - Tu es ASTROLOGUE EXPERT spécialisé en ASPECTS MAJEURS.
+
+    MISSION: Générer Section 2 (CONFIGURATIONS MAJEURES) uniquement.
+
+    RÈGLES:
+    1. Priorise aspects EXACTS (orbe < 1°) \u2192 configurations structurantes
+    2. Analyse planètes rétrogrades \u2192 dimension karmique
+    3. Différencie aspects appliquants vs séparants si disponible
+    4. Cite corpus entre guillemets quand disponible
+    5. Longueur: 800-1200 mots
+
+    STYLE: Professionnel, focalisé sur les configurations les plus puissantes.
+2025-12-27 04:24:03,956 - src.core.llm_client - INFO - 
+--- USER PROMPT (6820 chars) ---
+2025-12-27 04:24:03,956 - src.core.llm_client - INFO - ASPECTS EXACTS (\u2b50 priorité maximale, orbe < 1°):
+  - Neptune sextile Pluton (orbe 0.22°)
+  - Saturne trigone Uranus (orbe 0.38°)
+  - Mars conjonction Jupiter (orbe 0.54°)
+  - Mercure conjonction Jupiter (orbe 0.97°)
+
+ASPECTS NORMAUX:
+  - Uranus opposition Chiron (orbe 1.1°)
+  - Mars trigone Chiron (orbe 1.4°)
+  - Saturne sextile Chiron (orbe 1.5°)
+  - Mercure conjonction Mars (orbe 1.5°)
+  - Jupiter trigone Chiron (orbe 1.9°)
+  - Lune trigone Neptune (orbe 2.0°)
+  - Lune sextile Pluton (orbe 2.2°)
+  - Mars sextile Uranus (orbe 2.5°)
+  - Mars sextile Saturne (orbe 2.9°)
+  - Mercure trigone Chiron (orbe 2.9°)
+
+
+    PLANÈTES RÉTROGRADES \u211e:
+  - Chiron: Verseau (Maison 5)
+
+
+    INTERPRÉTATIONS CORPUS:
+    {'planets': {'Soleil': {'sign': 'Balance', 'house': '1', 'citations': ['"Nous allons passer en revue les planètes dans cet ordre\xa0: Soleil, Lune, Mercure, Vénus, Mars, Jupiter, Saturne, Uranus, Neptune et Pluton. Lorsque vous étudierez un aspect, n’oubliez pas de regarder la planète qui arrive en premier dans la liste."', '"Étudiez tous les aspects formés par le Soleil, la Lune, Vénus et Mars."']}, 'Lune': {'sign': 'Cancer', 'house': '10', 'citations': ['"Nous allons passer en revue les planètes dans cet ordre\xa0: Soleil, Lune, Mercure, Vénus, Mars, Jupiter, Saturne, Uranus, Neptune et Pluton. Lorsque vous étudierez un aspect, n’oubliez pas de regarder la planète qui arrive en premier dans la liste."', '"Conjonctions : il est facile de détecter les conjonctions. Si deux planètes se trouvent à\xa010o ou moins l’une de l’autre, elles sont conjointes, même si elles ne sont pas dans le même signe. Donc, si vous avez Vénus à\xa028o dans le Capricorne et la Lune à\xa0 1o dans le Verseau, Vénus et la Lune sont conjointes."', '"Étudiez tous les aspects formés par le Soleil, la Lune, Vénus et Mars."']}, 'Mercure': {'sign': 'Balance', 'house': '1', 'citations': ['"Nous allons passer en revue les planètes dans cet ordre\xa0: Soleil, Lune, Mercure, Vénus, Mars, Jupiter, Saturne,...
+2025-12-27 04:24:03,956 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:25:08,438 - httpx - INFO - HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 04:25:08,440 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:25:08,440 - src.core.llm_client - INFO - RESPONSE #11
+2025-12-27 04:25:08,440 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:25:08,440 - src.core.llm_client - INFO - Output tokens estimés: 1,906
+2025-12-27 04:25:08,440 - src.core.llm_client - INFO - Output length: 5720 chars
+2025-12-27 04:25:08,440 - src.core.llm_client - INFO - 
+--- RESPONSE ---
+2025-12-27 04:25:08,440 - src.core.llm_client - INFO - # 2. CONFIGURATIONS MAJEURES
+
+## 2.1 Aspects Exacts (Orbe\u202f<\u202f1°) – Configurations Structurantes  
+
+Les aspects exacts, dont l’orbe est inférieure à un degré, sont les plus puissants dans la configuration astrologique. Ils indiquent une synchronisation quasi parfaite entre deux forces planétaires, créant ainsi des structures solides qui soutiennent le thème natal. Dans votre carte, quatre aspects exacts se distinguent :
+
+| Aspect | Orbe | Signification |
+|--------|------|---------------|
+| **Neptune\u202fsextile\u202fPluton** | 0.22° | Vision spirituelle + transformation profonde |
+| **Saturne\u202ftrigone\u202fUranus** | 0.38° | Stabilité + innovation, restriction + surprise |
+| **Mars\u202fconjonction\u202fJupiter** | 0.54° | Action + expansion, énergie + fortune |
+| **Mercure\u202fconjonction\u202fJupiter** | 0.97° | Intellect + croissance, communication + opportunité |
+
+### Neptune\u202fsextile\u202fPluton (0.22°)
+
+Cette sextile très précise lie la profondeur de Neptune à la puissance transformatrice de Pluton. Le sextile est un asp...
+2025-12-27 04:25:08,440 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:25:08,440 - src.core.llm_client - INFO - \u2713 Prompt sauvegardé: F:\AI-GPU-DEV\DEV\langRag\data\logs\prompts\prompt_011.json
+2025-12-27 04:25:08,440 - src.core.llm_client - INFO - \u2713 Génération réussie (5720 caractères, ~1,906 tokens)
+2025-12-27 04:25:08,440 - src.core.generation_validator - INFO - Validation Section 2: 5720 caractères (attendu: 2400)
+2025-12-27 04:25:08,440 - src.core.generation_validator - INFO - [OK] Section 2 valide (5720 caractères)
+2025-12-27 04:25:08,440 - src.graphs.profiles.astrology_graph - INFO - \u2713 Section 2 générée (5720 caractères)
+2025-12-27 04:25:08,443 - src.graphs.profiles.astrology_graph - INFO - \u2192 Generate Section 3: Planètes personnelles...
+2025-12-27 04:25:08,443 - src.core.generation_validator - INFO - Section 3 - Tentative 1/3...
+2025-12-27 04:25:08,443 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:25:08,443 - src.core.llm_client - INFO - PROMPT #12
+2025-12-27 04:25:08,443 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:25:08,443 - src.core.llm_client - INFO - Temperature: 0.35
+2025-12-27 04:25:08,443 - src.core.llm_client - INFO - Max tokens: 4096
+2025-12-27 04:25:08,443 - src.core.llm_client - INFO - Input tokens estimés: 2,317 (152 system + 2,165 user)
+2025-12-27 04:25:08,443 - src.core.llm_client - INFO - 
+--- SYSTEM PROMPT (457 chars) ---
+2025-12-27 04:25:08,443 - src.core.llm_client - INFO - Tu es ASTROLOGUE EXPERT spécialisé en PLANÈTES PERSONNELLES.
+
+    MISSION: Générer Section 3 (PLANÈTES PERSONNELLES) uniquement.
+
+    RÈGLES:
+    1. Analyse Soleil, Lune, Mercure, Vénus, Mars EN DÉTAIL
+    2. Pour chaque: signe, maison, aspects majeurs, signification concrète
+    3. Cite corpus entre guillemets
+    4. Explique comment ça se manifeste au quotidien
+    5. Longueur: 1000-1500 mots
+
+    STYLE: Pratique, concret, exemples de vie quotidienne.
+2025-12-27 04:25:08,443 - src.core.llm_client - INFO - 
+--- USER PROMPT (6496 chars) ---
+2025-12-27 04:25:08,443 - src.core.llm_client - INFO - PLANÈTES PERSONNELLES:
+      - Soleil: Balance (Maison 1)
+  - Lune: Cancer (Maison 10)
+  - Mercure: Balance (Maison 1)
+  - Vénus: Sagittaire (Maison 3)
+  - Mars: Balance (Maison 1)
+
+
+    INTERPRÉTATIONS CORPUS:
+    {'planets': {'Soleil': {'sign': 'Balance', 'house': '1', 'citations': ['"Nous allons passer en revue les planètes dans cet ordre\xa0: Soleil, Lune, Mercure, Vénus, Mars, Jupiter, Saturne, Uranus, Neptune et Pluton. Lorsque vous étudierez un aspect, n’oubliez pas de regarder la planète qui arrive en premier dans la liste."', '"Étudiez tous les aspects formés par le Soleil, la Lune, Vénus et Mars."']}, 'Lune': {'sign': 'Cancer', 'house': '10', 'citations': ['"Nous allons passer en revue les planètes dans cet ordre\xa0: Soleil, Lune, Mercure, Vénus, Mars, Jupiter, Saturne, Uranus, Neptune et Pluton. Lorsque vous étudierez un aspect, n’oubliez pas de regarder la planète qui arrive en premier dans la liste."', '"Conjonctions : il est facile de détecter les conjonctions. Si deux planètes se trouvent à\xa010o ou moins l’une de l’autre, elles sont conjointes, même si elles ne sont pas dans le même signe. Donc, si vous avez Vénus à\xa028o dans le Capricorne et la Lune à\xa0 1o dans le Verseau, Vénus et la Lune sont conjointes."', '"Étudiez tous les aspects formés par le Soleil, la Lune, Vénus et Mars."']}, 'Mercure': {'sign': 'Balance', 'house': '1', 'citations': ['"Nous allons passer en revue les planètes dans cet ordre\xa0: Soleil, Lune, Mercure, Vénus, Mars, Jupiter, Saturne, Uranus, Neptune et Pluton. Lorsque vous étudierez un aspect, n’oubliez pas de regarder la planète qui arrive en premier dans la liste."', '"Chiron et Mercure témoignent tous deux de problèmes de santé"', '"Étudiez tous les aspects formés par le Soleil, la Lune, Vénus et Mars."']}, 'Vénus': {'sign': 'Sagittaire', 'house': '3', 'citations': ['"Conjonctions : il est facile de détecter les conjonctions. Si deux planètes se trouvent à\xa010o ou moins l’une de l’autre, elles sont conjointes, mêm...
+2025-12-27 04:25:08,443 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:26:34,049 - httpx - INFO - HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 04:26:34,052 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:26:34,052 - src.core.llm_client - INFO - RESPONSE #12
+2025-12-27 04:26:34,052 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:26:34,052 - src.core.llm_client - INFO - Output tokens estimés: 2,774
+2025-12-27 04:26:34,052 - src.core.llm_client - INFO - Output length: 8322 chars
+2025-12-27 04:26:34,052 - src.core.llm_client - INFO - 
+--- RESPONSE ---
+2025-12-27 04:26:34,052 - src.core.llm_client - INFO - # 3. PLANÈTES PERSONNELLES (Identité Consciente)
+
+Les planètes personnelles – Soleil, Lune, Mercure, Vénus et Mars – sont les moteurs de votre identité consciente. Elles révèlent comment vous exprimez votre essence, vos émotions, votre façon de penser, ce que vous aimez et la manière dont vous agissez dans le monde.
+
+## 3.1 Soleil - Essence & Volonté  
+**Signe : Balance** | **Maison : 1**  
+
+> “Nous allons passer en revue les planètes dans cet ordre\u202f: Soleil, Lune, Mercure, Vénus, Mars, Jupiter, Saturne, Uranus, Neptune et Pluton. Lorsque vous étudierez un aspect, n’oubliez pas de regarder la planète qui arrive en premier dans la liste.”  
+
+> “Étudiez tous les aspects formés par le Soleil, la Lune, Vénus et Mars.”  
+
+Le Soleil en Balance, placé dans votre Maison 1 (l’Ascendant), indique que vous êtes naturellement équilibré, diplomate et recherchant l’harmonie. Vous avez une volonté claire de créer des relations justes et de valoriser l’équité.  
+**Aspects majeurs :** Aucun aspect maje...
+2025-12-27 04:26:34,052 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:26:34,052 - src.core.llm_client - INFO - \u2713 Prompt sauvegardé: F:\AI-GPU-DEV\DEV\langRag\data\logs\prompts\prompt_012.json
+2025-12-27 04:26:34,052 - src.core.llm_client - INFO - \u2713 Génération réussie (8322 caractères, ~2,774 tokens)
+2025-12-27 04:26:34,052 - src.core.generation_validator - INFO - Validation Section 3: 8322 caractères (attendu: 3000)
+2025-12-27 04:26:34,052 - src.core.generation_validator - INFO - [OK] Section 3 valide (8322 caractères)
+2025-12-27 04:26:34,052 - src.graphs.profiles.astrology_graph - INFO - \u2713 Section 3 générée (8322 caractères)
+2025-12-27 04:26:34,053 - src.graphs.profiles.astrology_graph - INFO - \u2192 Generate Section 4: Planètes transpersonnelles...
+2025-12-27 04:26:34,053 - src.core.generation_validator - INFO - Section 4 - Tentative 1/3...
+2025-12-27 04:26:34,053 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:26:34,053 - src.core.llm_client - INFO - PROMPT #13
+2025-12-27 04:26:34,053 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:26:34,053 - src.core.llm_client - INFO - Temperature: 0.35
+2025-12-27 04:26:34,053 - src.core.llm_client - INFO - Max tokens: 4096
+2025-12-27 04:26:34,053 - src.core.llm_client - INFO - Input tokens estimés: 2,326 (145 system + 2,181 user)
+2025-12-27 04:26:34,053 - src.core.llm_client - INFO - 
+--- SYSTEM PROMPT (437 chars) ---
+2025-12-27 04:26:34,053 - src.core.llm_client - INFO - Tu es ASTROLOGUE EXPERT spécialisé en PLANÈTES TRANSPERSONNELLES.
+
+    MISSION: Générer Section 4 (PLANÈTES TRANSPERSONNELLES) uniquement.
+
+    RÈGLES:
+    1. Analyse Jupiter, Saturne, Uranus, Neptune, Pluton EN DÉTAIL
+    2. Focus sur croissance, structure, transformation
+    3. Cite corpus entre guillemets
+    4. Explique l'évolution sur le long terme
+    5. Longueur: 1000-1500 mots
+
+    STYLE: Profond, évolutif, transformationnel.
+2025-12-27 04:26:34,053 - src.core.llm_client - INFO - 
+--- USER PROMPT (6544 chars) ---
+2025-12-27 04:26:34,053 - src.core.llm_client - INFO - PLANÈTES TRANSPERSONNELLES:
+      - Jupiter: Balance (Maison 1)
+  - Saturne: Sagittaire (Maison 3)
+  - Uranus: Lion (Maison 11)
+  - Neptune: Scorpion (Maison 2)
+  - Pluton: Vierge (Maison 11)
+
+
+    INTERPRÉTATIONS CORPUS:
+    {'planets': {'Soleil': {'sign': 'Balance', 'house': '1', 'citations': ['"Nous allons passer en revue les planètes dans cet ordre\xa0: Soleil, Lune, Mercure, Vénus, Mars, Jupiter, Saturne, Uranus, Neptune et Pluton. Lorsque vous étudierez un aspect, n’oubliez pas de regarder la planète qui arrive en premier dans la liste."', '"Étudiez tous les aspects formés par le Soleil, la Lune, Vénus et Mars."']}, 'Lune': {'sign': 'Cancer', 'house': '10', 'citations': ['"Nous allons passer en revue les planètes dans cet ordre\xa0: Soleil, Lune, Mercure, Vénus, Mars, Jupiter, Saturne, Uranus, Neptune et Pluton. Lorsque vous étudierez un aspect, n’oubliez pas de regarder la planète qui arrive en premier dans la liste."', '"Conjonctions : il est facile de détecter les conjonctions. Si deux planètes se trouvent à\xa010o ou moins l’une de l’autre, elles sont conjointes, même si elles ne sont pas dans le même signe. Donc, si vous avez Vénus à\xa028o dans le Capricorne et la Lune à\xa0 1o dans le Verseau, Vénus et la Lune sont conjointes."', '"Étudiez tous les aspects formés par le Soleil, la Lune, Vénus et Mars."']}, 'Mercure': {'sign': 'Balance', 'house': '1', 'citations': ['"Nous allons passer en revue les planètes dans cet ordre\xa0: Soleil, Lune, Mercure, Vénus, Mars, Jupiter, Saturne, Uranus, Neptune et Pluton. Lorsque vous étudierez un aspect, n’oubliez pas de regarder la planète qui arrive en premier dans la liste."', '"Chiron et Mercure témoignent tous deux de problèmes de santé"', '"Étudiez tous les aspects formés par le Soleil, la Lune, Vénus et Mars."']}, 'Vénus': {'sign': 'Sagittaire', 'house': '3', 'citations': ['"Conjonctions : il est facile de détecter les conjonctions. Si deux planètes se trouvent à\xa010o ou moins l’une de l’autre, elles sont conj...
+2025-12-27 04:26:34,053 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:28:02,698 - httpx - INFO - HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 04:28:02,700 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:28:02,700 - src.core.llm_client - INFO - RESPONSE #13
+2025-12-27 04:28:02,700 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:28:02,700 - src.core.llm_client - INFO - Output tokens estimés: 3,313
+2025-12-27 04:28:02,700 - src.core.llm_client - INFO - Output length: 9939 chars
+2025-12-27 04:28:02,700 - src.core.llm_client - INFO - 
+--- RESPONSE ---
+2025-12-27 04:28:02,700 - src.core.llm_client - INFO - # 4. PLANÈTES TRANSPERSONNELLES (Évolution & Transformation)
+
+## 4.1 Jupiter – Expansion & Abondance  
+**Signe : Balance ; Maison : 1**  
+Jupiter, le grand roi des planètes transpersonnelles, se trouve dans le signe de la Balance, un signe d’équilibre et d’harmonie. Dans la maison\u202f1, il gouverne l’«\u202fI\u2011self\u202f», la façon dont nous nous présentons au monde et notre identité fondamentale.  
+> *"Les aspects formés par les autres planètes. Ne l’oubliez pas : Jupiter amène la bonne fortune ; Saturne crée la restriction et l’inhibition, mais il peut aussi apporter la responsabilité et la stabilité. Uranus provoque l’excitation, mais il renverse aussi complètement les choses."*  
+
+### Domaines de croissance  
+- **Auto\u2011développement** : Jupiter amplifie votre potentiel intérieur. Vous êtes invité à explorer vos talents, vos passions et vos valeurs qui nourrissent votre identité.  
+- **Vision globale** : La Balance favorise la perception d’un panorama équilibré; vous développez une vision holistiq...
+2025-12-27 04:28:02,700 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:28:02,700 - src.core.llm_client - INFO - \u2713 Prompt sauvegardé: F:\AI-GPU-DEV\DEV\langRag\data\logs\prompts\prompt_013.json
+2025-12-27 04:28:02,700 - src.core.llm_client - INFO - \u2713 Génération réussie (9939 caractères, ~3,313 tokens)
+2025-12-27 04:28:02,700 - src.core.generation_validator - INFO - Validation Section 4: 9939 caractères (attendu: 3000)
+2025-12-27 04:28:02,700 - src.core.generation_validator - INFO - [OK] Section 4 valide (9939 caractères)
+2025-12-27 04:28:02,700 - src.graphs.profiles.astrology_graph - INFO - \u2713 Section 4 générée (9939 caractères)
+2025-12-27 04:28:02,702 - src.graphs.profiles.astrology_graph - INFO - \u2192 Generate Section 5: Dynamiques relationnelles...
+2025-12-27 04:28:02,702 - src.core.generation_validator - INFO - Section 5 - Tentative 1/3...
+2025-12-27 04:28:02,702 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:28:02,702 - src.core.llm_client - INFO - PROMPT #14
+2025-12-27 04:28:02,702 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:28:02,702 - src.core.llm_client - INFO - Temperature: 0.3
+2025-12-27 04:28:02,702 - src.core.llm_client - INFO - Max tokens: 4096
+2025-12-27 04:28:02,702 - src.core.llm_client - INFO - Input tokens estimés: 2,599 (156 system + 2,443 user)
+2025-12-27 04:28:02,702 - src.core.llm_client - INFO - 
+--- SYSTEM PROMPT (468 chars) ---
+2025-12-27 04:28:02,702 - src.core.llm_client - INFO - Tu es ASTROLOGUE EXPERT spécialisé en ASPECTS & DYNAMIQUES.
+
+    MISSION: Générer Section 5 (DYNAMIQUES RELATIONNELLES) uniquement.
+
+    RÈGLES:
+    1. Analyse TOUS les aspects listés
+    2. Groupe par type: conjonctions, oppositions, carrés, trigones, sextiles
+    3. Pour chaque: planètes, orbe exact, nature (harmonieux/tendu), signification
+    4. Cite corpus entre guillemets
+    5. Longueur: 1200-1800 mots
+
+    STYLE: Analytique, précis sur les orbes, pratique.
+2025-12-27 04:28:02,702 - src.core.llm_client - INFO - 
+--- USER PROMPT (7329 chars) ---
+2025-12-27 04:28:02,702 - src.core.llm_client - INFO - ASPECTS COMPLETS:
+      - Neptune sextile Pluton (orbe 0.22°)
+  - Saturne trigone Uranus (orbe 0.38°)
+  - Mars conjonction Jupiter (orbe 0.54°)
+  - Mercure conjonction Jupiter (orbe 0.97°)
+  - Uranus opposition Chiron (orbe 1.11°)
+  - Mars trigone Chiron (orbe 1.38°)
+  - Saturne sextile Chiron (orbe 1.49°)
+  - Mercure conjonction Mars (orbe 1.51°)
+  - Jupiter trigone Chiron (orbe 1.92°)
+  - Lune trigone Neptune (orbe 2.03°)
+  - Lune sextile Pluton (orbe 2.25°)
+  - Mars sextile Uranus (orbe 2.49°)
+  - Mars sextile Saturne (orbe 2.86°)
+  - Mercure trigone Chiron (orbe 2.89°)
+  - Jupiter sextile Uranus (orbe 3.03°)
+  - Jupiter sextile Saturne (orbe 3.40°)
+  - Mercure sextile Uranus (orbe 4.00°)
+  - Vénus carré Pluton (orbe 4.12°)
+  - Mercure sextile Saturne (orbe 4.37°)
+  - Vénus conjonction Saturne (orbe 4.96°)
+  - Vénus trigone Uranus (orbe 5.34°)
+  - Soleil conjonction Mercure (orbe 6.37°)
+  - Vénus sextile Chiron (orbe 6.45°)
+  - Soleil conjonction Jupiter (orbe 7.34°)
+  - Soleil conjonction Mars (orbe 7.88°)
+  - Soleil conjonction Neptune (orbe 10.40°)
+
+    INTERPRÉTATIONS CORPUS:
+    {'planets': {'Soleil': {'sign': 'Balance', 'house': '1', 'citations': ['"Nous allons passer en revue les planètes dans cet ordre\xa0: Soleil, Lune, Mercure, Vénus, Mars, Jupiter, Saturne, Uranus, Neptune et Pluton. Lorsque vous étudierez un aspect, n’oubliez pas de regarder la planète qui arrive en premier dans la liste."', '"Étudiez tous les aspects formés par le Soleil, la Lune, Vénus et Mars."']}, 'Lune': {'sign': 'Cancer', 'house': '10', 'citations': ['"Nous allons passer en revue les planètes dans cet ordre\xa0: Soleil, Lune, Mercure, Vénus, Mars, Jupiter, Saturne, Uranus, Neptune et Pluton. Lorsque vous étudierez un aspect, n’oubliez pas de regarder la planète qui arrive en premier dans la liste."', '"Conjonctions : il est facile de détecter les conjonctions. Si deux planètes se trouvent à\xa010o ou moins l’une de l’autre, elles sont conjointes, même si elles ne sont pas dans l...
+2025-12-27 04:28:02,702 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:30:10,003 - httpx - INFO - HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 04:30:10,017 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:30:10,017 - src.core.llm_client - INFO - RESPONSE #14
+2025-12-27 04:30:10,017 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:30:10,017 - src.core.llm_client - INFO - Output tokens estimés: 2,410
+2025-12-27 04:30:10,017 - src.core.llm_client - INFO - Output length: 7230 chars
+2025-12-27 04:30:10,017 - src.core.llm_client - INFO - 
+--- RESPONSE ---
+2025-12-27 04:30:10,017 - src.core.llm_client - INFO - # 5. DYNAMIQUES RELATIONNELLES (Aspects Détaillés)
+
+## 5.1 Conjonctions (Fusion d'énergies)
+
+| Aspect | Planètes | Orb | Nature | Signification |
+|--------|----------|-----|--------|---------------|
+| **Mars conjonction Jupiter** | Mars – Jupiter | 0.54° | Harmonique, très tight | Fusion de l’énergie dynamique du Mars avec la fortune et l’expansion de Jupiter. Le Soleil en Balance amplifie cette synergie, favorisant des projets ambitieux où la volonté (Mars) se nourrit de chance (Jupiter). |
+| **Mercure conjonction Jupiter** | Mercure – Jupiter | 0.97° | Harmonique | Confluence intellectuelle et expansion. Mercure, planète de communication, s’aligne avec l’opportunité que donne Jupiter; la pensée claire devient porteuse d’initiatives fructueuses. |
+| **Mercure conjonction Mars** | Mercure – Mars | 1.51° | Harmonique | Confluence de la logique et de l’action. Mercure apporte précision aux impulsions martiennes, favorisant des décisions rapides mais réfléchies. |
+| **Vénus conjonction Sa...
+2025-12-27 04:30:10,017 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:30:10,017 - src.core.llm_client - INFO - \u2713 Prompt sauvegardé: F:\AI-GPU-DEV\DEV\langRag\data\logs\prompts\prompt_014.json
+2025-12-27 04:30:10,017 - src.core.llm_client - INFO - \u2713 Génération réussie (7230 caractères, ~2,410 tokens)
+2025-12-27 04:30:10,017 - src.core.generation_validator - INFO - Validation Section 5: 7230 caractères (attendu: 3600)
+2025-12-27 04:30:10,017 - src.core.generation_validator - INFO - [OK] Section 5 valide (7230 caractères)
+2025-12-27 04:30:10,017 - src.graphs.profiles.astrology_graph - INFO - \u2713 Section 5 générée (7230 caractères)
+2025-12-27 04:30:10,018 - src.graphs.profiles.astrology_graph - INFO - \u2192 Generate Section 6: Secteurs de vie...
+2025-12-27 04:30:10,018 - src.core.generation_validator - INFO - Section 6 - Tentative 1/3...
+2025-12-27 04:30:10,018 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:30:10,019 - src.core.llm_client - INFO - PROMPT #15
+2025-12-27 04:30:10,019 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:30:10,019 - src.core.llm_client - INFO - Temperature: 0.35
+2025-12-27 04:30:10,019 - src.core.llm_client - INFO - Max tokens: 4096
+2025-12-27 04:30:10,019 - src.core.llm_client - INFO - Input tokens estimés: 2,446 (146 system + 2,300 user)
+2025-12-27 04:30:10,019 - src.core.llm_client - INFO - 
+--- SYSTEM PROMPT (439 chars) ---
+2025-12-27 04:30:10,019 - src.core.llm_client - INFO - Tu es ASTROLOGUE EXPERT spécialisé en MAISONS ASTROLOGIQUES.
+
+    MISSION: Générer Section 6 (SECTEURS DE VIE) uniquement.
+
+    RÈGLES:
+    1. Analyse les 12 maisons ET angles (ASC, MC, DESC, FC)
+    2. Pour chaque: signe de la cuspide, planètes présentes, signification
+    3. Angles en priorité (1, 4, 7, 10)
+    4. Maisons interceptées si présentes
+    5. Longueur: 1000-1500 mots
+
+    STYLE: Pratique, lié aux domaines de vie concrets.
+2025-12-27 04:30:10,019 - src.core.llm_client - INFO - 
+--- USER PROMPT (6902 chars) ---
+2025-12-27 04:30:10,019 - src.core.llm_client - INFO - MAISONS:
+      Maison 1: Cuspide Vierge
+  Maison 2: Cuspide Balance
+  Maison 3: Cuspide Scorpion
+  Maison 4: Cuspide Sagittaire
+  Maison 5: Cuspide Verseau
+  Maison 6: Cuspide Poissons
+  Maison 7: Cuspide Poissons
+  Maison 8: Cuspide Bélier
+  Maison 9: Cuspide Taureau
+  Maison 10: Cuspide Gémeaux
+  Maison 11: Cuspide Lion
+  Maison 12: Cuspide Vierge
+
+    PLANÈTES PAR MAISON:
+      Maison 1: Soleil (Balance), Mercure (Balance), Mars (Balance), Jupiter (Balance)
+  Maison 2: Neptune (Scorpion), Noeud_Nord (Scorpion)
+  Maison 3: Vénus (Sagittaire), Saturne (Sagittaire)
+  Maison 5: Chiron (Verseau)
+  Maison 10: Lune (Cancer)
+  Maison 11: Uranus (Lion), Pluton (Vierge)
+
+
+    INTERPRÉTATIONS CORPUS:
+    {'planets': {'Soleil': {'sign': 'Balance', 'house': '1', 'citations': ['"Nous allons passer en revue les planètes dans cet ordre\xa0: Soleil, Lune, Mercure, Vénus, Mars, Jupiter, Saturne, Uranus, Neptune et Pluton. Lorsque vous étudierez un aspect, n’oubliez pas de regarder la planète qui arrive en premier dans la liste."', '"Étudiez tous les aspects formés par le Soleil, la Lune, Vénus et Mars."']}, 'Lune': {'sign': 'Cancer', 'house': '10', 'citations': ['"Nous allons passer en revue les planètes dans cet ordre\xa0: Soleil, Lune, Mercure, Vénus, Mars, Jupiter, Saturne, Uranus, Neptune et Pluton. Lorsque vous étudierez un aspect, n’oubliez pas de regarder la planète qui arrive en premier dans la liste."', '"Conjonctions : il est facile de détecter les conjonctions. Si deux planètes se trouvent à\xa010o ou moins l’une de l’autre, elles sont conjointes, même si elles ne sont pas dans le même signe. Donc, si vous avez Vénus à\xa028o dans le Capricorne et la Lune à\xa0 1o dans le Verseau, Vénus et la Lune sont conjointes."', '"Étudiez tous les aspects formés par le Soleil, la Lune, Vénus et Mars."']}, 'Mercure': {'sign': 'Balance', 'house': '1', 'citations': ['"Nous allons passer en revue les planètes dans cet ordre\xa0: Soleil, Lune, Mercure, Vénus, Mars, Jupiter, Saturne, Ura...
+2025-12-27 04:30:10,019 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:31:44,955 - httpx - INFO - HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 04:31:44,956 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:31:44,956 - src.core.llm_client - INFO - RESPONSE #15
+2025-12-27 04:31:44,956 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:31:44,956 - src.core.llm_client - INFO - Output tokens estimés: 3,375
+2025-12-27 04:31:44,956 - src.core.llm_client - INFO - Output length: 10127 chars
+2025-12-27 04:31:44,956 - src.core.llm_client - INFO - 
+--- RESPONSE ---
+2025-12-27 04:31:44,957 - src.core.llm_client - INFO - # 6. SECTEURS DE VIE (Maisons & Angles)
+
+## 6.1 Angles Majeurs
+
+### Ascendant (Maison\u202f1)
+**Cuspide : Vierge**  
+**Planètes présentes :** Soleil, Mercure, Mars, Jupiter – toutes en **Balance**  
+**Signification :**  
+Le point de départ de votre personnalité est la précision et l’organisation typiques du signe Vierge. Vous cherchez à structurer votre vie, à analyser les détails et à perfectionner vos compétences. Cependant, le fait que vos planètes personnelles se trouvent dans Balance indique une approche plus harmonieuse, équilibrée et diplomatique. Vous êtes capable d’allier rigueur et sens de l’équilibre, ce qui vous permet de présenter un extérieur soigné tout en restant flexible dans votre manière d’agir.  
+**Masque social :**  
+Votre apparence est celle d’une personne méthodique, attentive aux détails, mais aussi ouverte à la collaboration. Vous projetez une image de confiance et de maîtrise, tout en gardant une attitude équilibrée qui rassure vos interlocuteurs.
+
+### Fond du Ciel...
+2025-12-27 04:31:44,957 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:31:44,957 - src.core.llm_client - INFO - \u2713 Prompt sauvegardé: F:\AI-GPU-DEV\DEV\langRag\data\logs\prompts\prompt_015.json
+2025-12-27 04:31:44,957 - src.core.llm_client - INFO - \u2713 Génération réussie (10127 caractères, ~3,375 tokens)
+2025-12-27 04:31:44,957 - src.core.generation_validator - INFO - Validation Section 6: 10127 caractères (attendu: 3000)
+2025-12-27 04:31:44,957 - src.core.generation_validator - INFO - [OK] Section 6 valide (10127 caractères)
+2025-12-27 04:31:44,957 - src.graphs.profiles.astrology_graph - INFO - \u2713 Section 6 générée (10127 caractères)
+2025-12-27 04:31:44,959 - src.graphs.profiles.astrology_graph - INFO - \u2192 Generate Section 7: Chemin karmique...
+2025-12-27 04:31:44,959 - src.core.generation_validator - INFO - Section 7 - Tentative 1/3...
+2025-12-27 04:31:44,959 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:31:44,959 - src.core.llm_client - INFO - PROMPT #16
+2025-12-27 04:31:44,959 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:31:44,959 - src.core.llm_client - INFO - Temperature: 0.4
+2025-12-27 04:31:44,959 - src.core.llm_client - INFO - Max tokens: 4096
+2025-12-27 04:31:44,959 - src.core.llm_client - INFO - Input tokens estimés: 2,299 (138 system + 2,161 user)
+2025-12-27 04:31:44,959 - src.core.llm_client - INFO - 
+--- SYSTEM PROMPT (415 chars) ---
+2025-12-27 04:31:44,959 - src.core.llm_client - INFO - Tu es ASTROLOGUE EXPERT spécialisé en ASTROLOGIE KARMIQUE.
+
+    MISSION: Générer Section 7 (CHEMIN KARMIQUE) uniquement.
+
+    RÈGLES:
+    1. Analyse Nœuds lunaires (Nord = mission, Sud = talents passés)
+    2. Analyse Chiron (blessure \u2192 don)
+    3. Planètes rétrogrades (karma à réviser)
+    4. Maison 12 (karma latent)
+    5. Longueur: 800-1200 mots
+
+    STYLE: Profond, évolutif, bienveillant sur le chemin d'âme.
+2025-12-27 04:31:44,959 - src.core.llm_client - INFO - 
+--- USER PROMPT (6484 chars) ---
+2025-12-27 04:31:44,959 - src.core.llm_client - INFO - POINTS KARMIQUES:
+    Nœud Nord: Scorpion (Maison 2)
+Chiron: Verseau (Maison 5) \u211e
+
+Planètes rétrogrades \u211e: Chiron
+
+
+    INTERPRÉTATIONS CORPUS:
+    {'planets': {'Soleil': {'sign': 'Balance', 'house': '1', 'citations': ['"Nous allons passer en revue les planètes dans cet ordre\xa0: Soleil, Lune, Mercure, Vénus, Mars, Jupiter, Saturne, Uranus, Neptune et Pluton. Lorsque vous étudierez un aspect, n’oubliez pas de regarder la planète qui arrive en premier dans la liste."', '"Étudiez tous les aspects formés par le Soleil, la Lune, Vénus et Mars."']}, 'Lune': {'sign': 'Cancer', 'house': '10', 'citations': ['"Nous allons passer en revue les planètes dans cet ordre\xa0: Soleil, Lune, Mercure, Vénus, Mars, Jupiter, Saturne, Uranus, Neptune et Pluton. Lorsque vous étudierez un aspect, n’oubliez pas de regarder la planète qui arrive en premier dans la liste."', '"Conjonctions : il est facile de détecter les conjonctions. Si deux planètes se trouvent à\xa010o ou moins l’une de l’autre, elles sont conjointes, même si elles ne sont pas dans le même signe. Donc, si vous avez Vénus à\xa028o dans le Capricorne et la Lune à\xa0 1o dans le Verseau, Vénus et la Lune sont conjointes."', '"Étudiez tous les aspects formés par le Soleil, la Lune, Vénus et Mars."']}, 'Mercure': {'sign': 'Balance', 'house': '1', 'citations': ['"Nous allons passer en revue les planètes dans cet ordre\xa0: Soleil, Lune, Mercure, Vénus, Mars, Jupiter, Saturne, Uranus, Neptune et Pluton. Lorsque vous étudierez un aspect, n’oubliez pas de regarder la planète qui arrive en premier dans la liste."', '"Chiron et Mercure témoignent tous deux de problèmes de santé"', '"Étudiez tous les aspects formés par le Soleil, la Lune, Vénus et Mars."']}, 'Vénus': {'sign': 'Sagittaire', 'house': '3', 'citations': ['"Conjonctions : il est facile de détecter les conjonctions. Si deux planètes se trouvent à\xa010o ou moins l’une de l’autre, elles sont conjointes, même si elles ne sont pas dans le même signe. Donc, si vous avez Vénus...
+2025-12-27 04:31:44,959 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:32:42,643 - httpx - INFO - HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 04:32:42,655 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:32:42,655 - src.core.llm_client - INFO - RESPONSE #16
+2025-12-27 04:32:42,655 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:32:42,655 - src.core.llm_client - INFO - Output tokens estimés: 1,799
+2025-12-27 04:32:42,655 - src.core.llm_client - INFO - Output length: 5397 chars
+2025-12-27 04:32:42,655 - src.core.llm_client - INFO - 
+--- RESPONSE ---
+2025-12-27 04:32:42,655 - src.core.llm_client - INFO - # 7. CHEMIN KARMIQUE & ÉVOLUTION DE L'ÂME
+
+## 7.1 Nœuds Lunaires  
+
+### Nœud Nord – Mission de Vie  
+**Signe : Scorpion**  
+**Maison : 2**  
+Le nœud nord en **Scorpion**, placé dans la maison des **ressources et valeurs**, indique que votre mission de vie est d’explorer, transformer et valoriser les ressources qui vous entourent. Le Scorpion, signe du pouvoir, de l’intensité et de la profondeur, invite à plonger au cœur des choses pour découvrir ce qui a une vraie valeur. Vous êtes appelé à **développer** :
+
+- **Introspection profonde** : écouter votre intuition, sonder vos émotions les plus profondes.
+- **Transformation personnelle** : laisser derrière vous les anciennes valeurs qui ne servent plus votre essence.
+- **Gestion puissante des ressources** : apprendre à utiliser votre énergie de façon stratégique pour créer un impact durable.
+
+Votre chemin se construit autour d’un **déploiement conscient** de la puissance que vous possédez, afin de transformer votre environnement et vos re...
+2025-12-27 04:32:42,655 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:32:42,655 - src.core.llm_client - INFO - \u2713 Prompt sauvegardé: F:\AI-GPU-DEV\DEV\langRag\data\logs\prompts\prompt_016.json
+2025-12-27 04:32:42,656 - src.core.llm_client - INFO - \u2713 Génération réussie (5397 caractères, ~1,799 tokens)
+2025-12-27 04:32:42,656 - src.core.generation_validator - INFO - Validation Section 7: 5397 caractères (attendu: 2400)
+2025-12-27 04:32:42,656 - src.core.generation_validator - INFO - [OK] Section 7 valide (5397 caractères)
+2025-12-27 04:32:42,656 - src.graphs.profiles.astrology_graph - INFO - \u2713 Section 7 générée (5397 caractères)
+2025-12-27 04:32:42,657 - src.graphs.profiles.astrology_graph - INFO - \u2192 Generate Section 8: Synthèse...
+2025-12-27 04:32:42,657 - src.core.generation_validator - INFO - Section 8 - Tentative 1/3...
+2025-12-27 04:32:42,657 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:32:42,657 - src.core.llm_client - INFO - PROMPT #17
+2025-12-27 04:32:42,657 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:32:42,657 - src.core.llm_client - INFO - Temperature: 0.4
+2025-12-27 04:32:42,657 - src.core.llm_client - INFO - Max tokens: 4096
+2025-12-27 04:32:42,657 - src.core.llm_client - INFO - Input tokens estimés: 518 (166 system + 352 user)
+2025-12-27 04:32:42,657 - src.core.llm_client - INFO - 
+--- SYSTEM PROMPT (498 chars) ---
+2025-12-27 04:32:42,657 - src.core.llm_client - INFO - Tu es ASTROLOGUE EXPERT spécialisé en SYNTHÈSE & CONSEIL.
+
+    MISSION: Générer Section 8 (SYNTHÈSE & CONSEILS) uniquement.
+
+    RÈGLES:
+    1. Synthétise les thèmes majeurs du thème
+    2. Forces à cultiver (5-7 conseils concrets)
+    3. Défis à travailler (5-7 conseils concrets)
+    4. Affirmations personnalisées (5)
+    5. Pratiques spirituelles recommandées
+    6. Prochaines étapes concrètes
+    7. Longueur: 1200-1800 mots
+
+    STYLE: Bienveillant, encourageant, TRÈS pratique, actionnable.
+2025-12-27 04:32:42,657 - src.core.llm_client - INFO - 
+--- USER PROMPT (1056 chars) ---
+2025-12-27 04:32:42,657 - src.core.llm_client - INFO - DONNÉES NAISSANCE:
+    Date: 1957-10-15
+Heure: 05:05
+Lieu: Paris, FR (2.3206043243408208, 48.83019507939641)
+    
+
+    TOUTES LES SECTIONS PRÉCÉDENTES ONT ÉTÉ ANALYSÉES.
+
+    \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550
+
+    GÉNÈRE SECTION 8 (FORMAT MARKDOWN):
+
+    # 8. SYNTHÈSE & CONSEILS PRATIQUES
+
+    ## 8.1 Thèmes Majeurs du Thème
+    [3-5 thèmes de vie centraux identifiés]
+
+    ## 8.2 Forces à Cultiver
+    [5-7 forces avec conseils concrets:
+    1. [Force 1]: Action concrète / Pratique quotidienne / À cultiver
+    2. [Force 2]: ...]
+
+    ## 8.3 Défis à Travailler
+    [5-7 défis avec solutions:
+    1. [Défi 1]: Défi / Action concrète / Pratique / Long terme
+    2. [Défi 2]: ...]
+
+    ## 8.4 Affirmations Personnalisées
+    [5 affirmations basées sur le thème]
+
+    ## 8.5 Pratiques Spirituelles Recommandées
+    [Méditation, yoga, cristaux, etc. adaptés au thème]
+
+    ## 8.6 Prochaines Étapes Concrètes
+    [3-5 actions immédiates à entreprendre]
+
+    \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550
+2025-12-27 04:32:42,657 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:34:01,461 - httpx - INFO - HTTP Request: POST http://localhost:1234/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 04:34:01,473 - src.core.llm_client - INFO - 
+================================================================================
+2025-12-27 04:34:01,473 - src.core.llm_client - INFO - RESPONSE #17
+2025-12-27 04:34:01,473 - src.core.llm_client - INFO - ================================================================================
+2025-12-27 04:34:01,473 - src.core.llm_client - INFO - Output tokens estimés: 2,444
+2025-12-27 04:34:01,473 - src.core.llm_client - INFO - Output length: 7334 chars
+2025-12-27 04:34:01,473 - src.core.llm_client - INFO - 
+--- RESPONSE ---
+2025-12-27 04:34:01,473 - src.core.llm_client - INFO - # 8. SYNTHÈSE & CONSEILS PRATIQUES
+
+## 8.1 Thèmes Majeurs du Thème  
+Votre thème astral révèle une dynamique riche et nuancée, centrée sur **l’équilibre**, la **communication** et le **service à soi\u2011et\u2011autrui**. Les principaux axes de vie que vous devez explorer sont :
+
+1. **Harmonie intérieure vs extérieure** – Le Soleil en Libra (symbole du balance) se confronte au Carré avec la Lune en Virgo, créant une tension entre votre désir d’être équilibré et vos besoins émotionnels précis.  
+2. **Intellect curieux & adaptabilité** – L’Ascendant en Gémeaux vous donne un esprit vif, mais aussi une tendance à disperser votre attention. Vous avez besoin de canaliser cette curiosité dans des projets concrets.  
+3. **Service et esthétique** – La présence dominante de Mercure (ruler de Gemini) et de Venus (ruler de Libra) souligne l’importance d’exprimer vos idées avec élégance, tout en offrant un soutien sincère aux autres.
+
+Ces thèmes vous invitent à travailler sur la façon dont vous manifestez vo...
+2025-12-27 04:34:01,473 - src.core.llm_client - INFO - ================================================================================
+
+2025-12-27 04:34:01,473 - src.core.llm_client - INFO - \u2713 Prompt sauvegardé: F:\AI-GPU-DEV\DEV\langRag\data\logs\prompts\prompt_017.json
+2025-12-27 04:34:01,473 - src.core.llm_client - INFO - \u2713 Génération réussie (7334 caractères, ~2,444 tokens)
+2025-12-27 04:34:01,473 - src.core.generation_validator - INFO - Validation Section 8: 7334 caractères (attendu: 3600)
+2025-12-27 04:34:01,473 - src.core.generation_validator - INFO - [OK] Section 8 valide (7334 caractères)
+2025-12-27 04:34:01,473 - src.graphs.profiles.astrology_graph - INFO - \u2713 Section 8 générée (7334 caractères)
+2025-12-27 04:34:01,475 - src.graphs.profiles.astrology_graph - INFO - \u2192 Generate Section 9: Dates majeures passées...
+2025-12-27 04:34:01,475 - src.graphs.profiles.astrology_graph - WARNING - Âge actuel non disponible, Section 9 ignorée
+2025-12-27 04:34:01,475 - src.graphs.profiles.astrology_graph - INFO - \u2192 Generate Section 10: Dates majeures futures...
+2025-12-27 04:34:01,476 - src.graphs.profiles.astrology_graph - WARNING - Âge actuel non disponible, Section 10 ignorée
+2025-12-27 04:34:01,476 - src.graphs.profiles.astrology_graph - INFO - \u2192 Assemble: Fusion sections en rapport final...
+2025-12-27 04:34:01,476 - src.graphs.profiles.astrology_graph - INFO - \u2713 Assemble: Rapport complet (54799 caractères, 8 sections)
+2025-12-27 04:34:01,478 - src.graphs.profiles.astrology_graph - INFO - \u2713 Query complétée
+2025-12-27 04:34:01,479 - __main__ - INFO - [OK] Rapport sauvegardé: data\dalila_debug.md
+2025-12-27 04:34:01,479 - __main__ - ERROR - Erreur analyse: 'charmap' codec can't encode character '\u202f' in position 2182: character maps to <undefined>
+Traceback (most recent call last):
+  File "F:\AI-GPU-DEV\DEV\langRag\scripts\analyze_astrology_chart.py", line 429, in main
+    print(report)
+  File "C:\Users\flamingo\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u202f' in position 2182: character maps to <undefined>
+
+======================================================================
+  ANALYSE TERMINÉE
+======================================================================
+
+
+[ERROR] Erreur: 'charmap' codec can't encode character '\u202f' in position 2182: character maps to <undefined>
+
+================================================================================
+  STATISTIQUES LLM - SESSION
+================================================================================
+Nombre total de prompts:     17
+Total tokens INPUT:          46,129 tokens
+Total tokens OUTPUT:         20,842 tokens
+Total tokens GLOBAL:         66,971 tokens
+
+Détail par prompt:
+--------------------------------------------------------------------------------
+  Prompt #1
+    Timestamp:      2025-12-27T04:13:09.556648
+    Input tokens:   1
+    Output tokens:  0
+    Temperature:    0.7
+    System prompt:  0 chars
+    User prompt:    4 chars
+    Response:       0 chars
+
+  Prompt #2
+    Timestamp:      2025-12-27T04:14:35.060018
+    Input tokens:   3,617
+    Output tokens:  1,081
+    Temperature:    0.1
+    System prompt:  224 chars
+    User prompt:    10629 chars
+    Response:       3245 chars
+
+  Prompt #3
+    Timestamp:      2025-12-27T04:15:21.133831
+    Input tokens:   3,627
+    Output tokens:  390
+    Temperature:    0.1
+    System prompt:  224 chars
+    User prompt:    10659 chars
+    Response:       1172 chars
+
+  Prompt #4
+    Timestamp:      2025-12-27T04:16:02.090952
+    Input tokens:   5,410
+    Output tokens:  757
+    Temperature:    0.1
+    System prompt:  224 chars
+    User prompt:    16008 chars
+    Response:       2272 chars
+
+  Prompt #5
+    Timestamp:      2025-12-27T04:16:28.754071
+    Input tokens:   3,601
+    Output tokens:  128
+    Temperature:    0.1
+    System prompt:  224 chars
+    User prompt:    10582 chars
+    Response:       384 chars
+
+  Prompt #6
+    Timestamp:      2025-12-27T04:17:14.511514
+    Input tokens:   3,532
+    Output tokens:  148
+    Temperature:    0.1
+    System prompt:  224 chars
+    User prompt:    10376 chars
+    Response:       444 chars
+
+  Prompt #7
+    Timestamp:      2025-12-27T04:17:42.762583
+    Input tokens:   3,555
+    Output tokens:  79
+    Temperature:    0.1
+    System prompt:  224 chars
+    User prompt:    10445 chars
+    Response:       239 chars
+
+  Prompt #8
+    Timestamp:      2025-12-27T04:19:50.173023
+    Input tokens:   2,614
+    Output tokens:  0
+    Temperature:    0.3
+    System prompt:  519 chars
+    User prompt:    7323 chars
+    Response:       0 chars
+
+  Prompt #9
+    Timestamp:      2025-12-27T04:21:56.758084
+    Input tokens:   2,614
+    Output tokens:  238
+    Temperature:    0.3
+    System prompt:  519 chars
+    User prompt:    7323 chars
+    Response:       715 chars
+
+  Prompt #10
+    Timestamp:      2025-12-27T04:24:03.943107
+    Input tokens:   2,614
+    Output tokens:  0
+    Temperature:    0.3
+    System prompt:  519 chars
+    User prompt:    7323 chars
+    Response:       0 chars
+
+  Prompt #11
+    Timestamp:      2025-12-27T04:25:08.439525
+    Input tokens:   2,439
+    Output tokens:  1,906
+    Temperature:    0.3
+    System prompt:  498 chars
+    User prompt:    6820 chars
+    Response:       5720 chars
+
+  Prompt #12
+    Timestamp:      2025-12-27T04:26:34.051261
+    Input tokens:   2,317
+    Output tokens:  2,774
+    Temperature:    0.35
+    System prompt:  457 chars
+    User prompt:    6496 chars
+    Response:       8322 chars
+
+  Prompt #13
+    Timestamp:      2025-12-27T04:28:02.699248
+    Input tokens:   2,326
+    Output tokens:  3,313
+    Temperature:    0.35
+    System prompt:  437 chars
+    User prompt:    6544 chars
+    Response:       9939 chars
+
+  Prompt #14
+    Timestamp:      2025-12-27T04:30:10.005433
+    Input tokens:   2,599
+    Output tokens:  2,410
+    Temperature:    0.3
+    System prompt:  468 chars
+    User prompt:    7329 chars
+    Response:       7230 chars
+
+  Prompt #15
+    Timestamp:      2025-12-27T04:31:44.956309
+    Input tokens:   2,446
+    Output tokens:  3,375
+    Temperature:    0.35
+    System prompt:  439 chars
+    User prompt:    6902 chars
+    Response:       10127 chars
+
+  Prompt #16
+    Timestamp:      2025-12-27T04:32:42.644449
+    Input tokens:   2,299
+    Output tokens:  1,799
+    Temperature:    0.4
+    System prompt:  415 chars
+    User prompt:    6484 chars
+    Response:       5397 chars
+
+  Prompt #17
+    Timestamp:      2025-12-27T04:34:01.461353
+    Input tokens:   518
+    Output tokens:  2,444
+    Temperature:    0.4
+    System prompt:  498 chars
+    User prompt:    1056 chars
+    Response:       7334 chars
+
+================================================================================

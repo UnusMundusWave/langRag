@@ -1,0 +1,34 @@
+{
+  "recouvrement_ame_monde_bas_organise": {
+    "categorie": "recouvrement_ame",
+    "monde_astral": "monde_bas",
+    "nature_blocage": "organisé",
+    "ages_cibles": [
+      "3 ans",
+      "7 ans"
+    ],
+    "processus_clefs": [
+      "nettoyage_serpent",
+      "comblement_trou"
+    ],
+    "animaux_intervenants": [
+      "crocodile",
+      "serpent"
+    ],
+    "couplage": "recouvrement_animal",
+    "frequency": 1,
+    "citations": [
+      {
+        "texte": "\"les morceaux d'âme qu'on récupère dans le monde du bas, c'est des morceaux qui ont été capturés\"",
+        "contexte": "Récit 5, explication de la capture organisée"
+      },
+      {
+        "texte": "\"on a ce crocodile\"",
+        "contexte": "Récit 5, mention du crocodile comme guide dans le monde du bas"
+      }
+    ],
+    "recits_sources": [
+      "récit 5"
+    ]
+  }
+}

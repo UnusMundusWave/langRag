@@ -1,0 +1,43 @@
+Chante, o Muse, les exploits de Heros Inconnu,
+Heros aux mille epreuves, dont le destin
+Traversa les ages comme un fleuve impetueux,
+Portant la lumiere la ou regnaient les tenebres.
+
+---
+
+
+
+# ACTE 1: NAISSANCE DIVINE
+
+[Erreur generation: Expected type, ChatHistoryData, or a dict with a 'messages' key]
+
+# ACTE 2: APPEL PROPHETIQUE
+
+[Erreur generation: Expected type, ChatHistoryData, or a dict with a 'messages' key]
+
+# ACTE 3: EPREUVES
+
+[Erreur generation: Expected type, ChatHistoryData, or a dict with a 'messages' key]
+
+# ACTE 4: EXIL ET ERRANCE
+
+[Erreur generation: Expected type, ChatHistoryData, or a dict with a 'messages' key]
+
+# ACTE 5: ALLIANCE
+
+[Erreur generation: Expected type, ChatHistoryData, or a dict with a 'messages' key]
+
+# ACTE 6: COMBAT FINAL
+
+[Erreur generation: Expected type, ChatHistoryData, or a dict with a 'messages' key]
+
+# ACTE 7: APOTHEOSE
+
+[Erreur generation: Expected type, ChatHistoryData, or a dict with a 'messages' key]
+
+---
+
+Ainsi s'acheve l'epopee de Heros Inconnu,
+Telle qu'elle fut transmise par les bardes d'antan,
+Preservee dans la memoire des hommes,
+Pour les generations futures qui sauront entendre.
